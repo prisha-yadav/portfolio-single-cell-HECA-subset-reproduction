@@ -1,0 +1,84 @@
+,dataset,donor,sample,Stage,Group,Hormonal treatment,Biopsy_type,n_cells,n_libraries
+0,Mareckova,A70,HCA_A_RepT_RNA13247830,Proliferative,Ctrl_whole_uterus,nan,Whole_Uterus,255,1
+1,Mareckova,ES345,FRZFRESH_GX25_ES345,Secretory Early,Ctrl_Superficial,nan,Superficial_Eutopic,60,1
+2,Mareckova,ES345,FRZFRESH_GX26_ES345,Secretory Early,Ctrl_Superficial,nan,Superficial_Eutopic,5,1
+3,Mareckova,ES345,FRZFRESH_GX27_ES345,Secretory Early,Ctrl_Superficial,nan,Superficial_Eutopic,66,1
+4,Mareckova,ES345,FRZFRESH_GX28_ES345,Secretory Early,Ctrl_Superficial,nan,Superficial_Eutopic,3,1
+5,Mareckova,FX1119,UA_Endo12680031_FX1119,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,19,1
+6,Mareckova,FX1125,UA_Endo10298210_FX1125,Proliferative,Endo_Superficial,nan,Superficial_Eutopic,89,1
+7,Mareckova,FX1125,UA_Endo10298211_FX1125,Proliferative,Endo_Superficial,nan,Superficial_Eutopic,1,1
+8,Mareckova,FX1146,UA_Endo9426399_FX1146,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,141,1
+9,Mareckova,FX1156,UA_Endo9426401_FX1156,Secretory Mid,Endo_Superficial,nan,Superficial_Eutopic,134,1
+10,Mareckova,FX1156,UA_Endo9426402_FX1156,Secretory Mid,Endo_Superficial,nan,Superficial_Eutopic,2,1
+11,Mareckova,FX1156,UA_Endo10298212_FX1156,Secretory Mid,Endo_Superficial,nan,Superficial_Eutopic,70,1
+12,Mareckova,FX1156,UA_Endo10298213_FX1156,Secretory Mid,Endo_Superficial,nan,Superficial_Eutopic,5,1
+13,Mareckova,FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Endo_Superficial,nan,Superficial_Eutopic,48,1
+14,Mareckova,FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Endo_Superficial,nan,Superficial_Eutopic,1,1
+15,Mareckova,FX1249,UA_Endo12680033_FX1249,Hormones,Endo_Superficial,Mirena coil,Superficial_Eutopic,35,1
+16,Mareckova,FX1249,UA_Endo12680034_FX1249,Hormones,Endo_Superficial,Mirena coil,Superficial_Eutopic,9,1
+17,Mareckova,FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Endo_Superficial,Desogestrel,Superficial_Eutopic,32,1
+18,Mareckova,FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Endo_Superficial,Desogestrel,Superficial_Eutopic,87,1
+19,Mareckova,FX1259,UA_Endo12680031_FX1259,Proliferative Late,Endo_Superficial,nan,Superficial_Eutopic,72,1
+20,Mareckova,FX1259,UA_Endo12680032_FX1259,Proliferative Late,Endo_Superficial,nan,Superficial_Eutopic,4,1
+21,Mareckova,FX1285,UA_Endo12961679_FX1285,Proliferative Early,Endo_Superficial,nan,Superficial_Eutopic,4,1
+22,Mareckova,FX1289,UA_Endo12961681_FX1289,Proliferative Late,Endo_Superficial,nan,Superficial_Eutopic,4,1
+23,Mareckova,FX9006,UA_Endo9426401_FX9006,Secretory Early,Endo_Superficial,nan,Superficial_Eutopic,155,1
+24,Mareckova,FX9006,UA_Endo10298212_FX9006,Secretory Early,Endo_Superficial,nan,Superficial_Eutopic,79,1
+25,Mareckova,FX9006,UA_Endo10298213_FX9006,Secretory Early,Endo_Superficial,nan,Superficial_Eutopic,2,1
+26,Mareckova,SE02,UA_Endo12961679_SE02,Proliferative Early,Ctrl_Superficial,nan,Superficial_Eutopic,5,1
+27,Mareckova,SE02,UA_Endo12961680_SE02,Proliferative Early,Ctrl_Superficial,nan,Superficial_Eutopic,2,1
+28,Mareckova,SE03,UA_Endo12961681_SE03,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,8,1
+29,Mareckova,SE03,UA_Endo12961682_SE03,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,4,1
+30,Mareckova,SE06,UA_Endo13646709,Menstrual,Ctrl_Superficial,nan,Superficial_Eutopic,12,1
+31,GarciaAlonso,A13,4861STDY7387181,Proliferative,Ctrl_whole_uterus,nan,Whole_Uterus,160,1
+32,GarciaAlonso,A13,4861STDY7387182,Proliferative,Ctrl_whole_uterus,nan,Whole_Uterus,161,1
+33,GarciaAlonso,A30,4861STDY7771115,Secretory Early-Mid,Ctrl_whole_uterus,nan,Whole_Uterus,97,1
+34,GarciaAlonso,A30,4861STDY7771123,Secretory Early-Mid,Ctrl_whole_uterus,nan,Whole_Uterus,38,1
+35,GarciaAlonso,E1,MRC_Endo8625698,Secretory Mid,Ctrl_Superficial,nan,Superficial_Eutopic,102,1
+36,GarciaAlonso,E1,MRC_Endo8625699,Secretory Mid,Ctrl_Superficial,nan,Superficial_Eutopic,51,1
+37,GarciaAlonso,E2,MRC_Endo8712024,Secretory Early-Mid,Ctrl_Superficial,nan,Superficial_Eutopic,21,1
+38,GarciaAlonso,E2,MRC_Endo8712032,Secretory Early-Mid,Ctrl_Superficial,nan,Superficial_Eutopic,37,1
+39,GarciaAlonso,E3,MRC_Endo8715415,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,1,1
+40,GarciaAlonso,E3,MRC_Endo8715416,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,67,1
+41,Wang,SAMN15049042,GSM4577315,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,13,1
+42,Wang,SAMN15049043,GSM4577314,Secretory Early,Ctrl_Superficial,nan,Superficial_Eutopic,40,1
+43,Wang,SAMN15049044,GSM4577313,Secretory Early,Ctrl_Superficial,nan,Superficial_Eutopic,72,1
+44,Wang,SAMN15049045,GSM4577312,Secretory Late,Ctrl_Superficial,nan,Superficial_Eutopic,35,1
+45,Wang,SAMN15049046,GSM4577311,Secretory Early-Mid,Ctrl_Superficial,nan,Superficial_Eutopic,7,1
+46,Wang,SAMN15049047,GSM4577310,Secretory Early-Mid,Ctrl_Superficial,nan,Superficial_Eutopic,114,1
+47,Wang,SAMN15049048,GSM4577309,Secretory Early-Mid,Ctrl_Superficial,nan,Superficial_Eutopic,8,1
+48,Wang,SAMN15049049,GSM4577308,Secretory Mid,Ctrl_Superficial,nan,Superficial_Eutopic,111,1
+49,Wang,SAMN15049050,GSM4577307,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,9,1
+50,Wang,SAMN15049051,GSM4577306,Secretory Early,Ctrl_Superficial,nan,Superficial_Eutopic,29,1
+51,Tan,C01,C01_Ctrl,Hormones,Ctrl_Superficial,norethindrone/E2:1/20,Superficial_Eutopic,10,1
+52,Tan,C02,C02_Ctrl,Hormones (Proliferative Early),Ctrl_Superficial,norethindrone/E2:1/20,Superficial_Eutopic,37,1
+53,Tan,C03,C03_Ctrl,Proliferative,Ctrl_Superficial,-,Superficial_Eutopic,48,1
+54,Tan,E01,E01_EuE,Menstrual,Endo_Superficial,-,Superficial_Eutopic,61,1
+55,Tan,E02,E02_EuE,Hormones (Proliferative Early),Endo_Superficial,norethindrone/E2:1/20,Superficial_Eutopic,43,1
+56,Tan,E03,E03_EuE,Hormones (Inactive),Endo_Superficial,norethindrone/E2:1/20,Superficial_Eutopic,53,1
+57,Tan,E04,E04_EuE,Hormones,Endo_Superficial,norethindrone/E2:1/20,Superficial_Eutopic,23,1
+58,Tan,E05,E05_EuE,Hormones (Proliferative Early),Endo_Superficial,norethindrone/E2:1/20,Superficial_Eutopic,14,1
+59,Tan,E06,E06_EuE,Hormones,Endo_Superficial,norethindrone/E2:1/10,Superficial_Eutopic,96,1
+60,Tan,E07,E07_EuE,Hormones (Inactive),Endo_Superficial,norethindrone/E2:1/10,Superficial_Eutopic,58,1
+61,Tan,E08,E08_EuE,Hormones (Inactive),Endo_Superficial,norethindrone/E2:1/20,Superficial_Eutopic,10,1
+62,Tan,E09,E09_EuE,Hormones (Secretory Early),Endo_Superficial,norethindrone/E2:1/20,Superficial_Eutopic,8,1
+63,Fonseca,Fonseca_10,GSM6574528,Proliferative,Endo_Superficial,nan,Superficial_Eutopic,26,1
+64,Fonseca,Fonseca_11,GSM6574534,Secretory,Endo_Superficial,nan,Superficial_Eutopic,229,1
+65,Fonseca,Fonseca_13,GSM6574536,Hormones,Endo_Superficial,Wiley protocol(estrogen and testosterone creams and progesterone on days 14-28),Superficial_Eutopic,151,1
+66,Fonseca,Fonseca_14,GSM6574539,Secretory,Endo_Superficial,nan,Superficial_Eutopic,78,1
+67,Fonseca,Fonseca_16,GSM6574542,Proliferative,Endo_Superficial,nan,Superficial_Eutopic,6,1
+68,Fonseca,Fonseca_17,GSM6574543,Proliferative,Endo_Superficial,nan,Superficial_Eutopic,104,1
+69,Fonseca,Fonseca_18,GSM6574544,Menopause_Hormones,Endo_Superficial,Progesterone and estrogen pellets,Superficial_Eutopic,11,1
+70,Huang,GSM6605431,GSM6605431,Secretory Early,Endo_Superficial,nan,Superficial_Eutopic,87,1
+71,Huang,GSM6605432,GSM6605432,Proliferative Early,Endo_Superficial,nan,Superficial_Eutopic,94,1
+72,Huang,GSM6605433,GSM6605433,Proliferative Early,Endo_Superficial,nan,Superficial_Eutopic,40,1
+73,Huang,GSM6605434,GSM6605434,Proliferative,Endo_Superficial,nan,Superficial_Eutopic,62,1
+74,Huang,GSM6605435,GSM6605435,Secretory Mid,Endo_Superficial,nan,Superficial_Eutopic,67,1
+75,Huang,GSM6605436,GSM6605436,Secretory Mid,Endo_Superficial,nan,Superficial_Eutopic,67,1
+76,Huang,GSM6605437,GSM6605437,Secretory Mid,Ctrl_Superficial,nan,Superficial_Eutopic,78,1
+77,Huang,GSM6605438,GSM6605438,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,103,1
+78,Huang,GSM6605439,GSM6605439,Proliferative Early,Ctrl_Superficial,nan,Superficial_Eutopic,203,1
+79,Huang,GSM6605440,GSM6605440,Proliferative Early,Ctrl_Superficial,nan,Superficial_Eutopic,92,1
+80,Lai,GSM5572238,GSM5572238,Secretory Early-Mid,Ctrl_Superficial,nan,Superficial_Eutopic,100,1
+81,Lai,GSM5572239,GSM5572239,Proliferative,Ctrl_Superficial,nan,Superficial_Eutopic,82,1
+82,Lai,GSM5572240,GSM5572240,Secretory Early-Mid,Ctrl_Superficial,nan,Superficial_Eutopic,95,1

@@ -1,0 +1,4 @@
+,donor,sample,dataset,celltype,lineage_manual_mes,leiden_mesenchymal_r14,annotation_review
+4861STDY7771123_CGGACTGGTTTACTCT-GarciaAlonso,A30,4861STDY7771123,GarciaAlonso,Immune_Myeloid,mPV,15,Discordant
+MRC_Endo8625699_GTAATGCAGTCTAGCT-GarciaAlonso,E1,MRC_Endo8625699,GarciaAlonso,Immune_Myeloid,dStromal,13,Discordant
+GSM6574543_AAGCATCAGTTAACGA-Fonseca,Fonseca_17,GSM6574543,Fonseca,Immune_Lymphoid,HOXA13,10,Discordant

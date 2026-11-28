@@ -1,0 +1,18 @@
+# Data are generated locally; share scripts and aggregate reports on GitHub.
+*.h5ad
+*.partial.h5ad
+reports/sampling/*.selected_cells.csv
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+outputs/*
+!outputs/.gitkeep
+models/
+data/references/HECA_scanvi/
+data/references/scvi_019/
+scvi_log/
+lightning_logs/
+.DS_Store
+Thumbs.db

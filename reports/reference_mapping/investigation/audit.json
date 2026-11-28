@@ -1,0 +1,73 @@
+{
+  "runtime_versions": {
+    "scanpy": "1.11.5",
+    "scvi-tools": "1.4.2",
+    "torch": "2.14.1",
+    "pandas": "2.3.3",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "python": "3.11.18 | packaged by conda-forge | (main, Oct 26 2026, 11:29:07) [MSC v.1944 64 bit (AMD64)]",
+  "n_cells": 9627,
+  "n_genes": 2000,
+  "genes_exact_checkpoint_order": true,
+  "checkpoint_gene_registry_agrees": true,
+  "all_query_counts_equal_independent_subset_read": true,
+  "nonnegative_integer_counts": true,
+  "genotype_strings_match_source": true,
+  "original_atlas_check": {
+    "n_cells": 169,
+    "n_published_classes": 36,
+    "n_donors": 63,
+    "exact_counts_match": true,
+    "genotypes_match": true,
+    "published_labels_match": true,
+    "source_row_matches": true,
+    "original_published_hvg_gene_set_matches": true
+  },
+  "batch_registry_order_preserved": true,
+  "batch_codes_exact": true,
+  "unlabeled_cells": 9627,
+  "probability_columns_match_checkpoint_classes": true,
+  "class_count": 36,
+  "saved_recomputed_probability_max_abs_diff": 0.0,
+  "saved_recomputed_latent_max_abs_diff": 0.0,
+  "predicted_classes": 13,
+  "exact_label_agreement": 0.618261140542225,
+  "classifier_repr": "Classifier(\n  (classifier): Sequential(\n    (0): FCLayers(\n      (fc_layers): Sequential(\n        (Layer 0): Sequential(\n          (0): Linear(in_features=10, out_features=128, bias=True)\n          (1): None\n          (2): LayerNorm((128,), eps=1e-05, elementwise_affine=False, bias=False)\n          (3): ReLU()\n          (4): Dropout(p=0.1, inplace=False)\n        )\n        (Layer 1): Sequential(\n          (0): Linear(in_features=128, out_features=128, bias=True)\n          (1): None\n          (2): LayerNorm((128,), eps=1e-05, elementwise_affine=False, bias=False)\n          (3): ReLU()\n          (4): Dropout(p=0.1, inplace=False)\n        )\n      )\n    )\n    (1): Linear(in_features=128, out_features=36, bias=True)\n    (2): Softmax(dim=-1)\n  )\n)",
+  "classifier_logits_flag": false,
+  "model_init_params": {
+    "kwargs": {
+      "model_kwargs": {
+        "latent_distribution": "normal",
+        "encode_covariates": true,
+        "deeply_inject_covariates": false,
+        "use_layer_norm": "both",
+        "use_batch_norm": "none"
+      }
+    },
+    "non_kwargs": {
+      "n_hidden": 128,
+      "n_latent": 10,
+      "n_layers": 2,
+      "dropout_rate": 0.1,
+      "dispersion": "gene",
+      "gene_likelihood": "zinb",
+      "use_observed_lib_size": true,
+      "linear_classifier": false,
+      "datamodule": null
+    }
+  },
+  "old_formula_current_components_max_abs_diff": 0.0,
+  "all_loaded_weights_exact": true,
+  "historical_comparison": {
+    "n_cells": 169,
+    "n_classes_represented": 36,
+    "n_donors": 63,
+    "max_probability_abs_difference": 0.0,
+    "same_predicted_label_fraction": 1.0,
+    "max_latent_abs_difference": 0.0,
+    "legacy_predicted_class_count": 13
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "source_portal": "https://www.reproductivecellatlas.org/endometrium_reference.html",
+  "paper_doi": "10.1038/s41588-024-01873-w",
+  "provenance_review_date": "2026-11-28",
+  "checksum_verification_date": "2026-11-28",
+  "acquisition": {
+    "reported_method": "wget on Ubuntu; confirmed by analyst in conversation",
+    "original_download_date": null,
+    "original_wget_commands": null,
+    "historical_download_log_available": false,
+    "missing_history_reason": "Analyst confirmed original commands/logs and download date were not recorded",
+    "download_time_agreement": "Analyst reports that no data-use agreement had to be submitted; no contemporaneous agreement or licence record is available",
+    "note": "Filesystem timestamps are not treated as evidence of download date. Published download commands are reconstructed, not original logs."
+  },
+  "redistribution": {
+    "status": "Not redistributed; direct source access and local regeneration documented",
+    "dataset_specific_license": "Not established from reviewed portal and linked general terms",
+    "permission_or_prohibition_conclusion": "Unresolved; no categorical prohibition inferred",
+    "terms_url": "https://www.sanger.ac.uk/terms-of-use/"
+  },
+  "sampling": {
+    "n_per_modality": 10000,
+    "seed": 42,
+    "rare_floor": 100,
+    "stratum_floor": 1,
+    "script": "scripts/subsample_heca.py"
+  },
+  "files": [
+    {
+      "role": "original_source",
+      "modality": "cells",
+      "filename": "endometriumAtlasV2_cells_with_counts.h5ad",
+      "expected_path": "data/source/endometriumAtlasV2_cells_with_counts.h5ad",
+      "source_url": "https://cellgeni.cog.sanger.ac.uk/vento/reproductivecellatlas/endometriumAtlasV2_cells_with_counts.h5ad",
+      "size_bytes": 16012377883,
+      "sha256": "16fafb47faa64901c4cba375e139e61444c35f9cb6140cd2b1d7fa8dd6590f66",
+      "checksum_origin": "Computed from local original; matches earlier D:/HECA/DATA.md record; not provider-supplied",
+      "shape": [
+        313527,
+        17736
+      ],
+      "expression_location": "layers/counts",
+      "expression_kind": "counts"
+    },
+    {
+      "role": "derived_subset",
+      "modality": "cells",
+      "filename": "heca_cells_10000.h5ad",
+      "expected_path": "data/processed/heca_cells_10000.h5ad",
+      "size_bytes": 139167141,
+      "sha256": "d59c4da930fa40764a90beaaa3239214adb8496a494e9c497f58bb6854687e31",
+      "checksum_origin": "Computed from current local derived artifact",
+      "shape": [
+        10000,
+        17736
+      ],
+      "expression_location": "X",
+      "expression_kind": "counts",
+      "ordered_selected_ids_sha256": "4f39479684b4182f05c5a7ef93583f819c5ea2d629ffb8ebb4bde9ba16e517fe",
+      "sampling_manifest": "reports/sampling/heca_cells_10000.manifest.json"
+    },
+    {
+      "role": "original_source",
+      "modality": "nuclei",
+      "filename": "endometriumAtlasV2_nuclei.h5ad",
+      "expected_path": "data/source/endometriumAtlasV2_nuclei.h5ad",
+      "source_url": "https://cellgeni.cog.sanger.ac.uk/vento/reproductivecellatlas/endometriumAtlasV2_nuclei.h5ad",
+      "size_bytes": 8739186814,
+      "sha256": "6e93b77ef133b516785d027656916a9a52c6281884c7384726881bbbe1208320",
+      "checksum_origin": "Computed from local original; matches earlier D:/HECA/DATA.md record; not provider-supplied",
+      "shape": [
+        312246,
+        33578
+      ],
+      "expression_location": "X",
+      "expression_kind": "published_log_normalized"
+    },
+    {
+      "role": "derived_subset",
+      "modality": "nuclei",
+      "filename": "heca_nuclei_10000.h5ad",
+      "expected_path": "data/processed/heca_nuclei_10000.h5ad",
+      "size_bytes": 173010160,
+      "sha256": "ae2da0d3b796ec9505e48a005cfa60ccca7b4c61ac7d174011a4058fc2c08589",
+      "checksum_origin": "Computed from current local derived artifact",
+      "shape": [
+        10000,
+        33578
+      ],
+      "expression_location": "X",
+      "expression_kind": "published_log_normalized",
+      "ordered_selected_ids_sha256": "92203dc8b28a83381ba46b3c5620a396689451f3580353a7dda3c97edf9660d7",
+      "sampling_manifest": "reports/sampling/heca_nuclei_10000.manifest.json"
+    }
+  ],
+  "reviewed_mesenchymal_handoff": {
+    "manifest": "data/mesenchymal_handoff_manifest.json",
+    "documentation": "docs/MESENCHYMAL_HANDOFF.md",
+    "availability": "Local verified package; no public download currently provided"
+  }
+}

@@ -1,0 +1,49 @@
+contrast,state,uncertainty,min_cells_per_capture,stages_A,stages_B,n_donors_A,n_donors_B,n_donors_in_both,n_captures_A,n_captures_B,n_cells_A,n_cells_B,shared_studies,n_shared_strata,best_shared_stratum_min_donors,screening_status
+early_vs_mid_secretory,dHormones,retain_discordant,20,Secretory Early,Secretory Mid,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+mid_vs_late_secretory,dHormones,retain_discordant,20,Secretory Mid,Secretory Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_late_secretory,dHormones,retain_discordant,20,Secretory Early,Secretory Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_earlymid_secretory,dHormones,retain_discordant,20,Secretory Early,Secretory Early-Mid,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+menstrual_vs_proliferative,dHormones,retain_discordant,20,Menstrual,Proliferative Early | Proliferative | Proliferative Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+proliferative_vs_secretory,dHormones,retain_discordant,20,Proliferative Early | Proliferative | Proliferative Late,Secretory Early | Secretory Early-Mid | Secretory Mid | Secretory Late | Secretory,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_mid_secretory,dStromal,retain_discordant,20,Secretory Early,Secretory Mid,1,4,0,1,5,24,222,Wang,1,1,descriptive_insufficient_donors
+mid_vs_late_secretory,dStromal,retain_discordant,20,Secretory Mid,Secretory Late,4,0,0,5,0,222,0,,0,0,descriptive_insufficient_donors
+early_vs_late_secretory,dStromal,retain_discordant,20,Secretory Early,Secretory Late,1,0,0,1,0,24,0,,0,0,descriptive_insufficient_donors
+early_vs_earlymid_secretory,dStromal,retain_discordant,20,Secretory Early,Secretory Early-Mid,1,2,0,1,2,24,70,Wang,1,1,descriptive_insufficient_donors
+menstrual_vs_proliferative,dStromal,retain_discordant,20,Menstrual,Proliferative Early | Proliferative | Proliferative Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+proliferative_vs_secretory,dStromal,retain_discordant,20,Proliferative Early | Proliferative | Proliferative Late,Secretory Early | Secretory Early-Mid | Secretory Mid | Secretory Late | Secretory,0,9,0,0,10,0,393,,0,0,descriptive_insufficient_donors
+early_vs_mid_secretory,dStromal_early,retain_discordant,20,Secretory Early,Secretory Mid,4,1,0,5,1,193,28,Huang,1,1,descriptive_insufficient_donors
+mid_vs_late_secretory,dStromal_early,retain_discordant,20,Secretory Mid,Secretory Late,1,0,0,1,0,28,0,,0,0,descriptive_insufficient_donors
+early_vs_late_secretory,dStromal_early,retain_discordant,20,Secretory Early,Secretory Late,4,0,0,5,0,193,0,,0,0,descriptive_insufficient_donors
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,20,Secretory Early,Secretory Early-Mid,4,2,0,5,2,193,96,Wang,1,1,descriptive_insufficient_donors
+menstrual_vs_proliferative,dStromal_early,retain_discordant,20,Menstrual,Proliferative Early | Proliferative | Proliferative Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+proliferative_vs_secretory,dStromal_early,retain_discordant,20,Proliferative Early | Proliferative | Proliferative Late,Secretory Early | Secretory Early-Mid | Secretory Mid | Secretory Late | Secretory,0,8,0,0,9,0,338,,0,0,descriptive_insufficient_donors
+early_vs_mid_secretory,dStromal_late,retain_discordant,20,Secretory Early,Secretory Mid,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+mid_vs_late_secretory,dStromal_late,retain_discordant,20,Secretory Mid,Secretory Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_late_secretory,dStromal_late,retain_discordant,20,Secretory Early,Secretory Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_earlymid_secretory,dStromal_late,retain_discordant,20,Secretory Early,Secretory Early-Mid,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+menstrual_vs_proliferative,dStromal_late,retain_discordant,20,Menstrual,Proliferative Early | Proliferative | Proliferative Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+proliferative_vs_secretory,dStromal_late,retain_discordant,20,Proliferative Early | Proliferative | Proliferative Late,Secretory Early | Secretory Early-Mid | Secretory Mid | Secretory Late | Secretory,0,1,0,0,1,0,175,,0,0,descriptive_insufficient_donors
+early_vs_mid_secretory,dStromal_mid,retain_discordant,20,Secretory Early,Secretory Mid,0,2,0,0,3,0,169,,0,0,descriptive_insufficient_donors
+mid_vs_late_secretory,dStromal_mid,retain_discordant,20,Secretory Mid,Secretory Late,2,0,0,3,0,169,0,,0,0,descriptive_insufficient_donors
+early_vs_late_secretory,dStromal_mid,retain_discordant,20,Secretory Early,Secretory Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_earlymid_secretory,dStromal_mid,retain_discordant,20,Secretory Early,Secretory Early-Mid,0,2,0,0,2,0,48,,0,0,descriptive_insufficient_donors
+menstrual_vs_proliferative,dStromal_mid,retain_discordant,20,Menstrual,Proliferative Early | Proliferative | Proliferative Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+proliferative_vs_secretory,dStromal_mid,retain_discordant,20,Proliferative Early | Proliferative | Proliferative Late,Secretory Early | Secretory Early-Mid | Secretory Mid | Secretory Late | Secretory,0,4,0,0,5,0,217,,0,0,descriptive_insufficient_donors
+early_vs_mid_secretory,eStromal,retain_discordant,20,Secretory Early,Secretory Mid,2,0,0,3,0,125,0,,0,0,descriptive_insufficient_donors
+mid_vs_late_secretory,eStromal,retain_discordant,20,Secretory Mid,Secretory Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_late_secretory,eStromal,retain_discordant,20,Secretory Early,Secretory Late,2,0,0,3,0,125,0,,0,0,descriptive_insufficient_donors
+early_vs_earlymid_secretory,eStromal,retain_discordant,20,Secretory Early,Secretory Early-Mid,2,1,0,3,1,125,31,,0,0,descriptive_insufficient_donors
+menstrual_vs_proliferative,eStromal,retain_discordant,20,Menstrual,Proliferative Early | Proliferative | Proliferative Late,1,14,0,1,15,22,1098,,0,0,descriptive_insufficient_donors
+proliferative_vs_secretory,eStromal,retain_discordant,20,Proliferative Early | Proliferative | Proliferative Late,Secretory Early | Secretory Early-Mid | Secretory Mid | Secretory Late | Secretory,14,3,0,15,4,1098,156,Huang | Lai | Mareckova,3,1,replicated_overall_review_confounding
+early_vs_mid_secretory,eStromal_MMPs,retain_discordant,20,Secretory Early,Secretory Mid,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+mid_vs_late_secretory,eStromal_MMPs,retain_discordant,20,Secretory Mid,Secretory Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_late_secretory,eStromal_MMPs,retain_discordant,20,Secretory Early,Secretory Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_earlymid_secretory,eStromal_MMPs,retain_discordant,20,Secretory Early,Secretory Early-Mid,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+menstrual_vs_proliferative,eStromal_MMPs,retain_discordant,20,Menstrual,Proliferative Early | Proliferative | Proliferative Late,1,0,0,1,0,30,0,,0,0,descriptive_insufficient_donors
+proliferative_vs_secretory,eStromal_MMPs,retain_discordant,20,Proliferative Early | Proliferative | Proliferative Late,Secretory Early | Secretory Early-Mid | Secretory Mid | Secretory Late | Secretory,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_mid_secretory,eStromal_cycling,retain_discordant,20,Secretory Early,Secretory Mid,1,0,0,1,0,26,0,,0,0,descriptive_insufficient_donors
+mid_vs_late_secretory,eStromal_cycling,retain_discordant,20,Secretory Mid,Secretory Late,0,0,0,0,0,0,0,,0,0,descriptive_insufficient_donors
+early_vs_late_secretory,eStromal_cycling,retain_discordant,20,Secretory Early,Secretory Late,1,0,0,1,0,26,0,,0,0,descriptive_insufficient_donors
+early_vs_earlymid_secretory,eStromal_cycling,retain_discordant,20,Secretory Early,Secretory Early-Mid,1,0,0,1,0,26,0,,0,0,descriptive_insufficient_donors
+menstrual_vs_proliferative,eStromal_cycling,retain_discordant,20,Menstrual,Proliferative Early | Proliferative | Proliferative Late,0,1,0,0,1,0,38,,0,0,descriptive_insufficient_donors
+proliferative_vs_secretory,eStromal_cycling,retain_discordant,20,Proliferative Early | Proliferative | Proliferative Late,Secretory Early | Secretory Early-Mid | Secretory Mid | Secretory Late | Secretory,1,1,0,1,1,38,26,,0,0,descriptive_insufficient_donors

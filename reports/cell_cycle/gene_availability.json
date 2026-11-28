@@ -1,0 +1,22 @@
+{
+  "n_genes_available": 17697,
+  "seed_genes": [
+    "CDK1",
+    "MKI67",
+    "CCNB2",
+    "PCNA"
+  ],
+  "seeds_present": [],
+  "seeds_missing": [
+    "CCNB2",
+    "CDK1",
+    "MKI67",
+    "PCNA"
+  ],
+  "can_rederive_seed_cluster": false,
+  "S_reference_present": 31,
+  "S_reference_total": 43,
+  "G2M_reference_present": 11,
+  "G2M_reference_total": 54,
+  "interpretation": "Absence may reflect upstream gene filtering; do not silently infer a new exclusion set or rely on truncated scoring markers."
+}

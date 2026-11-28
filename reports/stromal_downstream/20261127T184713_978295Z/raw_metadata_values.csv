@@ -1,0 +1,48 @@
+field,value,n_cells
+Stage,Hormones,324
+Stage,Hormones (Inactive),121
+Stage,Hormones (Proliferative Early),94
+Stage,Hormones (Secretory Early),8
+Stage,Hormones Menstrual,119
+Stage,Menopause_Hormones,11
+Stage,Menstrual,73
+Stage,Proliferative,1359
+Stage,Proliferative Disordered,49
+Stage,Proliferative Early,440
+Stage,Proliferative Late,80
+Stage,Secretory,307
+Stage,Secretory Early,598
+Stage,Secretory Early-Mid,517
+Stage,Secretory Late,35
+Stage,Secretory Mid,687
+dataset,Mareckova,1413
+dataset,GarciaAlonso,735
+dataset,Wang,438
+dataset,Tan,461
+dataset,Fonseca,605
+dataset,Huang,893
+dataset,Lai,277
+Group,Ctrl_Superficial,1890
+Group,Ctrl_whole_uterus,711
+Group,Endo_Superficial,2221
+Hormonal treatment,-,109
+Hormonal treatment,Desogestrel,119
+Hormonal treatment,Mirena coil,44
+Hormonal treatment,Progesterone and estrogen pellets,11
+Hormonal treatment,Wiley protocol(estrogen and testosterone creams and progesterone on days 14-28),151
+Hormonal treatment,nan,4036
+Hormonal treatment,norethindrone/E2:1/10,154
+Hormonal treatment,norethindrone/E2:1/20,198
+Biopsy_type,Superficial_Eutopic,4111
+Biopsy_type,Whole_Uterus,711
+Treatment,ColdDig_LiveSort,461
+Treatment,Coll.+Trypsin,1149
+Treatment,Collagenase,2050
+Treatment,Trypsin,280
+Treatment,Unknown,277
+Treatment,nan,605
+Endometrial_pathology,C,2601
+Endometrial_pathology,E,1515
+Endometrial_pathology,E + A,380
+Endometrial_pathology,E + A + F,104
+Endometrial_pathology,E + F,222

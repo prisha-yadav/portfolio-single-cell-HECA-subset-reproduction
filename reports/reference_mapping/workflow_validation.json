@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "scope": "63-donor temporary roundtrip fixture; synthetic manual disagreement and existing latent values; not the users full analysis",
+  "notebook_code_cells_compiled": true,
+  "manifest_roundtrip": true,
+  "original_obs_unchanged": true,
+  "manual_labels_and_existing_latent_preserved": true,
+  "missing_label_guard": true,
+  "overwrite_guard": true
+}

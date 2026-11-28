@@ -1,0 +1,6 @@
+model,contrast,design,n_proliferative,n_secretory,n_genes_retained,n_genes_with_padj,n_FDR05,n_higher_secretory,n_higher_proliferative
+main,Secretory / Proliferative,~ dataset + Group + phase_group,14,3,9630,7763,247,135,112
+restricted,Secretory / Proliferative,~ dataset + Group + phase_group,10,3,9630,8322,328,187,141
+omit_FX9006,Secretory / Proliferative,~ dataset + Group + phase_group,10,2,9630,7016,255,157,98
+omit_GSM5572238,Secretory / Proliferative,~ dataset + Group + phase_group,10,2,9630,7016,199,113,86
+omit_GSM6605431,Secretory / Proliferative,~ dataset + Group + phase_group,10,2,9630,9630,103,66,37

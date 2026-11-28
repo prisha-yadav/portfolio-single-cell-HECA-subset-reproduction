@@ -1,0 +1,1690 @@
+genotype,sample,Stage,Binary Stage,Group,celltype,n_source
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,SOX9_basalis,1
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,SOX9_functionalis_II,250
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,SOX9_luminal,9
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,Cycling,6
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,preGlandular,1
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,preCiliated,10
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,Ciliated,147
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,eHormones,19
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,uSMCs,91
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,mPV,63
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,ePV_1a,1
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,ePV_1b,46
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,ePV_2,229
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,eStromal_MMPs,15
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,eStromal,4938
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,eStromal_cycling,488
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,dStromal_early,75
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,dStromal_mid,24
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,dStromal_late,4
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,Fibroblast_basalis,4
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,sHormones,31
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,Immune_Lymphoid,306
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,Immune_Myeloid,237
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,Venous,289
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,Arterial,36
+A13,4861STDY7387181,Proliferative,Proliferative,Ctrl_whole_uterus,Lymphatic,12
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,SOX9_basalis,1
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,SOX9_functionalis_II,238
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,SOX9_luminal,8
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,Cycling,5
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,preCiliated,13
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,Ciliated,141
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,eHormones,24
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,uSMCs,85
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,mPV,87
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,ePV_1a,2
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,ePV_1b,26
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,ePV_2,205
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,eStromal_MMPs,20
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,eStromal,4826
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,eStromal_cycling,526
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,dStromal_early,50
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,dStromal_mid,23
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,dStromal_late,5
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,Fibroblast_basalis,3
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,sHormones,18
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,Immune_Lymphoid,346
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,Immune_Myeloid,200
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,Venous,294
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,Arterial,33
+A13,4861STDY7387182,Proliferative,Proliferative,Ctrl_whole_uterus,Lymphatic,9
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Glandular,46
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Glandular_secretory,2
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Luminal,2
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,eHormones,1
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,uSMCs,480
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,mPV,349
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,ePV_1a,155
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,ePV_1b,2
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,ePV_2,87
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,eStromal,6
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,eStromal_cycling,13
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,dStromal_early,1
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,dStromal_mid,23
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Fibroblast_basalis,39
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Immune_Lymphoid,32
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Immune_Myeloid,5
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Venous,496
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Arterial,61
+A30,4861STDY7771115,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Lymphatic,5
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Glandular,210
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Glandular_secretory,17
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Glandular_secretory_FGF7,1
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Luminal,22
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Ciliated,1
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,uSMCs,338
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,mPV,9
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,ePV_1a,7
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,ePV_1b,1
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,ePV_2,3
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,eStromal,2
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,eStromal_cycling,2
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,dStromal_early,1
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,dStromal_mid,17
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,dStromal_late,5
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Immune_Myeloid,3
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Venous,860
+A30,4861STDY7771123,Secretory Early-Mid,Secretory,Ctrl_whole_uterus,Arterial,186
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,SOX9_basalis,1
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,SOX9_functionalis_II,58
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,SOX9_luminal,2
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,Cycling,2
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,preGlandular,55
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,Glandular,6
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,preLuminal,1
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,Ciliated,24
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,MUC5B,1
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,eHormones,146
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,uSMCs,376
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,mPV,799
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,ePV_1a,1178
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,ePV_1b,13
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,ePV_2,62
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,eStromal_MMPs,4
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,eStromal,36
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,dStromal_early,4
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,dStromal_mid,33
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,dStromal_late,6
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,Fibroblast_basalis,243
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,sHormones,1
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,Immune_Lymphoid,194
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,Immune_Myeloid,4
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,Venous,1524
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,Arterial,446
+A70,HCA_A_RepT_RNA13247830,Proliferative,Proliferative,Ctrl_whole_uterus,Lymphatic,5
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,SOX9_functionalis_II,27
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,SOX9_luminal,132
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Cycling,24
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,preGlandular,2
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Glandular,2
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Glandular_secretory,5
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,preLuminal,12
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Luminal,5
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,preCiliated,18
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Ciliated,147
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,MUC5B,47
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,eHormones,1804
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,ePV_2,5
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,eStromal_MMPs,102
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,eStromal,15
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,eStromal_cycling,1
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,dStromal_early,3
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,dStromal_mid,4
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,HOXA13,1
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,sHormones,10
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Immune_Lymphoid,244
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Immune_Myeloid,211
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Venous,23
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Arterial,1
+C01,C01_Ctrl,Hormones,Hormones,Ctrl_Superficial,Lymphatic,3
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,SOX9_functionalis_II,2
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,SOX9_luminal,10
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Cycling,2
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Glandular,2
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Glandular_secretory,1
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Luminal,44
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Ciliated,212
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,MUC5B,190
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,eHormones,2601
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,mPV,4
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,ePV_2,196
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,eStromal_MMPs,18
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,eStromal,7
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,dStromal_early,1
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,dStromal_mid,5
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,dStromal_late,2
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,HOXA13,6
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,sHormones,687
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Immune_Lymphoid,791
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Immune_Myeloid,128
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Venous,717
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Arterial,15
+C02,C02_Ctrl,Hormones (Proliferative Early),Hormones,Ctrl_Superficial,Lymphatic,41
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,SOX9_basalis,4
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_I,2
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,143
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,SOX9_luminal,16
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,Cycling,5
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,preLuminal,1
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,Ciliated,30
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,MUC5B,81
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,KRT5,18
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,eHormones,1285
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,ePV_1b,3
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,ePV_2,386
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,eStromal_MMPs,897
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,eStromal,17
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,eStromal_cycling,1
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,dStromal_early,1
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,dStromal_mid,2
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,dStromal_late,2
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,HOXA13,14
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,723
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,691
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,Venous,211
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,Arterial,3
+C03,C03_Ctrl,Proliferative,Proliferative,Ctrl_Superficial,Lymphatic,3
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,SOX9_functionalis_II,4
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,SOX9_luminal,1
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,Cycling,2
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,Ciliated,22
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,MUC5B,20
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,KRT5,15
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,eHormones,135
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,ePV_1b,17
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,ePV_2,139
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,eStromal_MMPs,1513
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,eStromal,41
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,dStromal_early,11
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,dStromal_mid,6
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,dStromal_late,2
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,HOXA13,1
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,sHormones,5
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,Immune_Lymphoid,1510
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,Immune_Myeloid,235
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,Venous,107
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,Arterial,1
+E01,E01_EuE,Menstrual,Menstrual,Endo_Superficial,Lymphatic,7
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,Glandular_secretory,3
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,Glandular_secretory_FGF7,3
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,preLuminal,1
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,ePV_1b,12
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,ePV_2,58
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,eStromal_MMPs,18
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,eStromal,56
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,eStromal_cycling,2
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_early,68
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_mid,3542
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_late,197
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,sHormones,43
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,444
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,109
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,Venous,45
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,Arterial,1
+E1,MRC_Endo8625698,Secretory Mid,Secretory,Ctrl_Superficial,Lymphatic,1
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,preGlandular,1
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,Glandular,16
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,Glandular_secretory,158
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,Glandular_secretory_FGF7,8
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,Luminal,7
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,MUC5B,1
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,eHormones,28
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,mPV,2
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,ePV_1b,142
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,ePV_2,44
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,eStromal_MMPs,8
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,eStromal,47
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_early,27
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_mid,1485
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_late,224
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,sHormones,3
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,dHormones,1
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,321
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,26
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,Venous,65
+E1,MRC_Endo8625699,Secretory Mid,Secretory,Ctrl_Superficial,Arterial,7
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,SOX9_functionalis_II,17
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,SOX9_luminal,9
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Cycling,235
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,preGlandular,489
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,preLuminal,12
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,preCiliated,8
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Ciliated,36
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,MUC5B,183
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,KRT5,25
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,eHormones,46
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,ePV_1b,2
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,ePV_2,38
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,eStromal_MMPs,5
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,eStromal,1189
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,eStromal_cycling,185
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,dStromal_early,271
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,dStromal_mid,75
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,HOXA13,9
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,sHormones,31
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Immune_Lymphoid,245
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Immune_Myeloid,519
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Venous,59
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Arterial,6
+E02,E02_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Lymphatic,5
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,preGlandular,1
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular,8
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,Ciliated,1
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,eHormones,2
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_1b,9
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_2,15
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_MMPs,9
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal,35
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_cycling,3
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_early,193
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_mid,497
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,sHormones,1
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,63
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,19
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,Venous,17
+E2,MRC_Endo8712024,Secretory Early-Mid,Secretory,Ctrl_Superficial,Arterial,1
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,preGlandular,7
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular,84
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular_secretory,1
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,preLuminal,1
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,Luminal,9
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,eHormones,2
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,uSMCs,1
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_1b,8
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_2,15
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_MMPs,3
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal,31
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_cycling,1
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_early,151
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_mid,1156
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_late,16
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,sHormones,3
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,29
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,9
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,Venous,6
+E2,MRC_Endo8712032,Secretory Early-Mid,Secretory,Ctrl_Superficial,Arterial,4
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,SOX9_functionalis_II,11
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,SOX9_luminal,6
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,preGlandular,3
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Glandular,1
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Glandular_secretory,1
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,preLuminal,4
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Luminal,4
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,preCiliated,1
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Ciliated,13
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,MUC5B,154
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,KRT5,24
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eHormones,756
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,mPV,5
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,ePV_1a,1
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,ePV_1b,8
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,ePV_2,64
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eStromal_MMPs,103
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eStromal,54
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eStromal_cycling,9
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,dStromal_early,8
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,dStromal_mid,7
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,HOXA13,33
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,sHormones,1108
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Immune_Lymphoid,693
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Immune_Myeloid,292
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Venous,269
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Arterial,9
+E03,E03_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Lymphatic,83
+E3,MRC_Endo8715415,Proliferative,Proliferative,Ctrl_Superficial,MUC5B,10
+E3,MRC_Endo8715415,Proliferative,Proliferative,Ctrl_Superficial,HOXA13,4
+E3,MRC_Endo8715415,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,395
+E3,MRC_Endo8715415,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,17
+E3,MRC_Endo8715415,Proliferative,Proliferative,Ctrl_Superficial,Venous,5
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,SOX9_basalis,2
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_I,4
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,738
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,SOX9_luminal,100
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,Cycling,382
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,preGlandular,4
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,preLuminal,2
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,Luminal,1
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,preCiliated,1
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,Ciliated,3
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,MUC5B,60
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,KRT5,34
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,eHormones,13
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,ePV_1b,99
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,ePV_2,126
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,eStromal_MMPs,15
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,eStromal,1389
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,eStromal_cycling,36
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,dStromal_early,6
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,dStromal_mid,19
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,dStromal_late,3
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,HOXA13,191
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,sHormones,6
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,499
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,32
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,Venous,134
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,Arterial,9
+E3,MRC_Endo8715416,Proliferative,Proliferative,Ctrl_Superficial,Lymphatic,1
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,SOX9_functionalis_II,1
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,SOX9_luminal,2
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,Cycling,3
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,Glandular_secretory,4
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,Ciliated,8
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,MUC5B,65
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,KRT5,66
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,eHormones,145
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,uSMCs,5
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,mPV,17
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,ePV_1a,3
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,ePV_1b,1
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,ePV_2,11
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,eStromal_MMPs,17
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,eStromal,2
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,eStromal_cycling,4
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,dStromal_mid,24
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,dStromal_late,13
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,Fibroblast_basalis,20
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,HOXA13,13
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,sHormones,191
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,dHormones,2
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,Immune_Lymphoid,1218
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,Immune_Myeloid,901
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,Venous,32
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,Arterial,1
+E04,E04_EuE,Hormones,Hormones,Endo_Superficial,Lymphatic,43
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,SOX9_functionalis_II,1
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,SOX9_luminal,2
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Glandular_secretory,5
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Luminal,1
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Ciliated,3
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,eHormones,377
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,mPV,1
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,ePV_1a,1
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,ePV_2,32
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,eStromal_MMPs,6
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,eStromal,19
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,dStromal_early,9
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,dStromal_mid,20
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,sHormones,267
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Immune_Lymphoid,1134
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Immune_Myeloid,101
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Venous,196
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Arterial,2
+E05,E05_EuE,Hormones (Proliferative Early),Hormones,Endo_Superficial,Lymphatic,1
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,SOX9_basalis,1
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,SOX9_functionalis_II,98
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,SOX9_luminal,7
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,Cycling,134
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,preGlandular,356
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,preLuminal,1
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,preCiliated,14
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,Ciliated,98
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,MUC5B,65
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,KRT5,14
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,eHormones,232
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,mPV,1
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,ePV_1b,15
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,ePV_2,118
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,eStromal_MMPs,9
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,eStromal,1231
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,eStromal_cycling,347
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,dStromal_early,22
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,dStromal_mid,1
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,dStromal_late,1
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,HOXA13,414
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,sHormones,13
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,Immune_Lymphoid,192
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,Immune_Myeloid,120
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,Venous,190
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,Arterial,3
+E06,E06_EuE,Hormones,Hormones,Endo_Superficial,Lymphatic,5
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,SOX9_basalis,1
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,SOX9_luminal,1
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Glandular,2
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Glandular_secretory,1
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Luminal,5
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Ciliated,14
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,MUC5B,67
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,KRT5,7
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eHormones,149
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,ePV_1a,1
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,ePV_1b,1
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,ePV_2,61
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eStromal_MMPs,43
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eStromal,126
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eStromal_cycling,40
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,dStromal_early,45
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,dStromal_mid,19
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,dStromal_late,5
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,HOXA13,6
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,sHormones,1363
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Immune_Lymphoid,328
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Immune_Myeloid,121
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Venous,198
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Arterial,5
+E07,E07_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Lymphatic,20
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,SOX9_functionalis_II,2
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,SOX9_luminal,4
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Cycling,3
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,preGlandular,36
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Glandular,2
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,preLuminal,1
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Luminal,4
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,preCiliated,1
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Ciliated,21
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,MUC5B,48
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,KRT5,13
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eHormones,343
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,mPV,1
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,ePV_1b,1
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,ePV_2,9
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eStromal_MMPs,5
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,eStromal,6
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,dStromal_early,2
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,dStromal_mid,7
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,HOXA13,17
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,sHormones,6
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Immune_Lymphoid,1090
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Immune_Myeloid,224
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Venous,36
+E08,E08_EuE,Hormones (Inactive),Hormones,Endo_Superficial,Lymphatic,10
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,SOX9_functionalis_II,2
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,Glandular,48
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,Glandular_secretory,229
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,Glandular_secretory_FGF7,12
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,preLuminal,5
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,Luminal,13
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,Ciliated,172
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,MUC5B,106
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,KRT5,121
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,eHormones,2100
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,ePV_1b,22
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,ePV_2,29
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,dStromal_early,3
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,dStromal_mid,64
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,dStromal_late,4
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,HOXA13,8
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,sHormones,1
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,Immune_Lymphoid,436
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,Immune_Myeloid,133
+E09,E09_EuE,Hormones (Secretory Early),Hormones,Endo_Superficial,Venous,33
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,SOX9_functionalis_II,3
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,Cycling,19
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,preGlandular,276
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,preLuminal,14
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,Ciliated,26
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,eHormones,4
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,ePV_1b,38
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,ePV_2,96
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,eStromal_MMPs,3
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,eStromal,146
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,eStromal_cycling,77
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,dStromal_early,1849
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,dStromal_mid,42
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,dStromal_late,3
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,sHormones,24
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,Immune_Lymphoid,21
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,Immune_Myeloid,9
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,Venous,55
+ES345,FRZFRESH_GX25_ES345,Secretory Early,Secretory,Ctrl_Superficial,Arterial,10
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,SOX9_functionalis_II,15
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,SOX9_luminal,20
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,Cycling,101
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,preGlandular,1876
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,Glandular,20
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,preLuminal,223
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,Luminal,5
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,preCiliated,1
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,Ciliated,51
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,eHormones,12
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,ePV_1b,2
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,ePV_2,1
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,eStromal,1
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,dStromal_early,11
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,dStromal_mid,1
+ES345,FRZFRESH_GX26_ES345,Secretory Early,Secretory,Ctrl_Superficial,Arterial,1
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,SOX9_functionalis_II,6
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,Cycling,45
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,preGlandular,439
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,preLuminal,11
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,Luminal,1
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,Ciliated,16
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,eHormones,1
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,ePV_1b,81
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,ePV_2,134
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,eStromal_MMPs,2
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,eStromal,83
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,eStromal_cycling,24
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,dStromal_early,2116
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,dStromal_mid,45
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,sHormones,3
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,Immune_Lymphoid,56
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,Immune_Myeloid,22
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,Venous,178
+ES345,FRZFRESH_GX27_ES345,Secretory Early,Secretory,Ctrl_Superficial,Arterial,6
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,SOX9_functionalis_II,6
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,SOX9_luminal,19
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,Cycling,108
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,preGlandular,1551
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,Glandular,5
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,preLuminal,89
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,Luminal,7
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,Ciliated,26
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,eHormones,4
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,ePV_1b,9
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,eStromal,1
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,dStromal_early,11
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,Immune_Lymphoid,2
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,Venous,4
+ES345,FRZFRESH_GX28_ES345,Secretory Early,Secretory,Ctrl_Superficial,Arterial,2
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,187
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,SOX9_luminal,12
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,Cycling,9
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,Glandular,1
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,preCiliated,2
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,Ciliated,17
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,eHormones,27
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,ePV_1b,9
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,ePV_2,40
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,eStromal_MMPs,10
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,eStromal,489
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,eStromal_cycling,138
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,dStromal_early,12
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,sHormones,8
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,118
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,49
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,Venous,40
+FX1119,UA_Endo12680031_FX1119,Proliferative,Proliferative,Ctrl_Superficial,Arterial,1
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,ePV_1a,1
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,ePV_1b,6
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,ePV_2,73
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,eStromal_MMPs,9
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,eStromal,2925
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,eStromal_cycling,455
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,dStromal_early,28
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,dStromal_mid,23
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,sHormones,4
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,Immune_Lymphoid,610
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,Immune_Myeloid,180
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,Venous,35
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,Arterial,2
+FX1125,UA_Endo10298210_FX1125,Proliferative,Proliferative,Endo_Superficial,Lymphatic,1
+FX1125,UA_Endo10298211_FX1125,Proliferative,Proliferative,Endo_Superficial,SOX9_functionalis_II,23
+FX1125,UA_Endo10298211_FX1125,Proliferative,Proliferative,Endo_Superficial,SOX9_luminal,3
+FX1125,UA_Endo10298211_FX1125,Proliferative,Proliferative,Endo_Superficial,Cycling,12
+FX1125,UA_Endo10298211_FX1125,Proliferative,Proliferative,Endo_Superficial,eHormones,1
+FX1125,UA_Endo10298211_FX1125,Proliferative,Proliferative,Endo_Superficial,eStromal,1
+FX1125,UA_Endo10298211_FX1125,Proliferative,Proliferative,Endo_Superficial,Immune_Lymphoid,4
+FX1125,UA_Endo10298211_FX1125,Proliferative,Proliferative,Endo_Superficial,Immune_Myeloid,1
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,37
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,SOX9_luminal,1
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,Cycling,4
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,eHormones,2
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,ePV_1b,53
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,ePV_2,317
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,eStromal_MMPs,2
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,eStromal,4067
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,eStromal_cycling,594
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,dStromal_early,474
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,dStromal_mid,26
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,dStromal_late,1
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,HOXA13,5
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,sHormones,21
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,268
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,98
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,Venous,290
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,Arterial,12
+FX1146,UA_Endo9426399_FX1146,Proliferative,Proliferative,Ctrl_Superficial,Lymphatic,1
+FX1146,UA_Endo9426400_FX1146,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,2499
+FX1146,UA_Endo9426400_FX1146,Proliferative,Proliferative,Ctrl_Superficial,Cycling,5
+FX1146,UA_Endo9426400_FX1146,Proliferative,Proliferative,Ctrl_Superficial,Glandular,5
+FX1146,UA_Endo9426400_FX1146,Proliferative,Proliferative,Ctrl_Superficial,Ciliated,1
+FX1146,UA_Endo9426400_FX1146,Proliferative,Proliferative,Ctrl_Superficial,eHormones,1
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,SOX9_functionalis_II,1
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,Glandular,133
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,Glandular_secretory,2
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,Luminal,2
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,Ciliated,6
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,eHormones,3
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,ePV_1b,91
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,ePV_2,53
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,eStromal_MMPs,5
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,eStromal,12
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,eStromal_cycling,6
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_early,65
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_mid,4978
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_late,1
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,Immune_Lymphoid,58
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,Immune_Myeloid,21
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,Venous,63
+FX1156,UA_Endo9426401_FX1156,Secretory Mid,Secretory,Endo_Superficial,Arterial,3
+FX1156,UA_Endo9426402_FX1156,Secretory Mid,Secretory,Endo_Superficial,preGlandular,1
+FX1156,UA_Endo9426402_FX1156,Secretory Mid,Secretory,Endo_Superficial,Glandular,600
+FX1156,UA_Endo9426402_FX1156,Secretory Mid,Secretory,Endo_Superficial,Glandular_secretory,34
+FX1156,UA_Endo9426402_FX1156,Secretory Mid,Secretory,Endo_Superficial,Luminal,23
+FX1156,UA_Endo9426402_FX1156,Secretory Mid,Secretory,Endo_Superficial,eHormones,26
+FX1156,UA_Endo9426402_FX1156,Secretory Mid,Secretory,Endo_Superficial,ePV_1b,3
+FX1156,UA_Endo9426402_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_mid,3
+FX1156,UA_Endo9426402_FX1156,Secretory Mid,Secretory,Endo_Superficial,Immune_Lymphoid,2
+FX1156,UA_Endo9426402_FX1156,Secretory Mid,Secretory,Endo_Superficial,Immune_Myeloid,2
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,Glandular,21
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,Glandular_secretory,3
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,Ciliated,2
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,eHormones,3
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,ePV_1b,22
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,ePV_2,38
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,eStromal_MMPs,5
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,eStromal,44
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,eStromal_cycling,7
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_early,109
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_mid,2619
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_late,1
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,sHormones,4
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,Immune_Lymphoid,31
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,Immune_Myeloid,11
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,Venous,15
+FX1156,UA_Endo10298212_FX1156,Secretory Mid,Secretory,Endo_Superficial,Arterial,1
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,SOX9_functionalis_II,1
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,Cycling,4
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,preGlandular,17
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,Glandular,2950
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,Glandular_secretory,148
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,Glandular_secretory_FGF7,19
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,preLuminal,3
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,Luminal,128
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,Ciliated,22
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,eHormones,55
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,ePV_1b,1
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,ePV_2,1
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_early,1
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_mid,11
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,dStromal_late,1
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,Immune_Lymphoid,2
+FX1156,UA_Endo10298213_FX1156,Secretory Mid,Secretory,Endo_Superficial,Immune_Myeloid,4
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,SOX9_functionalis_II,3
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Ciliated,1
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,eHormones,2
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,ePV_1b,14
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,ePV_2,95
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,eStromal_MMPs,7
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,eStromal,1719
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,eStromal_cycling,64
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,dStromal_early,29
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,dStromal_mid,1
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,dStromal_late,2
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,sHormones,6
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Immune_Lymphoid,254
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Immune_Myeloid,85
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Venous,68
+FX1176,UA_Endo10298210_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Arterial,1
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,SOX9_functionalis_I,1
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,SOX9_functionalis_II,498
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,SOX9_luminal,213
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Cycling,53
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,preGlandular,3
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,preLuminal,1
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,preCiliated,25
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Ciliated,61
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,MUC5B,3
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,eHormones,21
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,ePV_1b,1
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Immune_Lymphoid,36
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Immune_Myeloid,1
+FX1176,UA_Endo10298211_FX1176,Proliferative Disordered,Proliferative,Endo_Superficial,Venous,4
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,SOX9_functionalis_II,7
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,Cycling,1
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,Glandular_secretory,1
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,Luminal,2
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,Ciliated,3
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,eHormones,118
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,ePV_1b,31
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,ePV_2,157
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,eStromal_MMPs,727
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,eStromal,27
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,dStromal_mid,3
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,dStromal_late,15
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,Fibroblast_basalis,1
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,sHormones,5
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,Immune_Lymphoid,486
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,Immune_Myeloid,1275
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,Venous,101
+FX1249,UA_Endo12680033_FX1249,Hormones,Hormones,Endo_Superficial,Arterial,4
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,SOX9_functionalis_II,13
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,SOX9_luminal,21
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,Cycling,19
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,preGlandular,1
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,Glandular,1
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,Glandular_secretory,12
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,preLuminal,7
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,Luminal,22
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,Ciliated,17
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,eHormones,2730
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,ePV_1b,1
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,ePV_2,19
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,eStromal_MMPs,150
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,eStromal,1
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,dStromal_mid,2
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,Immune_Lymphoid,21
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,Immune_Myeloid,8
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,Venous,12
+FX1249,UA_Endo12680034_FX1249,Hormones,Hormones,Endo_Superficial,Arterial,1
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,SOX9_luminal,1
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Glandular,1
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Glandular_secretory,3
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Glandular_secretory_FGF7,1
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Luminal,1
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Ciliated,2
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,eHormones,31
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,uSMCs,4
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,mPV,1
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,ePV_1a,7
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,ePV_1b,11
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,ePV_2,95
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,eStromal_MMPs,72
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,eStromal,11
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,eStromal_cycling,15
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,dStromal_early,3
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,dStromal_mid,37
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,dStromal_late,234
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,sHormones,12
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,dHormones,38
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Immune_Lymphoid,1329
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Immune_Myeloid,2639
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Venous,97
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Arterial,1
+FX1254,UA_Endo12680033_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Lymphatic,63
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Cycling,4
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Glandular,2
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Glandular_secretory,67
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Luminal,10
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Ciliated,5
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,eHormones,496
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,uSMCs,1
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,mPV,1
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,ePV_1a,2
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,ePV_1b,1
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,ePV_2,62
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,eStromal_MMPs,6
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,eStromal,1
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,eStromal_cycling,3
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,dStromal_mid,1
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,dStromal_late,28
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,dHormones,131
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Immune_Lymphoid,137
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Immune_Myeloid,46
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Venous,20
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Arterial,20
+FX1254,UA_Endo12680034_FX1254,Hormones Menstrual,Hormones,Endo_Superficial,Lymphatic,1
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,SOX9_functionalis_I,1
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,SOX9_functionalis_II,182
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,SOX9_luminal,22
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Cycling,20
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,preCiliated,9
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Ciliated,11
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,eHormones,10
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,ePV_1b,70
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,ePV_2,215
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,eStromal_MMPs,7
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,eStromal,1823
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,eStromal_cycling,551
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,dStromal_early,116
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,dStromal_mid,8
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,dStromal_late,1
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,sHormones,3
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Immune_Lymphoid,239
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Immune_Myeloid,138
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Venous,149
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Arterial,13
+FX1259,UA_Endo12680031_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Lymphatic,5
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,SOX9_functionalis_I,1
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,SOX9_functionalis_II,1380
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,SOX9_luminal,276
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Cycling,299
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,preGlandular,15
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,preLuminal,10
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,preCiliated,61
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Ciliated,19
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,eHormones,73
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,ePV_1b,11
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,ePV_2,19
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,eStromal,11
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,eStromal_cycling,4
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,dStromal_early,1
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Immune_Lymphoid,27
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Immune_Myeloid,4
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Venous,23
+FX1259,UA_Endo12680032_FX1259,Proliferative Late,Proliferative,Endo_Superficial,Arterial,5
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,SOX9_functionalis_II,2
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,SOX9_luminal,1
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,Cycling,1
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,eHormones,2
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,ePV_1b,5
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,ePV_2,3
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,eStromal,21
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,sHormones,2
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,Immune_Lymphoid,55
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,Immune_Myeloid,16
+FX1285,UA_Endo12961679_FX1285,Proliferative Early,Proliferative,Endo_Superficial,Venous,6
+FX1285,UA_Endo12961680_FX1285,Proliferative Early,Proliferative,Endo_Superficial,SOX9_functionalis_II,8
+FX1285,UA_Endo12961680_FX1285,Proliferative Early,Proliferative,Endo_Superficial,SOX9_luminal,9
+FX1285,UA_Endo12961680_FX1285,Proliferative Early,Proliferative,Endo_Superficial,Cycling,11
+FX1285,UA_Endo12961680_FX1285,Proliferative Early,Proliferative,Endo_Superficial,eHormones,2
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,SOX9_functionalis_II,2
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,MUC5B,1
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,eHormones,1
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,ePV_1b,4
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,ePV_2,7
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,eStromal,28
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,eStromal_cycling,15
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,dStromal_early,8
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,Immune_Lymphoid,9
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,Immune_Myeloid,17
+FX1289,UA_Endo12961681_FX1289,Proliferative Late,Proliferative,Endo_Superficial,Venous,3
+FX1289,UA_Endo12961682_FX1289,Proliferative Late,Proliferative,Endo_Superficial,SOX9_functionalis_II,21
+FX1289,UA_Endo12961682_FX1289,Proliferative Late,Proliferative,Endo_Superficial,SOX9_luminal,7
+FX1289,UA_Endo12961682_FX1289,Proliferative Late,Proliferative,Endo_Superficial,Cycling,9
+FX1289,UA_Endo12961682_FX1289,Proliferative Late,Proliferative,Endo_Superficial,preGlandular,1
+FX1289,UA_Endo12961682_FX1289,Proliferative Late,Proliferative,Endo_Superficial,preCiliated,3
+FX1289,UA_Endo12961682_FX1289,Proliferative Late,Proliferative,Endo_Superficial,KRT5,3
+FX1289,UA_Endo12961682_FX1289,Proliferative Late,Proliferative,Endo_Superficial,eHormones,1
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,SOX9_functionalis_II,29
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,SOX9_luminal,1
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,Cycling,7
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,preGlandular,5
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,preLuminal,1
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,preCiliated,1
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,Ciliated,22
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,eHormones,10
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,ePV_1b,129
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,ePV_2,399
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,eStromal_MMPs,2
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,eStromal,568
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,eStromal_cycling,928
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,dStromal_early,3445
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,dStromal_mid,160
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,dStromal_late,3
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,sHormones,4
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,Immune_Lymphoid,122
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,Immune_Myeloid,50
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,Venous,310
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,Arterial,14
+FX9006,UA_Endo9426401_FX9006,Secretory Early,Secretory,Endo_Superficial,Lymphatic,2
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,SOX9_functionalis_I,1
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,SOX9_functionalis_II,18
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,SOX9_luminal,13
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,Cycling,43
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,preGlandular,45
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,preLuminal,4
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,preCiliated,5
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,Ciliated,6
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,eHormones,9
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,Immune_Myeloid,1
+FX9006,UA_Endo9426402_FX9006,Secretory Early,Secretory,Endo_Superficial,Venous,2
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,SOX9_functionalis_II,6
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,Cycling,6
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,preGlandular,3
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,preCiliated,2
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,Ciliated,15
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,eHormones,7
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,mPV,1
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,ePV_1b,70
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,ePV_2,256
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,eStromal_MMPs,9
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,eStromal,2014
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,eStromal_cycling,390
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,dStromal_early,413
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,dStromal_mid,37
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,sHormones,5
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,Immune_Lymphoid,105
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,Immune_Myeloid,38
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,Venous,162
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,Arterial,2
+FX9006,UA_Endo10298212_FX9006,Secretory Early,Secretory,Endo_Superficial,Lymphatic,2
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,SOX9_functionalis_I,1
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,SOX9_functionalis_II,446
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,SOX9_luminal,38
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,Cycling,638
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,preGlandular,791
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,Glandular,10
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,preLuminal,2
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,preCiliated,36
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,Ciliated,106
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,eHormones,198
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,ePV_1b,3
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,ePV_2,1
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,Immune_Lymphoid,1
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,Immune_Myeloid,2
+FX9006,UA_Endo10298213_FX9006,Secretory Early,Secretory,Endo_Superficial,Venous,3
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,SOX9_basalis,1
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,SOX9_functionalis_II,16
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,SOX9_luminal,1
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,preCiliated,1
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,Ciliated,6
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,eHormones,4
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,eStromal_MMPs,4
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,eStromal,14
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,dStromal_early,1
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,dStromal_mid,3
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,Fibroblast_basalis,86
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,HOXA13,1
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,sHormones,1
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,Immune_Lymphoid,9
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,Immune_Myeloid,23
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,Venous,17
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,Arterial,4
+Fonseca_10,GSM6574528,Proliferative,Proliferative,Endo_Superficial,Lymphatic,3
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,SOX9_luminal,1
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,Glandular_secretory,47
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,Luminal,1
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,Ciliated,4
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,MUC5B,12
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,ePV_1b,2
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,ePV_2,1
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,eStromal_MMPs,8
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,eStromal,12
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,dStromal_early,4
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,dStromal_mid,241
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,dStromal_late,7331
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,sHormones,4
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,Immune_Myeloid,1
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,Venous,37
+Fonseca_11,GSM6574534,Secretory,Secretory,Endo_Superficial,Lymphatic,1
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,Glandular,1
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,Glandular_secretory,95
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,Ciliated,5
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,eHormones,7
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,uSMCs,1
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,mPV,2
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,ePV_1b,1
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,ePV_2,38
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,eStromal_MMPs,8
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,eStromal,91
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,eStromal_cycling,4
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,dStromal_early,43
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,dStromal_mid,3909
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,dStromal_late,1838
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,HOXA13,1
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,sHormones,24
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,Immune_Lymphoid,3
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,Venous,126
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,Arterial,13
+Fonseca_13,GSM6574536,Hormones,Hormones,Endo_Superficial,Lymphatic,20
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,SOX9_functionalis_II,1
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,Glandular,26
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,Glandular_secretory,123
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,Luminal,2
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,Ciliated,23
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,eHormones,7
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,ePV_1a,3
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,ePV_1b,3
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,ePV_2,37
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,eStromal_MMPs,3
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,eStromal,29
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,dStromal_early,30
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,dStromal_mid,2819
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,dStromal_late,55
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,HOXA13,1
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,sHormones,4
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,Venous,148
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,Arterial,11
+Fonseca_14,GSM6574539,Secretory,Secretory,Endo_Superficial,Lymphatic,1
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,SOX9_functionalis_I,2
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,SOX9_functionalis_II,34
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,SOX9_luminal,1
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,Cycling,63
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,preGlandular,1
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,Ciliated,1
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,ePV_1b,1
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,ePV_2,14
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,eStromal,17
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,eStromal_cycling,1
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,dStromal_mid,5
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,dStromal_late,5
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,Immune_Lymphoid,11
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,Venous,318
+Fonseca_16,GSM6574542,Proliferative,Proliferative,Endo_Superficial,Arterial,56
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,SOX9_functionalis_I,28
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,SOX9_functionalis_II,86
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,SOX9_luminal,1
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,Cycling,2
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,Luminal,1
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,Ciliated,22
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,eHormones,1
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,ePV_2,17
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,eStromal_MMPs,6
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,eStromal,3887
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,eStromal_cycling,20
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,dStromal_early,65
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,dStromal_mid,93
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,dStromal_late,19
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,Fibroblast_basalis,1
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,sHormones,2
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,Immune_Lymphoid,2
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,Immune_Myeloid,2
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,Venous,139
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,Arterial,6
+Fonseca_17,GSM6574543,Proliferative,Proliferative,Endo_Superficial,Lymphatic,4
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,SOX9_functionalis_II,2
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,SOX9_luminal,3
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,Ciliated,41
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,eHormones,4
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,mPV,1
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,ePV_1a,2
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,ePV_1b,1
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,ePV_2,18
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,eStromal_MMPs,1
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,eStromal,2
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,dStromal_mid,4
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,Fibroblast_basalis,15
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,HOXA13,1
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,Immune_Lymphoid,3
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,Venous,1998
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,Arterial,136
+Fonseca_18,GSM6574544,Menopause_Hormones,Hormones,Endo_Superficial,Lymphatic,6
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_1b,16
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_2,60
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_MMPs,4
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal,456
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_cycling,92
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_early,689
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_mid,2658
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_late,3
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,Fibroblast_basalis,1
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,sHormones,21
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,146
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,28
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,Venous,29
+GSM5572238,GSM5572238,Secretory Early-Mid,Secretory,Ctrl_Superficial,Arterial,3
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,ePV_1b,17
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,ePV_2,79
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,eStromal_MMPs,5
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,eStromal,2557
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,eStromal_cycling,157
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,dStromal_early,629
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,dStromal_mid,41
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,sHormones,32
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,386
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,51
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,Venous,13
+GSM5572239,GSM5572239,Proliferative,Proliferative,Ctrl_Superficial,Arterial,2
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_1b,25
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_2,64
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_MMPs,6
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal,32
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_cycling,4
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_early,63
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_mid,3474
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_late,79
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,sHormones,7
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,248
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,102
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,Venous,74
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,Arterial,5
+GSM5572240,GSM5572240,Secretory Early-Mid,Secretory,Ctrl_Superficial,Lymphatic,1
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,SOX9_functionalis_II,33
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,SOX9_luminal,9
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Cycling,243
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,preGlandular,1905
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Glandular,16
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,preLuminal,67
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Luminal,1
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,preCiliated,1
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Ciliated,77
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,eHormones,22
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,ePV_1b,43
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,ePV_2,130
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,eStromal_MMPs,8
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,eStromal,1527
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,eStromal_cycling,54
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,dStromal_early,1450
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,dStromal_mid,351
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,dStromal_late,10
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Fibroblast_basalis,1
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,sHormones,9
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Immune_Lymphoid,2206
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Immune_Myeloid,88
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Venous,252
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Arterial,28
+GSM6605431,GSM6605431,Secretory Early,Secretory,Endo_Superficial,Lymphatic,4
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,SOX9_functionalis_I,102
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,SOX9_functionalis_II,958
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,SOX9_luminal,288
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,Cycling,412
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,preGlandular,2
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,preLuminal,7
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,Luminal,2
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,preCiliated,55
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,Ciliated,130
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,MUC5B,2
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,eHormones,11
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,uSMCs,1
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,ePV_1b,85
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,ePV_2,338
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,eStromal,2830
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,eStromal_cycling,384
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,dStromal_early,33
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,dStromal_mid,25
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,dStromal_late,7
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,sHormones,4
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,Immune_Lymphoid,1466
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,Immune_Myeloid,206
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,Venous,375
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,Arterial,47
+GSM6605432,GSM6605432,Proliferative Early,Proliferative,Endo_Superficial,Lymphatic,1
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,SOX9_basalis,342
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,SOX9_functionalis_II,636
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,SOX9_luminal,50
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,Cycling,22
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,preGlandular,7
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,preCiliated,3
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,Ciliated,17
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,eHormones,18
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,mPV,2
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,ePV_1a,2
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,ePV_1b,98
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,ePV_2,252
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,eStromal_MMPs,18
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,eStromal,811
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,eStromal_cycling,133
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,dStromal_early,13
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,dStromal_mid,33
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,dStromal_late,18
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,Fibroblast_basalis,1
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,HOXA13,3
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,sHormones,8
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,Immune_Lymphoid,2640
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,Immune_Myeloid,134
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,Venous,464
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,Arterial,60
+GSM6605433,GSM6605433,Proliferative Early,Proliferative,Endo_Superficial,Lymphatic,1
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,SOX9_basalis,1
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,SOX9_functionalis_I,17
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,SOX9_functionalis_II,1229
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,SOX9_luminal,61
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,Cycling,136
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,preGlandular,3
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,Glandular,2
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,preLuminal,1
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,Luminal,7
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,preCiliated,23
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,Ciliated,27
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,MUC5B,8
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,eHormones,7
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,ePV_1b,59
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,ePV_2,399
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,eStromal_MMPs,11
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,eStromal,1700
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,eStromal_cycling,139
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,dStromal_early,48
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,dStromal_mid,65
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,dStromal_late,37
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,sHormones,11
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,Immune_Lymphoid,1953
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,Immune_Myeloid,326
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,Venous,325
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,Arterial,22
+GSM6605434,GSM6605434,Proliferative,Proliferative,Endo_Superficial,Lymphatic,1
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,SOX9_functionalis_I,6
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,SOX9_functionalis_II,25
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,SOX9_luminal,49
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,Cycling,140
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,preGlandular,1361
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,Glandular,2
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,preLuminal,287
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,Luminal,4
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,Ciliated,8
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,MUC5B,111
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,KRT5,35
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,eHormones,9
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,ePV_1a,2
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,ePV_1b,32
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,ePV_2,46
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,eStromal_MMPs,3
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,eStromal,209
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,eStromal_cycling,31
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,dStromal_early,1108
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,dStromal_mid,903
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,dStromal_late,16
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,HOXA13,82
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,sHormones,23
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,Immune_Lymphoid,1534
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,Immune_Myeloid,56
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,Venous,249
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,Arterial,19
+GSM6605435,GSM6605435,Secretory Mid,Secretory,Endo_Superficial,Lymphatic,3
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,SOX9_functionalis_I,4
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,SOX9_functionalis_II,18
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,SOX9_luminal,44
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Cycling,35
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,preGlandular,789
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Glandular,1383
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Glandular_secretory,84
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,preLuminal,156
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Luminal,14
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Ciliated,171
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,eHormones,13
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,mPV,1
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,ePV_1a,3
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,ePV_1b,299
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,ePV_2,81
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,eStromal_MMPs,2
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,eStromal,163
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,eStromal_cycling,7
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,dStromal_early,332
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,dStromal_mid,1497
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,dStromal_late,6
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,HOXA13,1
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,sHormones,9
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Immune_Lymphoid,1766
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Immune_Myeloid,52
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Venous,209
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Arterial,44
+GSM6605436,GSM6605436,Secretory Mid,Secretory,Endo_Superficial,Lymphatic,6
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,SOX9_luminal,3
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,Glandular,356
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,Glandular_secretory,2222
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,Glandular_secretory_FGF7,25
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,Luminal,25
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,Ciliated,18
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,MUC5B,1
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,eHormones,65
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,mPV,3
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,ePV_1a,3
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,ePV_1b,172
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,ePV_2,128
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,eStromal,36
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_early,191
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_mid,2442
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_late,106
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,HOXA13,5
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,sHormones,15
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,924
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,62
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,Venous,672
+GSM6605437,GSM6605437,Secretory Mid,Secretory,Ctrl_Superficial,Arterial,77
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_I,12
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,496
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,SOX9_luminal,27
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,Cycling,42
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,preLuminal,1
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,Luminal,3
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,preCiliated,4
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,Ciliated,16
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,MUC5B,1
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,eHormones,1
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,ePV_1a,2
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,ePV_1b,78
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,ePV_2,149
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,eStromal,3534
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,eStromal_cycling,224
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,dStromal_early,26
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,dStromal_mid,76
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,dStromal_late,5
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,sHormones,1
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,594
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,63
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,Venous,148
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,Arterial,22
+GSM6605438,GSM6605438,Proliferative,Proliferative,Ctrl_Superficial,Lymphatic,13
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,SOX9_functionalis_I,2
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,823
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,SOX9_luminal,121
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,Cycling,311
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,preGlandular,1
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,Luminal,2
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,preCiliated,42
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,Ciliated,60
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,MUC5B,45
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,KRT5,4
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,eHormones,14
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,ePV_1b,92
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,ePV_2,473
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,eStromal_MMPs,19
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,eStromal,5763
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,eStromal_cycling,1114
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,dStromal_early,37
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,dStromal_mid,27
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,dStromal_late,24
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,Fibroblast_basalis,1
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,HOXA13,25
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,sHormones,22
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,Immune_Lymphoid,687
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,Immune_Myeloid,470
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,Venous,648
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,Arterial,38
+GSM6605439,GSM6605439,Proliferative Early,Proliferative,Ctrl_Superficial,Lymphatic,24
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,SOX9_functionalis_I,1
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,910
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,SOX9_luminal,42
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,Cycling,148
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,preGlandular,3
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,Luminal,2
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,preCiliated,15
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,Ciliated,29
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,MUC5B,11
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,KRT5,2
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,eHormones,6
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,mPV,2
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,ePV_1a,2
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,ePV_1b,61
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,ePV_2,291
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,eStromal_MMPs,4
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,eStromal,2724
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,eStromal_cycling,251
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,dStromal_early,81
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,dStromal_mid,22
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,dStromal_late,2
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,HOXA13,2
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,sHormones,28
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,Immune_Lymphoid,890
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,Immune_Myeloid,140
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,Venous,534
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,Arterial,42
+GSM6605440,GSM6605440,Proliferative Early,Proliferative,Ctrl_Superficial,Lymphatic,6
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_I,448
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,156
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,SOX9_luminal,172
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,Cycling,124
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,preGlandular,3
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,preLuminal,19
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,Luminal,1
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,preCiliated,35
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,Ciliated,34
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,MUC5B,7
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,KRT5,1
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,eHormones,4
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,ePV_1b,8
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,ePV_2,14
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,eStromal_MMPs,2
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,eStromal,276
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,eStromal_cycling,50
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,dStromal_early,16
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,dStromal_mid,12
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,1140
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,55
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,Venous,27
+SAMN15049042,GSM4577315,Proliferative,Proliferative,Ctrl_Superficial,Lymphatic,4
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,SOX9_functionalis_I,6
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,SOX9_functionalis_II,25
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,SOX9_luminal,66
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,Cycling,78
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,preGlandular,892
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,Glandular,8
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,preLuminal,514
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,Luminal,46
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,Ciliated,69
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,eHormones,4
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,ePV_1b,12
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,ePV_2,23
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,eStromal_MMPs,1
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,eStromal,173
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,eStromal_cycling,24
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,dStromal_early,1185
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,dStromal_mid,110
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,sHormones,2
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,Immune_Lymphoid,267
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,Immune_Myeloid,10
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,Venous,113
+SAMN15049043,GSM4577314,Secretory Early,Secretory,Ctrl_Superficial,Arterial,2
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,SOX9_luminal,1
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,preGlandular,7
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,Glandular,21
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,Glandular_secretory,5
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,preLuminal,2
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,Luminal,1
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,Ciliated,34
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,MUC5B,55
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,KRT5,54
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,eHormones,5
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,ePV_1a,1
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,ePV_1b,228
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,ePV_2,101
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,eStromal_MMPs,18
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,eStromal,82
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,eStromal_cycling,22
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,dStromal_early,657
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,dStromal_mid,1623
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,dStromal_late,28
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,Fibroblast_basalis,1
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,sHormones,10
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,Immune_Lymphoid,567
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,Immune_Myeloid,61
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,Venous,344
+SAMN15049044,GSM4577313,Secretory Early,Secretory,Ctrl_Superficial,Arterial,70
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,SOX9_functionalis_II,1
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Glandular,27
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Glandular_secretory,1243
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Glandular_secretory_FGF7,712
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Luminal,3
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Ciliated,245
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,eHormones,12
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,mPV,2
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,ePV_1a,1
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,ePV_1b,92
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,ePV_2,129
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,eStromal_MMPs,4
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,eStromal,71
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,dStromal_early,10
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,dStromal_mid,123
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,dStromal_late,731
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Fibroblast_basalis,1
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,sHormones,1
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Immune_Lymphoid,327
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Immune_Myeloid,51
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Venous,262
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Arterial,17
+SAMN15049045,GSM4577312,Secretory Late,Secretory,Ctrl_Superficial,Lymphatic,4
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,SOX9_functionalis_II,1
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,SOX9_luminal,6
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,Cycling,2
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,preGlandular,151
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular,238
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular_secretory,1
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,preLuminal,542
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,Luminal,1887
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,Ciliated,454
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,MUC5B,1
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,KRT5,2
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,eHormones,6
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_1b,3
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_2,5
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal,2
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_early,55
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_mid,17
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_late,1
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,348
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,2
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,Venous,5
+SAMN15049046,GSM4577311,Secretory Early-Mid,Secretory,Ctrl_Superficial,Arterial,1
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,SOX9_functionalis_II,1
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,SOX9_luminal,4
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Cycling,3
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,preGlandular,9
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular,1042
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular_secretory,152
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,preLuminal,67
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Luminal,1229
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Ciliated,501
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,MUC5B,3
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,eHormones,12
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,uSMCs,1
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_1a,1
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_1b,34
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_2,32
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_MMPs,7
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal,28
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_cycling,12
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_early,157
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_mid,4204
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_late,42
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,sHormones,2
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,442
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,64
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Venous,94
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Arterial,7
+SAMN15049047,GSM4577310,Secretory Early-Mid,Secretory,Ctrl_Superficial,Lymphatic,14
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,SOX9_functionalis_II,4
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,SOX9_luminal,5
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Cycling,3
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,preGlandular,81
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular,5231
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular_secretory,164
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Glandular_secretory_FGF7,2
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,preLuminal,271
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Luminal,6629
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Ciliated,1430
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,MUC5B,5
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,KRT5,41
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,eHormones,16
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_1b,60
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,ePV_2,3
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal,3
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,eStromal_cycling,2
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_early,1
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_mid,46
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,dStromal_late,2
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,98
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,57
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Venous,254
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Arterial,24
+SAMN15049048,GSM4577309,Secretory Early-Mid,Secretory,Ctrl_Superficial,Lymphatic,2
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,SOX9_functionalis_II,1
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,SOX9_luminal,9
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Glandular,333
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Glandular_secretory,3776
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Glandular_secretory_FGF7,21
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,preLuminal,2
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Luminal,45
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Ciliated,130
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,eHormones,27
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,uSMCs,2
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,ePV_1b,105
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,ePV_2,13
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,eStromal_MMPs,2
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,eStromal,49
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,eStromal_cycling,27
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_early,61
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_mid,2979
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,dStromal_late,1052
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Fibroblast_basalis,1
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,sHormones,1
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Immune_Lymphoid,85
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Immune_Myeloid,24
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Venous,57
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Arterial,1
+SAMN15049049,GSM4577308,Secretory Mid,Secretory,Ctrl_Superficial,Lymphatic,2
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_I,931
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,87
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,SOX9_luminal,674
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,Cycling,90
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,preGlandular,12
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,Glandular,1
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,preLuminal,5
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,preCiliated,35
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,Ciliated,116
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,MUC5B,6
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,eHormones,2
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,ePV_1b,5
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,ePV_2,4
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,eStromal,82
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,eStromal_cycling,2
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,dStromal_early,2
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,dStromal_mid,13
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,dStromal_late,1
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,sHormones,1
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,72
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,1
+SAMN15049050,GSM4577307,Proliferative,Proliferative,Ctrl_Superficial,Venous,13
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,SOX9_functionalis_I,20
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,SOX9_functionalis_II,4
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,SOX9_luminal,27
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Cycling,32
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,preGlandular,634
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Glandular,187
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Glandular_secretory,1
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,preLuminal,388
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Luminal,27
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,preCiliated,1
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Ciliated,38
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,MUC5B,4
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,KRT5,1
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,eHormones,10
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,ePV_1b,16
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,ePV_2,19
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,eStromal_MMPs,1
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,eStromal,45
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,dStromal_early,158
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,dStromal_mid,919
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,dStromal_late,12
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Immune_Lymphoid,249
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Immune_Myeloid,7
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Venous,62
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Arterial,8
+SAMN15049051,GSM4577306,Secretory Early,Secretory,Ctrl_Superficial,Lymphatic,2
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,SOX9_luminal,2
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,Cycling,2
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,Ciliated,1
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,MUC5B,4
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,KRT5,1
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,eHormones,14
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,ePV_1b,3
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,ePV_2,10
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,eStromal_MMPs,4
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,eStromal,9
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,Fibroblast_basalis,1
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,Immune_Lymphoid,29
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,Immune_Myeloid,26
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,Venous,17
+SE02,UA_Endo12961679_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,Arterial,1
+SE02,UA_Endo12961680_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,8
+SE02,UA_Endo12961680_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,SOX9_luminal,2
+SE02,UA_Endo12961680_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,Ciliated,1
+SE02,UA_Endo12961680_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,MUC5B,2
+SE02,UA_Endo12961680_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,eHormones,13
+SE02,UA_Endo12961680_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,ePV_1b,1
+SE02,UA_Endo12961680_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,eStromal_MMPs,3
+SE02,UA_Endo12961680_SE02,Proliferative Early,Proliferative,Ctrl_Superficial,Immune_Lymphoid,4
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,4
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,SOX9_luminal,3
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,Cycling,2
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,MUC5B,5
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,eHormones,2
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,ePV_1b,3
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,ePV_2,4
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,eStromal_MMPs,5
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,eStromal,56
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,eStromal_cycling,3
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,dStromal_early,5
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,dStromal_mid,3
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,11
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,Immune_Myeloid,3
+SE03,UA_Endo12961681_SE03,Proliferative,Proliferative,Ctrl_Superficial,Venous,6
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,SOX9_functionalis_II,19
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,SOX9_luminal,34
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,Cycling,10
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,MUC5B,3
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,KRT5,3
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,eHormones,2
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,ePV_1a,1
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,eStromal_MMPs,1
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,eStromal,6
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,dStromal_mid,3
+SE03,UA_Endo12961682_SE03,Proliferative,Proliferative,Ctrl_Superficial,Immune_Lymphoid,1
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,SOX9_functionalis_II,20
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,SOX9_luminal,28
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,Cycling,8
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,preCiliated,1
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,MUC5B,1
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,eHormones,5
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,ePV_1b,5
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,ePV_2,27
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,eStromal_MMPs,9
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,eStromal,270
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,eStromal_cycling,55
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,dStromal_early,11
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,sHormones,1
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,Immune_Lymphoid,122
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,Immune_Myeloid,41
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,Venous,19
+SE06,UA_Endo13646709,Menstrual,Menstrual,Ctrl_Superficial,Arterial,2

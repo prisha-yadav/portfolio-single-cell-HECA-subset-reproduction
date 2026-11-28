@@ -1,0 +1,49 @@
+{
+  "scope": "Real-subset missing-seed handling and HVGs; full algorithm tested on synthetic counts, not claimed as HECA gene-cluster reproduction; no scVI fit",
+  "shape": [
+    9627,
+    17697
+  ],
+  "availability": {
+    "n_genes_available": 17697,
+    "seed_genes": [
+      "CDK1",
+      "MKI67",
+      "CCNB2",
+      "PCNA"
+    ],
+    "seeds_present": [],
+    "seeds_missing": [
+      "CCNB2",
+      "CDK1",
+      "MKI67",
+      "PCNA"
+    ],
+    "can_rederive_seed_cluster": false,
+    "S_reference_present": 31,
+    "S_reference_total": 43,
+    "G2M_reference_present": 11,
+    "G2M_reference_total": 54,
+    "interpretation": "Absence may reflect upstream gene filtering; do not silently infer a new exclusion set or rely on truncated scoring markers."
+  },
+  "counts_sha256": "9c46bcb833f3a4c9e9b21c3e4c2dfc96203fe66c5db3f6eb7075f0933feaba50",
+  "log_expression_sha256": "fe2ab57cfa632d451711f822bc9640c25fbbd260cb1dd916e2f315cec315ec5c",
+  "counts_and_expression_preserved": true,
+  "published_phase_preserved": true,
+  "selection_status": "not_rederived_missing_seeds",
+  "n_hvg": 2000,
+  "full_gene_marker_snapshot_preserved": true,
+  "missing_seed_guard": "passed",
+  "working_notebook_hvg_method_and_selection_preserved": true,
+  "synthetic_full_algorithm": {
+    "status": "passed",
+    "n_genes": 1000,
+    "n_cells": 240,
+    "n_flagged": 16,
+    "n_hvg": 100,
+    "scores_finite": true,
+    "published_phase_and_expression_preserved": true
+  },
+  "split_seed_guard": "passed",
+  "elapsed_seconds": 13.62
+}

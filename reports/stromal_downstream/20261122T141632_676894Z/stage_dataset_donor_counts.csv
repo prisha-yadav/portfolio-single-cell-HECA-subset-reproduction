@@ -1,0 +1,17 @@
+Stage,Mareckova,GarciaAlonso,Wang,Tan,Fonseca,Huang,Lai
+Hormones,1,0,0,3,1,0,0
+Hormones (Inactive),0,0,0,3,0,0,0
+Hormones (Proliferative Early),0,0,0,3,0,0,0
+Hormones (Secretory Early),0,0,0,1,0,0,0
+Hormones Menstrual,1,0,0,0,0,0,0
+Menopause_Hormones,0,0,0,0,1,0,0
+Menstrual,1,0,0,1,0,0,0
+Proliferative,5,2,2,1,3,2,1
+Proliferative Disordered,1,0,0,0,0,0,0
+Proliferative Early,2,0,0,0,0,4,0
+Proliferative Late,2,0,0,0,0,0,0
+Secretory,0,0,0,0,2,0,0
+Secretory Early,2,0,3,0,0,1,0
+Secretory Early-Mid,0,2,3,0,0,0,2
+Secretory Late,0,0,1,0,0,0,0
+Secretory Mid,1,1,1,0,0,3,0

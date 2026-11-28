@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "scope": "one cell per source genotype; no training",
+  "n_cells": 63,
+  "n_donors": 63,
+  "latent_shape": [
+    63,
+    10
+  ],
+  "probability_shape": [
+    63,
+    36
+  ],
+  "all_labels_withheld": true,
+  "weights_exactly_preserved": true,
+  "runtime_versions": {
+    "scanpy": "1.11.5",
+    "scvi-tools": "1.4.2",
+    "torch": "2.14.1",
+    "pandas": "2.3.3",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  }
+}

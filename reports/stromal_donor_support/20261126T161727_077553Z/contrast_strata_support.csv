@@ -1,0 +1,511 @@
+contrast,state,uncertainty,min_cells_per_capture,dataset,Group,Biopsy_type,exposure_status,n_donors_A,n_donors_B,n_donors_in_both,donor_ids_A,donor_ids_B
+early_vs_mid_secretory,dStromal,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+early_vs_mid_secretory,dStromal,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049049
+early_vs_mid_secretory,dStromal,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+early_vs_mid_secretory,dStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM6605431,GSM6605436
+mid_vs_late_secretory,dStromal,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+mid_vs_late_secretory,dStromal,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049049,
+mid_vs_late_secretory,dStromal,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605437,
+mid_vs_late_secretory,dStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605436,
+early_vs_late_secretory,dStromal,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049044,
+early_vs_late_secretory,dStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E2
+early_vs_earlymid_secretory,dStromal,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049047
+early_vs_earlymid_secretory,dStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal,retain_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,E1 | E2
+proliferative_vs_secretory,dStromal,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,SAMN15049044 | SAMN15049047 | SAMN15049049
+proliferative_vs_secretory,dStromal,retain_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,Fonseca_11 | Fonseca_14
+proliferative_vs_secretory,dStromal,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+proliferative_vs_secretory,dStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM6605431 | GSM6605436
+proliferative_vs_secretory,dStromal,retain_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,dStromal_early,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_mid_secretory,dStromal_early,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,0,FX9006,FX1156
+early_vs_mid_secretory,dStromal_early,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,0,SAMN15049043 | SAMN15049044,SAMN15049049
+early_vs_mid_secretory,dStromal_early,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+early_vs_mid_secretory,dStromal_early,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,2,0,GSM6605431,GSM6605435 | GSM6605436
+mid_vs_late_secretory,dStromal_early,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1156,
+mid_vs_late_secretory,dStromal_early,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049049,
+mid_vs_late_secretory,dStromal_early,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605437,
+mid_vs_late_secretory,dStromal_early,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,0,0,GSM6605435 | GSM6605436,
+early_vs_late_secretory,dStromal_early,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_late_secretory,dStromal_early,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,dStromal_early,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,0,0,SAMN15049043 | SAMN15049044,
+early_vs_late_secretory,dStromal_early,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E2
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,0,SAMN15049043 | SAMN15049044,SAMN15049047
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM5572238 | GSM5572240
+proliferative_vs_secretory,dStromal_early,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,ES345
+proliferative_vs_secretory,dStromal_early,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1156 | FX9006
+proliferative_vs_secretory,dStromal_early,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E2
+proliferative_vs_secretory,dStromal_early,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,4,0,,SAMN15049043 | SAMN15049044 | SAMN15049047 | SAMN15049049
+proliferative_vs_secretory,dStromal_early,retain_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_14
+proliferative_vs_secretory,dStromal_early,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+proliferative_vs_secretory,dStromal_early,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605431 | GSM6605435 | GSM6605436
+proliferative_vs_secretory,dStromal_early,retain_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM5572238 | GSM5572240
+early_vs_mid_secretory,dStromal_late,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049051,
+early_vs_late_secretory,dStromal_late,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049051,
+early_vs_earlymid_secretory,dStromal_late,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049051,
+proliferative_vs_secretory,dStromal_late,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049051
+proliferative_vs_secretory,dStromal_late,retain_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_11
+early_vs_mid_secretory,dStromal_mid,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+early_vs_mid_secretory,dStromal_mid,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+early_vs_mid_secretory,dStromal_mid,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049044,
+mid_vs_late_secretory,dStromal_mid,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1156,
+mid_vs_late_secretory,dStromal_mid,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+early_vs_late_secretory,dStromal_mid,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049044,
+early_vs_earlymid_secretory,dStromal_mid,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049047
+early_vs_earlymid_secretory,dStromal_mid,retain_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal_mid,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+proliferative_vs_secretory,dStromal_mid,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+proliferative_vs_secretory,dStromal_mid,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,SAMN15049044 | SAMN15049047
+proliferative_vs_secretory,dStromal_mid,retain_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_14
+proliferative_vs_secretory,dStromal_mid,retain_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,eStromal,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_mid_secretory,eStromal,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_mid_secretory,eStromal,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_mid_secretory,eStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM6605431,GSM6605435
+mid_vs_late_secretory,eStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605435,
+early_vs_late_secretory,eStromal,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_late_secretory,eStromal,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_late_secretory,eStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,eStromal,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_earlymid_secretory,eStromal,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_earlymid_secretory,eStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,eStromal,retain_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+menstrual_vs_proliferative,eStromal,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1119 | FX1146
+menstrual_vs_proliferative,eStromal,retain_discordant,10,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A70
+menstrual_vs_proliferative,eStromal,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1125 | FX1259
+menstrual_vs_proliferative,eStromal,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E3
+menstrual_vs_proliferative,eStromal,retain_discordant,10,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A13
+menstrual_vs_proliferative,eStromal,retain_discordant,10,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,C03
+menstrual_vs_proliferative,eStromal,retain_discordant,10,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+menstrual_vs_proliferative,eStromal,retain_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_17
+menstrual_vs_proliferative,eStromal,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605438 | GSM6605439 | GSM6605440
+menstrual_vs_proliferative,eStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605432 | GSM6605433 | GSM6605434
+menstrual_vs_proliferative,eStromal,retain_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572239
+proliferative_vs_secretory,eStromal,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1119 | FX1146,ES345
+proliferative_vs_secretory,eStromal,retain_discordant,10,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A70,
+proliferative_vs_secretory,eStromal,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1125 | FX1259,FX9006
+proliferative_vs_secretory,eStromal,retain_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E3,
+proliferative_vs_secretory,eStromal,retain_discordant,10,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A13,
+proliferative_vs_secretory,eStromal,retain_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049043
+proliferative_vs_secretory,eStromal,retain_discordant,10,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,C03,
+proliferative_vs_secretory,eStromal,retain_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,Fonseca_17,
+proliferative_vs_secretory,eStromal,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,0,0,GSM6605438 | GSM6605439 | GSM6605440,
+proliferative_vs_secretory,eStromal,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,3,2,0,GSM6605432 | GSM6605433 | GSM6605434,GSM6605431 | GSM6605435
+proliferative_vs_secretory,eStromal,retain_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM5572239,GSM5572238
+menstrual_vs_proliferative,eStromal_MMPs,retain_discordant,10,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,C03
+menstrual_vs_proliferative,eStromal_MMPs,retain_discordant,10,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+proliferative_vs_secretory,eStromal_MMPs,retain_discordant,10,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,C03,
+early_vs_mid_secretory,eStromal_cycling,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal_cycling,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal_cycling,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+menstrual_vs_proliferative,eStromal_cycling,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1146
+menstrual_vs_proliferative,eStromal_cycling,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1125 | FX1259
+menstrual_vs_proliferative,eStromal_cycling,retain_discordant,10,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A13
+menstrual_vs_proliferative,eStromal_cycling,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM6605439 | GSM6605440
+menstrual_vs_proliferative,eStromal_cycling,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605432
+proliferative_vs_secretory,eStromal_cycling,retain_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1146,
+proliferative_vs_secretory,eStromal_cycling,retain_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1125 | FX1259,FX9006
+proliferative_vs_secretory,eStromal_cycling,retain_discordant,10,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A13,
+proliferative_vs_secretory,eStromal_cycling,retain_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,0,0,GSM6605439 | GSM6605440,
+proliferative_vs_secretory,eStromal_cycling,retain_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605432,
+early_vs_mid_secretory,dStromal,retain_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+early_vs_mid_secretory,dStromal,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049049
+early_vs_mid_secretory,dStromal,retain_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+early_vs_mid_secretory,dStromal,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605436
+mid_vs_late_secretory,dStromal,retain_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+mid_vs_late_secretory,dStromal,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049049,
+mid_vs_late_secretory,dStromal,retain_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605437,
+mid_vs_late_secretory,dStromal,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605436,
+early_vs_late_secretory,dStromal,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049044,
+early_vs_earlymid_secretory,dStromal,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049047
+early_vs_earlymid_secretory,dStromal,retain_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal,retain_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+proliferative_vs_secretory,dStromal,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,SAMN15049044 | SAMN15049047 | SAMN15049049
+proliferative_vs_secretory,dStromal,retain_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,Fonseca_11 | Fonseca_14
+proliferative_vs_secretory,dStromal,retain_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+proliferative_vs_secretory,dStromal,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605436
+proliferative_vs_secretory,dStromal,retain_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,dStromal_early,retain_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_mid_secretory,dStromal_early,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_mid_secretory,dStromal_early,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_mid_secretory,dStromal_early,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM6605431,GSM6605435
+mid_vs_late_secretory,dStromal_early,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605435,
+early_vs_late_secretory,dStromal_early,retain_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_late_secretory,dStromal_early,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,dStromal_early,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_late_secretory,dStromal_early,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049043,SAMN15049047
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+proliferative_vs_secretory,dStromal_early,retain_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,ES345
+proliferative_vs_secretory,dStromal_early,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX9006
+proliferative_vs_secretory,dStromal_early,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,SAMN15049043 | SAMN15049047
+proliferative_vs_secretory,dStromal_early,retain_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_14
+proliferative_vs_secretory,dStromal_early,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM6605431 | GSM6605435
+proliferative_vs_secretory,dStromal_early,retain_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+proliferative_vs_secretory,dStromal_late,retain_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_11
+early_vs_mid_secretory,dStromal_mid,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+early_vs_mid_secretory,dStromal_mid,retain_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+mid_vs_late_secretory,dStromal_mid,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1156,
+mid_vs_late_secretory,dStromal_mid,retain_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+early_vs_earlymid_secretory,dStromal_mid,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049047
+early_vs_earlymid_secretory,dStromal_mid,retain_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal_mid,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+proliferative_vs_secretory,dStromal_mid,retain_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+proliferative_vs_secretory,dStromal_mid,retain_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049047
+proliferative_vs_secretory,dStromal_mid,retain_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,eStromal,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_mid_secretory,eStromal,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_late_secretory,eStromal,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,eStromal,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,eStromal,retain_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+menstrual_vs_proliferative,eStromal,retain_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1146
+menstrual_vs_proliferative,eStromal,retain_discordant,20,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A70
+menstrual_vs_proliferative,eStromal,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1125 | FX1259
+menstrual_vs_proliferative,eStromal,retain_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E3
+menstrual_vs_proliferative,eStromal,retain_discordant,20,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A13
+menstrual_vs_proliferative,eStromal,retain_discordant,20,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+menstrual_vs_proliferative,eStromal,retain_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_17
+menstrual_vs_proliferative,eStromal,retain_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605438 | GSM6605439 | GSM6605440
+menstrual_vs_proliferative,eStromal,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605432 | GSM6605433 | GSM6605434
+menstrual_vs_proliferative,eStromal,retain_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572239
+proliferative_vs_secretory,eStromal,retain_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1146,
+proliferative_vs_secretory,eStromal,retain_discordant,20,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A70,
+proliferative_vs_secretory,eStromal,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1125 | FX1259,FX9006
+proliferative_vs_secretory,eStromal,retain_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E3,
+proliferative_vs_secretory,eStromal,retain_discordant,20,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A13,
+proliferative_vs_secretory,eStromal,retain_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,Fonseca_17,
+proliferative_vs_secretory,eStromal,retain_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,0,0,GSM6605438 | GSM6605439 | GSM6605440,
+proliferative_vs_secretory,eStromal,retain_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,3,1,0,GSM6605432 | GSM6605433 | GSM6605434,GSM6605431
+proliferative_vs_secretory,eStromal,retain_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM5572239,GSM5572238
+menstrual_vs_proliferative,eStromal_MMPs,retain_discordant,20,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+early_vs_mid_secretory,eStromal_cycling,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal_cycling,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal_cycling,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+menstrual_vs_proliferative,eStromal_cycling,retain_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605439
+proliferative_vs_secretory,eStromal_cycling,retain_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX9006
+proliferative_vs_secretory,eStromal_cycling,retain_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605439,
+early_vs_mid_secretory,dStromal,retain_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+early_vs_mid_secretory,dStromal,retain_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049049
+early_vs_mid_secretory,dStromal,retain_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+mid_vs_late_secretory,dStromal,retain_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+mid_vs_late_secretory,dStromal,retain_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049049,
+mid_vs_late_secretory,dStromal,retain_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605437,
+early_vs_earlymid_secretory,dStromal,retain_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal,retain_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+proliferative_vs_secretory,dStromal,retain_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049049
+proliferative_vs_secretory,dStromal,retain_discordant,30,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,Fonseca_11 | Fonseca_14
+proliferative_vs_secretory,dStromal,retain_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+proliferative_vs_secretory,dStromal,retain_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,dStromal_early,retain_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_mid_secretory,dStromal_early,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_mid_secretory,dStromal_early,retain_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_late_secretory,dStromal_early,retain_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_late_secretory,dStromal_early,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,dStromal_early,retain_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049047
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,retain_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+proliferative_vs_secretory,dStromal_early,retain_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,ES345
+proliferative_vs_secretory,dStromal_early,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX9006
+proliferative_vs_secretory,dStromal_early,retain_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049047
+proliferative_vs_secretory,dStromal_early,retain_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605431
+proliferative_vs_secretory,dStromal_early,retain_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+proliferative_vs_secretory,dStromal_late,retain_discordant,30,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_11
+early_vs_mid_secretory,dStromal_mid,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+mid_vs_late_secretory,dStromal_mid,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1156,
+proliferative_vs_secretory,dStromal_mid,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+early_vs_mid_secretory,eStromal,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal,retain_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+menstrual_vs_proliferative,eStromal,retain_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1146
+menstrual_vs_proliferative,eStromal,retain_discordant,30,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A70
+menstrual_vs_proliferative,eStromal,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1125 | FX1259
+menstrual_vs_proliferative,eStromal,retain_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E3
+menstrual_vs_proliferative,eStromal,retain_discordant,30,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A13
+menstrual_vs_proliferative,eStromal,retain_discordant,30,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_17
+menstrual_vs_proliferative,eStromal,retain_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605438 | GSM6605439 | GSM6605440
+menstrual_vs_proliferative,eStromal,retain_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM6605432 | GSM6605434
+menstrual_vs_proliferative,eStromal,retain_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572239
+proliferative_vs_secretory,eStromal,retain_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1146,
+proliferative_vs_secretory,eStromal,retain_discordant,30,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A70,
+proliferative_vs_secretory,eStromal,retain_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1125 | FX1259,FX9006
+proliferative_vs_secretory,eStromal,retain_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E3,
+proliferative_vs_secretory,eStromal,retain_discordant,30,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A13,
+proliferative_vs_secretory,eStromal,retain_discordant,30,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,Fonseca_17,
+proliferative_vs_secretory,eStromal,retain_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,0,0,GSM6605438 | GSM6605439 | GSM6605440,
+proliferative_vs_secretory,eStromal,retain_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,0,0,GSM6605432 | GSM6605434,
+proliferative_vs_secretory,eStromal,retain_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM5572239,GSM5572238
+menstrual_vs_proliferative,eStromal_MMPs,retain_discordant,30,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+menstrual_vs_proliferative,eStromal_cycling,retain_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605439
+proliferative_vs_secretory,eStromal_cycling,retain_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605439,
+early_vs_mid_secretory,dStromal,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+early_vs_mid_secretory,dStromal,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049049
+early_vs_mid_secretory,dStromal,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+early_vs_mid_secretory,dStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM6605431,GSM6605436
+mid_vs_late_secretory,dStromal,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+mid_vs_late_secretory,dStromal,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049049,
+mid_vs_late_secretory,dStromal,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605437,
+mid_vs_late_secretory,dStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605436,
+early_vs_late_secretory,dStromal,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049044,
+early_vs_late_secretory,dStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E2
+early_vs_earlymid_secretory,dStromal,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049047
+early_vs_earlymid_secretory,dStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal,exclude_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,E1 | E2
+proliferative_vs_secretory,dStromal,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,SAMN15049044 | SAMN15049047 | SAMN15049049
+proliferative_vs_secretory,dStromal,exclude_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,Fonseca_11 | Fonseca_14
+proliferative_vs_secretory,dStromal,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+proliferative_vs_secretory,dStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM6605431 | GSM6605436
+proliferative_vs_secretory,dStromal,exclude_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,dStromal_early,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_mid_secretory,dStromal_early,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,0,FX9006,FX1156
+early_vs_mid_secretory,dStromal_early,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,0,SAMN15049043 | SAMN15049044,SAMN15049049
+early_vs_mid_secretory,dStromal_early,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+early_vs_mid_secretory,dStromal_early,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,2,0,GSM6605431,GSM6605435 | GSM6605436
+mid_vs_late_secretory,dStromal_early,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1156,
+mid_vs_late_secretory,dStromal_early,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049049,
+mid_vs_late_secretory,dStromal_early,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605437,
+mid_vs_late_secretory,dStromal_early,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,0,0,GSM6605435 | GSM6605436,
+early_vs_late_secretory,dStromal_early,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_late_secretory,dStromal_early,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,dStromal_early,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,0,0,SAMN15049043 | SAMN15049044,
+early_vs_late_secretory,dStromal_early,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E2
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,0,SAMN15049043 | SAMN15049044,SAMN15049047
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM5572238 | GSM5572240
+proliferative_vs_secretory,dStromal_early,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,ES345
+proliferative_vs_secretory,dStromal_early,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1156 | FX9006
+proliferative_vs_secretory,dStromal_early,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E2
+proliferative_vs_secretory,dStromal_early,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,4,0,,SAMN15049043 | SAMN15049044 | SAMN15049047 | SAMN15049049
+proliferative_vs_secretory,dStromal_early,exclude_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_14
+proliferative_vs_secretory,dStromal_early,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+proliferative_vs_secretory,dStromal_early,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605431 | GSM6605435 | GSM6605436
+proliferative_vs_secretory,dStromal_early,exclude_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM5572238 | GSM5572240
+early_vs_mid_secretory,dStromal_late,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049051,
+early_vs_late_secretory,dStromal_late,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049051,
+early_vs_earlymid_secretory,dStromal_late,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049051,
+proliferative_vs_secretory,dStromal_late,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049051
+proliferative_vs_secretory,dStromal_late,exclude_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_11
+early_vs_mid_secretory,dStromal_mid,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+early_vs_mid_secretory,dStromal_mid,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+early_vs_mid_secretory,dStromal_mid,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049044,
+mid_vs_late_secretory,dStromal_mid,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1156,
+mid_vs_late_secretory,dStromal_mid,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+early_vs_late_secretory,dStromal_mid,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049044,
+early_vs_earlymid_secretory,dStromal_mid,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049047
+early_vs_earlymid_secretory,dStromal_mid,exclude_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,SAMN15049044 | SAMN15049047
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_14
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,eStromal,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_mid_secretory,eStromal,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_mid_secretory,eStromal,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_mid_secretory,eStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM6605431,GSM6605435
+mid_vs_late_secretory,eStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605435,
+early_vs_late_secretory,eStromal,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_late_secretory,eStromal,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_late_secretory,eStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1119 | FX1146
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A70
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1125 | FX1259
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E3
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A13
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,C03
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_17
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605438 | GSM6605439 | GSM6605440
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605432 | GSM6605433 | GSM6605434
+menstrual_vs_proliferative,eStromal,exclude_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572239
+proliferative_vs_secretory,eStromal,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1119 | FX1146,ES345
+proliferative_vs_secretory,eStromal,exclude_discordant,10,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A70,
+proliferative_vs_secretory,eStromal,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1125 | FX1259,FX9006
+proliferative_vs_secretory,eStromal,exclude_discordant,10,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E3,
+proliferative_vs_secretory,eStromal,exclude_discordant,10,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A13,
+proliferative_vs_secretory,eStromal,exclude_discordant,10,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049043
+proliferative_vs_secretory,eStromal,exclude_discordant,10,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,C03,
+proliferative_vs_secretory,eStromal,exclude_discordant,10,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,Fonseca_17,
+proliferative_vs_secretory,eStromal,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,0,0,GSM6605438 | GSM6605439 | GSM6605440,
+proliferative_vs_secretory,eStromal,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,3,2,0,GSM6605432 | GSM6605433 | GSM6605434,GSM6605431 | GSM6605435
+proliferative_vs_secretory,eStromal,exclude_discordant,10,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM5572239,GSM5572238
+menstrual_vs_proliferative,eStromal_MMPs,exclude_discordant,10,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,C03
+menstrual_vs_proliferative,eStromal_MMPs,exclude_discordant,10,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+proliferative_vs_secretory,eStromal_MMPs,exclude_discordant,10,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,C03,
+early_vs_mid_secretory,eStromal_cycling,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal_cycling,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal_cycling,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+menstrual_vs_proliferative,eStromal_cycling,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1146
+menstrual_vs_proliferative,eStromal_cycling,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1125 | FX1259
+menstrual_vs_proliferative,eStromal_cycling,exclude_discordant,10,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A13
+menstrual_vs_proliferative,eStromal_cycling,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM6605439 | GSM6605440
+menstrual_vs_proliferative,eStromal_cycling,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605432
+proliferative_vs_secretory,eStromal_cycling,exclude_discordant,10,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1146,
+proliferative_vs_secretory,eStromal_cycling,exclude_discordant,10,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1125 | FX1259,FX9006
+proliferative_vs_secretory,eStromal_cycling,exclude_discordant,10,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A13,
+proliferative_vs_secretory,eStromal_cycling,exclude_discordant,10,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,0,0,GSM6605439 | GSM6605440,
+proliferative_vs_secretory,eStromal_cycling,exclude_discordant,10,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605432,
+early_vs_mid_secretory,dStromal,exclude_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+early_vs_mid_secretory,dStromal,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049049
+early_vs_mid_secretory,dStromal,exclude_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+early_vs_mid_secretory,dStromal,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605436
+mid_vs_late_secretory,dStromal,exclude_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+mid_vs_late_secretory,dStromal,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049049,
+mid_vs_late_secretory,dStromal,exclude_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605437,
+mid_vs_late_secretory,dStromal,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605436,
+early_vs_late_secretory,dStromal,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049044,
+early_vs_earlymid_secretory,dStromal,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049044,SAMN15049047
+early_vs_earlymid_secretory,dStromal,exclude_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal,exclude_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+proliferative_vs_secretory,dStromal,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,SAMN15049044 | SAMN15049047 | SAMN15049049
+proliferative_vs_secretory,dStromal,exclude_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,Fonseca_11 | Fonseca_14
+proliferative_vs_secretory,dStromal,exclude_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+proliferative_vs_secretory,dStromal,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605436
+proliferative_vs_secretory,dStromal,exclude_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,dStromal_early,exclude_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_mid_secretory,dStromal_early,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_mid_secretory,dStromal_early,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_mid_secretory,dStromal_early,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM6605431,GSM6605435
+mid_vs_late_secretory,dStromal_early,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605435,
+early_vs_late_secretory,dStromal_early,exclude_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_late_secretory,dStromal_early,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,dStromal_early,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049043,
+early_vs_late_secretory,dStromal_early,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,SAMN15049043,SAMN15049047
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+proliferative_vs_secretory,dStromal_early,exclude_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,ES345
+proliferative_vs_secretory,dStromal_early,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX9006
+proliferative_vs_secretory,dStromal_early,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,2,0,,SAMN15049043 | SAMN15049047
+proliferative_vs_secretory,dStromal_early,exclude_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_14
+proliferative_vs_secretory,dStromal_early,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM6605431 | GSM6605435
+proliferative_vs_secretory,dStromal_early,exclude_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+proliferative_vs_secretory,dStromal_late,exclude_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_11
+early_vs_mid_secretory,dStromal_mid,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+early_vs_mid_secretory,dStromal_mid,exclude_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+mid_vs_late_secretory,dStromal_mid,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1156,
+mid_vs_late_secretory,dStromal_mid,exclude_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+early_vs_earlymid_secretory,dStromal_mid,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049047
+early_vs_earlymid_secretory,dStromal_mid,exclude_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,20,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049047
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,eStromal,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_mid_secretory,eStromal,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_late_secretory,eStromal,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1146
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A70
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1125 | FX1259
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E3
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A13
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_17
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605438 | GSM6605439 | GSM6605440
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605432 | GSM6605433 | GSM6605434
+menstrual_vs_proliferative,eStromal,exclude_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572239
+proliferative_vs_secretory,eStromal,exclude_discordant,20,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1146,
+proliferative_vs_secretory,eStromal,exclude_discordant,20,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A70,
+proliferative_vs_secretory,eStromal,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1125 | FX1259,FX9006
+proliferative_vs_secretory,eStromal,exclude_discordant,20,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E3,
+proliferative_vs_secretory,eStromal,exclude_discordant,20,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A13,
+proliferative_vs_secretory,eStromal,exclude_discordant,20,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,Fonseca_17,
+proliferative_vs_secretory,eStromal,exclude_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,0,0,GSM6605438 | GSM6605439 | GSM6605440,
+proliferative_vs_secretory,eStromal,exclude_discordant,20,Huang,Endo_Superficial,Superficial_Eutopic,unknown,3,1,0,GSM6605432 | GSM6605433 | GSM6605434,GSM6605431
+proliferative_vs_secretory,eStromal,exclude_discordant,20,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM5572239,GSM5572238
+menstrual_vs_proliferative,eStromal_MMPs,exclude_discordant,20,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+early_vs_mid_secretory,eStromal_cycling,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal_cycling,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal_cycling,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+menstrual_vs_proliferative,eStromal_cycling,exclude_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605439
+proliferative_vs_secretory,eStromal_cycling,exclude_discordant,20,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX9006
+proliferative_vs_secretory,eStromal_cycling,exclude_discordant,20,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605439,
+early_vs_mid_secretory,dStromal,exclude_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+early_vs_mid_secretory,dStromal,exclude_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049049
+early_vs_mid_secretory,dStromal,exclude_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+mid_vs_late_secretory,dStromal,exclude_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E1,
+mid_vs_late_secretory,dStromal,exclude_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,SAMN15049049,
+mid_vs_late_secretory,dStromal,exclude_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605437,
+early_vs_earlymid_secretory,dStromal,exclude_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+proliferative_vs_secretory,dStromal,exclude_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E1
+proliferative_vs_secretory,dStromal,exclude_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049049
+proliferative_vs_secretory,dStromal,exclude_discordant,30,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,Fonseca_11 | Fonseca_14
+proliferative_vs_secretory,dStromal,exclude_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605437
+proliferative_vs_secretory,dStromal,exclude_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572240
+early_vs_mid_secretory,dStromal_early,exclude_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_mid_secretory,dStromal_early,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_mid_secretory,dStromal_early,exclude_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_late_secretory,dStromal_early,exclude_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_late_secretory,dStromal_early,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,dStromal_early,exclude_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,ES345,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049047
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605431,
+early_vs_earlymid_secretory,dStromal_early,exclude_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+proliferative_vs_secretory,dStromal_early,exclude_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,ES345
+proliferative_vs_secretory,dStromal_early,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX9006
+proliferative_vs_secretory,dStromal_early,exclude_discordant,30,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,SAMN15049047
+proliferative_vs_secretory,dStromal_early,exclude_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605431
+proliferative_vs_secretory,dStromal_early,exclude_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+proliferative_vs_secretory,dStromal_late,exclude_discordant,30,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_11
+early_vs_mid_secretory,dStromal_mid,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+mid_vs_late_secretory,dStromal_mid,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1156,
+proliferative_vs_secretory,dStromal_mid,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1156
+early_vs_mid_secretory,eStromal,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_late_secretory,eStromal,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,FX9006,
+early_vs_earlymid_secretory,eStromal,exclude_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572238
+menstrual_vs_proliferative,eStromal,exclude_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,FX1146
+menstrual_vs_proliferative,eStromal,exclude_discordant,30,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A70
+menstrual_vs_proliferative,eStromal,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,FX1125 | FX1259
+menstrual_vs_proliferative,eStromal,exclude_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,E3
+menstrual_vs_proliferative,eStromal,exclude_discordant,30,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,0,1,0,,A13
+menstrual_vs_proliferative,eStromal,exclude_discordant,30,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,0,1,0,,Fonseca_17
+menstrual_vs_proliferative,eStromal,exclude_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,3,0,,GSM6605438 | GSM6605439 | GSM6605440
+menstrual_vs_proliferative,eStromal,exclude_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,0,2,0,,GSM6605432 | GSM6605434
+menstrual_vs_proliferative,eStromal,exclude_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM5572239
+proliferative_vs_secretory,eStromal,exclude_discordant,30,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,FX1146,
+proliferative_vs_secretory,eStromal,exclude_discordant,30,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A70,
+proliferative_vs_secretory,eStromal,exclude_discordant,30,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,0,FX1125 | FX1259,FX9006
+proliferative_vs_secretory,eStromal,exclude_discordant,30,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,E3,
+proliferative_vs_secretory,eStromal,exclude_discordant,30,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,1,0,0,A13,
+proliferative_vs_secretory,eStromal,exclude_discordant,30,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,Fonseca_17,
+proliferative_vs_secretory,eStromal,exclude_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,0,0,GSM6605438 | GSM6605439 | GSM6605440,
+proliferative_vs_secretory,eStromal,exclude_discordant,30,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,0,0,GSM6605432 | GSM6605434,
+proliferative_vs_secretory,eStromal,exclude_discordant,30,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,0,GSM5572239,GSM5572238
+menstrual_vs_proliferative,eStromal_MMPs,exclude_discordant,30,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,0,0,E01,
+menstrual_vs_proliferative,eStromal_cycling,exclude_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,0,1,0,,GSM6605439
+proliferative_vs_secretory,eStromal_cycling,exclude_discordant,30,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,0,0,GSM6605439,

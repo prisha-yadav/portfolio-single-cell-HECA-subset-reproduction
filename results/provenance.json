@@ -1,0 +1,128 @@
+{
+  "purpose": "Curated portfolio export from saved analyses; no model fitting",
+  "export_script": "scripts/export_portfolio_results.py",
+  "sensitivity_run": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z",
+  "transformations": [
+    "Unnamed gene-index headers renamed to gene; stored numeric strings preserved",
+    "Existing refit adjusted p-values joined by unique gene identity",
+    "Donor support and discovery counts summarized from saved tables",
+    "PNG/PDF copied byte for byte"
+  ],
+  "notebook_sha256_at_export": {
+    "01_heca_integration_annotation.ipynb": "fe531e852119bf0c24425573ba2725f1ea08a06657c0c1a0db7cb9e0519e6426",
+    "02_stromal_downstream.ipynb": "afe029ced331d505b1aa063887e76a00bac044461c444e942a88a92670741f09"
+  },
+  "source_files": [
+    {
+      "path": "outputs/estromal_pseudobulk/estromal_DGE_panel.pdf",
+      "sha256": "d690eaacccd214ae1c555156a1f40967f4e7702e29c9bc5d9a5b5fa4329d7987"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/estromal_DGE_panel.png",
+      "sha256": "ccaff8f8b6775dc9ddb4f7ae18a14e3a60bbade0cdf5e33b93de5caab11ca117"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/estromal_DGE_panel_heatmap_values.csv",
+      "sha256": "02c75fa9c97d9283c921366c57e4795b0bd9635c093623bb2a847a437a9798cd"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sample_metadata.csv",
+      "sha256": "4ca6d2863d8f96f8575db78d7075371ecfa99fb151561fdaa9a5765835acc5d8"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/secretory_vs_proliferative_all_genes.csv",
+      "sha256": "3aa2f1eaafe7adc22390aa103e7bad70f85afcd224e3c16f61872f7b3014330f"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/secretory_vs_proliferative_FDR05.csv",
+      "sha256": "a9757bb86eedcbd344236fc09f79dd9313cdfc7dad948f004c1625addb9538c1"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/effect_consistency_all_genes.csv",
+      "sha256": "282dc230e747ceb8c74b10d1fdb95e50a89760cfd064b1f6cb960acc9278e4ca"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/Fonseca_17_gene_diagnostics.csv",
+      "sha256": "9150e63b8f46c7e65575ad6d64eb9af424a2e4e0177c14afb4ac14ea64d6fe12"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/omit_FX9006_metadata.csv",
+      "sha256": "fee09b9abedd05d11e2ca2e8093d9093da6ca6d327c58489d3f6ac8027212fbc"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/omit_FX9006_results.csv",
+      "sha256": "b3a369758e94682b9174604995fe0479e5bd01a3aa07f4e5cfcbc0b3e02dd680"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/omit_GSM5572238_metadata.csv",
+      "sha256": "dab16a036e18f57a48bdd4e066d9b86b29608c46f8bff3829371647b6f29368b"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/omit_GSM5572238_results.csv",
+      "sha256": "85939761dd0766471e12e18593735fea574f4e95ebd8a095e11394e5813b55ef"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/omit_GSM6605431_metadata.csv",
+      "sha256": "d8938074cfb6ecd68f0c22667a9ea1cdb1dd2a0de9a28187458f19ab81bd21c9"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/omit_GSM6605431_results.csv",
+      "sha256": "724d292cbec0f660da651c725e3a62ed2bf5bcc6e680838ea2c15198d60714b4"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/restricted_metadata.csv",
+      "sha256": "bfce018ff98cd47379055af14c0a87f61b36b535e48ad2d94658b1314d51f73c"
+    },
+    {
+      "path": "outputs/estromal_pseudobulk/sensitivity_20261127T185005Z/restricted_results.csv",
+      "sha256": "a079e1ff574bc41a49a9ea40408c36ed6c88445dfcf2fb00bede47675579aada"
+    }
+  ],
+  "exported_files": [
+    {
+      "path": "results/estromal_DE_all_tested.csv",
+      "sha256": "aba2f0304afc3ba5b8ba9f3c33c9011b787550e4b19b1d8c5e1b48d9d71b6b09",
+      "size_bytes": 1149527
+    },
+    {
+      "path": "results/estromal_DE_FDR05.csv",
+      "sha256": "53afa1e2b0bf20fa7953dc04963bfd166f0ad28d4a4a22dedf2fdf0fe4ba89d3",
+      "size_bytes": 31215
+    },
+    {
+      "path": "results/analysis_summary.csv",
+      "sha256": "ac282c71cae0ac1a879a25eb1c251b4e368f2b07df67812ef191a39899e64af8",
+      "size_bytes": 622
+    },
+    {
+      "path": "results/donor_support.csv",
+      "sha256": "db26808bdad677fc29f9fdca34bac14f88274c897df660bee6d8f553ea7bbc6d",
+      "size_bytes": 3464
+    },
+    {
+      "path": "results/estromal_sensitivity.csv",
+      "sha256": "06dfe1cb77a39b0326434029baddfa7fa8f0fa3f1fb3ca82fe42e4e127164fe5",
+      "size_bytes": 2564725
+    },
+    {
+      "path": "results/Fonseca_17_gene_diagnostics.csv",
+      "sha256": "31bb6a9f636b3a4656c2bdaf712b2922e200bcbccd5ad6ba375d7d27de276259",
+      "size_bytes": 1434199
+    },
+    {
+      "path": "results/figure_heatmap_values.csv",
+      "sha256": "238163560401359c89f3debed1450a7910e138e0ecda5b4b653642bfc54d1d31",
+      "size_bytes": 5596
+    },
+    {
+      "path": "results/estromal_DGE_panel.png",
+      "sha256": "ccaff8f8b6775dc9ddb4f7ae18a14e3a60bbade0cdf5e33b93de5caab11ca117",
+      "size_bytes": 460354
+    },
+    {
+      "path": "results/estromal_DGE_panel.pdf",
+      "sha256": "d690eaacccd214ae1c555156a1f40967f4e7702e29c9bc5d9a5b5fa4329d7987",
+      "size_bytes": 114238
+    }
+  ]
+}

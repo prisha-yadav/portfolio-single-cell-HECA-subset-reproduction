@@ -1,0 +1,28 @@
+{
+  "handoff": "outputs\\checkpoints\\mesenchymal_handoff_20261118T005743_724522Z",
+  "runtime": {
+    "anndata": "0.12.19",
+    "pandas": "2.3.3",
+    "scanpy": "1.11.5",
+    "scvi-tools": "1.4.2",
+    "torch": "2.14.1",
+    "yaml_unlisted_packages": [
+      "anndata",
+      "pandas",
+      "scanpy",
+      "scvi-tools"
+    ]
+  },
+  "n_included_cells": 3360,
+  "n_included_donors": 48,
+  "thresholds": [
+    10,
+    20,
+    30
+  ],
+  "min_donors": 3,
+  "threshold_status": "Pragmatic feasibility screens; not a power calculation or DE authorization.",
+  "cohort": "Recognized recorded stages; unknown or explicitly unexposed. Unknown remains unknown. Includes cases and whole-uterus samples; strata are kept separate for confounding review.",
+  "capture_rule": "Require threshold within dataset/donor/sample/state/stage/clinical stratum. Never count captures/libraries as independent donors. Multiple captures are not pooled to pass the threshold; verified same-biopsy pooling may later recover support.",
+  "limitations": "No raw counts retrieved, no DE fitted, no formal power or design-rank check. Clinical strata include study, Group, biopsy and exposure; other covariates remain. Pooled phase contrasts mix detailed substage compositions. Donor overlap requires paired/repeated-measures design review. Sample/biopsy relationships and sampling-selection effects remain unresolved."
+}

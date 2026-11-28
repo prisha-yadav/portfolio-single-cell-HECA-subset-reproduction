@@ -1,0 +1,4288 @@
+{
+  "file": "heca_cells_10000.h5ad",
+  "shape": [
+    10000,
+    17736
+  ],
+  "obs_index_name": null,
+  "obs_index_example": "HCA_A_RepT_RNA13247830_AAAGATGCAATAGAGT-Mareckova",
+  "var_index_name": null,
+  "var_index_example": "A1BG",
+  "obs": [
+    {
+      "column": "n_genes",
+      "dtype": "int64",
+      "n_unique": 4648,
+      "n_missing": 0,
+      "examples": [
+        "2584",
+        "2546",
+        "3228",
+        "3470",
+        "2681",
+        "4542",
+        "1711",
+        "5273"
+      ],
+      "minimum": 1003.0,
+      "maximum": 11718.0
+    },
+    {
+      "column": "sample",
+      "dtype": "category",
+      "n_unique": 87,
+      "n_missing": 0,
+      "examples": [
+        "HCA_A_RepT_RNA13247830",
+        "UA_Endo9426399_FX1146",
+        "UA_Endo9426400_FX1146",
+        "FRZFRESH_GX25_ES345",
+        "FRZFRESH_GX26_ES345",
+        "FRZFRESH_GX27_ES345",
+        "FRZFRESH_GX28_ES345",
+        "UA_Endo10298210_FX1176"
+      ]
+    },
+    {
+      "column": "library",
+      "dtype": "category",
+      "n_unique": 74,
+      "n_missing": 0,
+      "examples": [
+        "HCA_A_RepT_RNA13247830",
+        "UA_Endo9426399",
+        "UA_Endo9426400",
+        "FRZFRESH_GX25",
+        "FRZFRESH_GX26",
+        "FRZFRESH_GX27",
+        "FRZFRESH_GX28",
+        "UA_Endo10298210"
+      ]
+    },
+    {
+      "column": "Processing",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Fresh",
+        "Frozen"
+      ],
+      "values": [
+        "Fresh",
+        "Frozen"
+      ]
+    },
+    {
+      "column": "Treatment",
+      "dtype": "category",
+      "n_unique": 6,
+      "n_missing": 0,
+      "examples": [
+        "Coll.+Trypsin",
+        "Collagenase",
+        "Trypsin",
+        "ColdDig_LiveSort",
+        "nan",
+        "Unknown"
+      ],
+      "values": [
+        "Coll.+Trypsin",
+        "Collagenase",
+        "Trypsin",
+        "ColdDig_LiveSort",
+        "nan",
+        "Unknown"
+      ]
+    },
+    {
+      "column": "10x kit",
+      "dtype": "category",
+      "n_unique": 6,
+      "n_missing": 0,
+      "examples": [
+        "3' v3.1",
+        "3' v3.0",
+        "3' v3",
+        "3'",
+        "3' v3.2",
+        "nan"
+      ],
+      "values": [
+        "3' v3.1",
+        "3' v3.0",
+        "3' v3",
+        "3'",
+        "3' v3.2",
+        "nan"
+      ]
+    },
+    {
+      "column": "percent_mito",
+      "dtype": "float32",
+      "n_unique": 9980,
+      "n_missing": 0,
+      "examples": [
+        "0.03147506",
+        "0.020561267",
+        "0.0571319",
+        "0.02760463",
+        "0.029881056",
+        "0.029800432",
+        "0.083170734",
+        "0.06678827"
+      ],
+      "minimum": 0.00022339072893373668,
+      "maximum": 0.2494063824415207
+    },
+    {
+      "column": "n_counts",
+      "dtype": "float32",
+      "n_unique": 8142,
+      "n_missing": 0,
+      "examples": [
+        "7337.0",
+        "7033.0",
+        "10192.0",
+        "9885.0",
+        "6718.0",
+        "14467.0",
+        "3986.0",
+        "20859.0"
+      ],
+      "minimum": 1637.0,
+      "maximum": 242716.0
+    },
+    {
+      "column": "scrublet_score",
+      "dtype": "float64",
+      "n_unique": 2316,
+      "n_missing": 101,
+      "examples": [
+        "0.0475460122699386",
+        "0.059931506849315",
+        "0.0352781546811397",
+        "0.0410367170626349",
+        "0.0273291925465838",
+        "0.0672727272727272",
+        "0.0461771385314156",
+        "0.2068965517241379"
+      ],
+      "minimum": 0.0053475935828877,
+      "maximum": 0.7416267942583731
+    },
+    {
+      "column": "genotype",
+      "dtype": "category",
+      "n_unique": 63,
+      "n_missing": 0,
+      "examples": [
+        "A70",
+        "FX1146",
+        "ES345",
+        "FX1176",
+        "FX1125",
+        "FX9006",
+        "FX1156",
+        "FX1259"
+      ]
+    },
+    {
+      "column": "Library_genotype",
+      "dtype": "category",
+      "n_unique": 87,
+      "n_missing": 0,
+      "examples": [
+        "HCA_A_RepT_RNA13247830_A70",
+        "UA_Endo9426399_FX1146",
+        "UA_Endo9426400_FX1146",
+        "FRZFRESH_GX25_ES345",
+        "FRZFRESH_GX26_ES345",
+        "FRZFRESH_GX27_ES345",
+        "FRZFRESH_GX28_ES345",
+        "UA_Endo10298210_FX1176"
+      ]
+    },
+    {
+      "column": "Group",
+      "dtype": "category",
+      "n_unique": 3,
+      "n_missing": 0,
+      "examples": [
+        "Ctrl_whole_uterus",
+        "Ctrl_Superficial",
+        "Endo_Superficial"
+      ],
+      "values": [
+        "Ctrl_whole_uterus",
+        "Ctrl_Superficial",
+        "Endo_Superficial"
+      ]
+    },
+    {
+      "column": "Endometriosis_stage",
+      "dtype": "category",
+      "n_unique": 6,
+      "n_missing": 0,
+      "examples": [
+        "0",
+        "4",
+        "3",
+        "2",
+        "1",
+        "TBC"
+      ],
+      "values": [
+        "0",
+        "4",
+        "3",
+        "2",
+        "1",
+        "TBC"
+      ]
+    },
+    {
+      "column": "Hormonal treatment",
+      "dtype": "category",
+      "n_unique": 8,
+      "n_missing": 0,
+      "examples": [
+        "nan",
+        "Mirena coil",
+        "Desogestrel",
+        "norethindrone/E2:1/20",
+        "-",
+        "norethindrone/E2:1/10",
+        "Wiley protocol(estrogen and testosterone creams and progesterone on days 14-28)",
+        "Progesterone and estrogen pellets"
+      ],
+      "values": [
+        "nan",
+        "Mirena coil",
+        "Desogestrel",
+        "norethindrone/E2:1/20",
+        "-",
+        "norethindrone/E2:1/10",
+        "Wiley protocol(estrogen and testosterone creams and progesterone on days 14-28)",
+        "Progesterone and estrogen pellets"
+      ]
+    },
+    {
+      "column": "Binary Stage",
+      "dtype": "category",
+      "n_unique": 4,
+      "n_missing": 0,
+      "examples": [
+        "Proliferative",
+        "Secretory",
+        "Hormones",
+        "Menstrual"
+      ],
+      "values": [
+        "Proliferative",
+        "Secretory",
+        "Hormones",
+        "Menstrual"
+      ]
+    },
+    {
+      "column": "Stage",
+      "dtype": "category",
+      "n_unique": 16,
+      "n_missing": 0,
+      "examples": [
+        "Proliferative",
+        "Secretory Early",
+        "Proliferative Disordered",
+        "Secretory Mid",
+        "Proliferative Late",
+        "Hormones",
+        "Hormones Menstrual",
+        "Proliferative Early"
+      ],
+      "values": [
+        "Proliferative",
+        "Secretory Early",
+        "Proliferative Disordered",
+        "Secretory Mid",
+        "Proliferative Late",
+        "Hormones",
+        "Hormones Menstrual",
+        "Proliferative Early",
+        "Menstrual",
+        "Secretory Early-Mid",
+        "Secretory Late",
+        "Hormones (Proliferative Early)",
+        "Hormones (Inactive)",
+        "Hormones (Secretory Early)",
+        "Secretory",
+        "Menopause_Hormones"
+      ]
+    },
+    {
+      "column": "phase",
+      "dtype": "category",
+      "n_unique": 3,
+      "n_missing": 0,
+      "examples": [
+        "G1",
+        "S",
+        "G2M"
+      ],
+      "values": [
+        "G1",
+        "S",
+        "G2M"
+      ]
+    },
+    {
+      "column": "dataset",
+      "dtype": "category",
+      "n_unique": 7,
+      "n_missing": 0,
+      "examples": [
+        "Mareckova",
+        "GarciaAlonso",
+        "Wang",
+        "Tan",
+        "Fonseca",
+        "Huang",
+        "Lai"
+      ],
+      "values": [
+        "Mareckova",
+        "GarciaAlonso",
+        "Wang",
+        "Tan",
+        "Fonseca",
+        "Huang",
+        "Lai"
+      ]
+    },
+    {
+      "column": "Biopsy_type",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Whole_Uterus",
+        "Superficial_Eutopic"
+      ],
+      "values": [
+        "Whole_Uterus",
+        "Superficial_Eutopic"
+      ]
+    },
+    {
+      "column": "Tissue_sampled",
+      "dtype": "category",
+      "n_unique": 1,
+      "n_missing": 0,
+      "examples": [
+        "eutopic_endometrium"
+      ],
+      "values": [
+        "eutopic_endometrium"
+      ]
+    },
+    {
+      "column": "Age",
+      "dtype": "category",
+      "n_unique": 23,
+      "n_missing": 0,
+      "examples": [
+        "37",
+        "40",
+        "31",
+        "23",
+        "33",
+        "38",
+        "30",
+        "22"
+      ],
+      "values": [
+        "37",
+        "40",
+        "31",
+        "23",
+        "33",
+        "38",
+        "30",
+        "22",
+        "35",
+        "26",
+        "24",
+        "29",
+        "18-34",
+        "36",
+        "42",
+        "27",
+        "34",
+        "45",
+        "28",
+        "21",
+        "52",
+        "32",
+        "nan"
+      ]
+    },
+    {
+      "column": "Endometrial_pathology",
+      "dtype": "category",
+      "n_unique": 5,
+      "n_missing": 0,
+      "examples": [
+        "C",
+        "E",
+        "E + F",
+        "E + A",
+        "E + A + F"
+      ],
+      "values": [
+        "C",
+        "E",
+        "E + F",
+        "E + A",
+        "E + A + F"
+      ]
+    },
+    {
+      "column": "celltype",
+      "dtype": "category",
+      "n_unique": 36,
+      "n_missing": 0,
+      "examples": [
+        "ePV_1a",
+        "Fibroblast_basalis",
+        "Venous",
+        "mPV",
+        "uSMCs",
+        "Arterial",
+        "Immune_Myeloid",
+        "Ciliated"
+      ],
+      "values": [
+        "ePV_1a",
+        "Fibroblast_basalis",
+        "Venous",
+        "mPV",
+        "uSMCs",
+        "Arterial",
+        "Immune_Myeloid",
+        "Ciliated",
+        "preGlandular",
+        "preLuminal",
+        "sHormones",
+        "SOX9_basalis",
+        "Immune_Lymphoid",
+        "ePV_2",
+        "eStromal_MMPs",
+        "Cycling",
+        "MUC5B",
+        "eStromal",
+        "eHormones",
+        "SOX9_luminal",
+        "dStromal_mid",
+        "ePV_1b",
+        "dStromal_early",
+        "dStromal_late",
+        "SOX9_functionalis_II",
+        "Glandular",
+        "Lymphatic",
+        "eStromal_cycling",
+        "HOXA13",
+        "preCiliated",
+        "Luminal",
+        "SOX9_functionalis_I",
+        "Glandular_secretory",
+        "Glandular_secretory_FGF7",
+        "dHormones",
+        "KRT5"
+      ]
+    },
+    {
+      "column": "lineage",
+      "dtype": "category",
+      "n_unique": 4,
+      "n_missing": 0,
+      "examples": [
+        "Mesenchymal",
+        "Endothelial",
+        "Immune",
+        "Epithelial"
+      ],
+      "values": [
+        "Mesenchymal",
+        "Endothelial",
+        "Immune",
+        "Epithelial"
+      ]
+    },
+    {
+      "column": "label_long",
+      "dtype": "category",
+      "n_unique": 36,
+      "n_missing": 0,
+      "examples": [
+        "19 | ePV 1a",
+        "28 | Fibroblast basalis",
+        "32 | Venous",
+        "18 | mPV",
+        "17 | uSMCs",
+        "33 | Arterial",
+        "36 | Immune Myeloid",
+        "13 | Ciliated"
+      ],
+      "values": [
+        "19 | ePV 1a",
+        "28 | Fibroblast basalis",
+        "32 | Venous",
+        "18 | mPV",
+        "17 | uSMCs",
+        "33 | Arterial",
+        "36 | Immune Myeloid",
+        "13 | Ciliated",
+        "6 | preGlandular",
+        "10 | preLuminal",
+        "30 | sHormones",
+        "1 | SOX9 basalis",
+        "35 | Immune Lymphoid",
+        "21 | ePV 2",
+        "22 | eStromal MMPs",
+        "5 | Cycling",
+        "14 | MUC5B",
+        "23 | eStromal",
+        "16 | eHormones",
+        "4 | SOX9 luminal",
+        "26 | dStromal mid",
+        "20 | ePV 1b",
+        "25 | dStromal early",
+        "27 | dStromal late",
+        "3 | SOX9 functionalis II",
+        "7 | Glandular",
+        "34 | Lymphatic",
+        "24 | eStromal cycling",
+        "29 | HOXA13",
+        "12 | preCiliated",
+        "11 | Luminal",
+        "2 | SOX9 functionalis I",
+        "8 | Glandular secretory",
+        "9 | Glandular secretory FGF7",
+        "31 | dHormones",
+        "15 | KRT5"
+      ]
+    },
+    {
+      "column": "source_row",
+      "dtype": "int64",
+      "n_unique": 10000,
+      "n_missing": 0,
+      "examples": [
+        "21",
+        "24",
+        "33",
+        "34",
+        "50",
+        "74",
+        "75",
+        "98"
+      ],
+      "minimum": 21.0,
+      "maximum": 313514.0
+    },
+    {
+      "column": "donor",
+      "dtype": "category",
+      "n_unique": 63,
+      "n_missing": 0,
+      "examples": [
+        "A70",
+        "FX1146",
+        "ES345",
+        "FX1176",
+        "FX1125",
+        "FX9006",
+        "FX1156",
+        "FX1259"
+      ]
+    },
+    {
+      "column": "menstrual_stage",
+      "dtype": "category",
+      "n_unique": 16,
+      "n_missing": 0,
+      "examples": [
+        "Proliferative",
+        "Secretory Early",
+        "Proliferative Disordered",
+        "Secretory Mid",
+        "Proliferative Late",
+        "Hormones",
+        "Hormones Menstrual",
+        "Proliferative Early"
+      ],
+      "values": [
+        "Proliferative",
+        "Secretory Early",
+        "Proliferative Disordered",
+        "Secretory Mid",
+        "Proliferative Late",
+        "Hormones",
+        "Hormones Menstrual",
+        "Proliferative Early",
+        "Menstrual",
+        "Secretory Early-Mid",
+        "Secretory Late",
+        "Hormones (Proliferative Early)",
+        "Hormones (Inactive)",
+        "Hormones (Secretory Early)",
+        "Secretory",
+        "Menopause_Hormones"
+      ]
+    },
+    {
+      "column": "menstrual_group",
+      "dtype": "category",
+      "n_unique": 4,
+      "n_missing": 0,
+      "examples": [
+        "Proliferative",
+        "Secretory",
+        "Hormones",
+        "Menstrual"
+      ],
+      "values": [
+        "Proliferative",
+        "Secretory",
+        "Hormones",
+        "Menstrual"
+      ]
+    },
+    {
+      "column": "modality",
+      "dtype": "category",
+      "n_unique": 1,
+      "n_missing": 0,
+      "examples": [
+        "cells"
+      ],
+      "values": [
+        "cells"
+      ]
+    },
+    {
+      "column": "sampling_probability",
+      "dtype": "float64",
+      "n_unique": 387,
+      "n_missing": 0,
+      "examples": [
+        "0.07809847198641766",
+        "0.2345679012345679",
+        "0.026246719160104987",
+        "0.08260325406758448",
+        "0.0851063829787234",
+        "0.06053811659192825",
+        "0.25",
+        "0.041666666666666664"
+      ],
+      "minimum": 0.02040816326530612,
+      "maximum": 1.0
+    },
+    {
+      "column": "sampling_weight",
+      "dtype": "float64",
+      "n_unique": 387,
+      "n_missing": 0,
+      "examples": [
+        "12.804347826086957",
+        "4.2631578947368425",
+        "38.1",
+        "12.106060606060606",
+        "11.75",
+        "16.51851851851852",
+        "4.0",
+        "24.0"
+      ],
+      "minimum": 1.0,
+      "maximum": 49.00000000000001
+    }
+  ],
+  "var": [
+    {
+      "column": "gene_ids-0-Fonseca",
+      "dtype": "category",
+      "n_unique": 14008,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000109576",
+        "ENSG00000103591"
+      ]
+    },
+    {
+      "column": "feature_types-0-Fonseca",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-0-Fonseca",
+      "dtype": "float64",
+      "n_unique": 463,
+      "n_missing": 3729,
+      "examples": [
+        "43.0",
+        "182.0",
+        "53.0",
+        "33.0",
+        "18.0",
+        "16.0",
+        "26.0",
+        "87.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 569.0
+    },
+    {
+      "column": "gene_ids-1-Fonseca",
+      "dtype": "category",
+      "n_unique": 16715,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-1-Fonseca",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-1-Fonseca",
+      "dtype": "float64",
+      "n_unique": 4121,
+      "n_missing": 1022,
+      "examples": [
+        "2955.0",
+        "1044.0",
+        "1043.0",
+        "699.0",
+        "1157.0",
+        "6.0",
+        "4.0",
+        "33.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 8346.0
+    },
+    {
+      "column": "gene_ids-2-Fonseca",
+      "dtype": "category",
+      "n_unique": 16454,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-2-Fonseca",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-2-Fonseca",
+      "dtype": "float64",
+      "n_unique": 2931,
+      "n_missing": 1283,
+      "examples": [
+        "1344.0",
+        "1328.0",
+        "338.0",
+        "450.0",
+        "420.0",
+        "5.0",
+        "11.0",
+        "212.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7124.0
+    },
+    {
+      "column": "gene_ids-3-Fonseca",
+      "dtype": "category",
+      "n_unique": 16012,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000204518",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-3-Fonseca",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-3-Fonseca",
+      "dtype": "float64",
+      "n_unique": 2275,
+      "n_missing": 1725,
+      "examples": [
+        "846.0",
+        "1152.0",
+        "311.0",
+        "365.0",
+        "350.0",
+        "4.0",
+        "130.0",
+        "272.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 3901.0
+    },
+    {
+      "column": "gene_ids-4-Fonseca",
+      "dtype": "category",
+      "n_unique": 15426,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000109576",
+        "ENSG00000103591"
+      ]
+    },
+    {
+      "column": "feature_types-4-Fonseca",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-4-Fonseca",
+      "dtype": "float64",
+      "n_unique": 1554,
+      "n_missing": 2311,
+      "examples": [
+        "633.0",
+        "1078.0",
+        "154.0",
+        "180.0",
+        "97.0",
+        "46.0",
+        "104.0",
+        "646.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 3703.0
+    },
+    {
+      "column": "gene_ids-5-Fonseca",
+      "dtype": "category",
+      "n_unique": 16513,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000197953",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-5-Fonseca",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-5-Fonseca",
+      "dtype": "float64",
+      "n_unique": 2644,
+      "n_missing": 1224,
+      "examples": [
+        "1413.0",
+        "544.0",
+        "285.0",
+        "390.0",
+        "420.0",
+        "3.0",
+        "226.0",
+        "290.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 5960.0
+    },
+    {
+      "column": "gene_ids-6-Fonseca",
+      "dtype": "category",
+      "n_unique": 15441,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000109576",
+        "ENSG00000103591"
+      ]
+    },
+    {
+      "column": "feature_types-6-Fonseca",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-6-Fonseca",
+      "dtype": "float64",
+      "n_unique": 2149,
+      "n_missing": 2296,
+      "examples": [
+        "145.0",
+        "5437.0",
+        "503.0",
+        "117.0",
+        "126.0",
+        "18.0",
+        "171.0",
+        "862.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 6767.0
+    },
+    {
+      "column": "MT-Fonseca",
+      "dtype": "bool",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "False",
+        "True"
+      ],
+      "values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "column": "n_cells_by_counts-Fonseca",
+      "dtype": "int64",
+      "n_unique": 7066,
+      "n_missing": 0,
+      "examples": [
+        "7379",
+        "10765",
+        "2687",
+        "2234",
+        "2588",
+        "11",
+        "7",
+        "48"
+      ],
+      "minimum": 3.0,
+      "maximum": 36359.0
+    },
+    {
+      "column": "mean_counts-Fonseca",
+      "dtype": "float32",
+      "n_unique": 7737,
+      "n_missing": 0,
+      "examples": [
+        "0.26008302",
+        "1.2596157",
+        "0.08258873",
+        "0.06565309",
+        "0.07868474",
+        "0.00030242212",
+        "0.00019245045",
+        "0.001402139"
+      ],
+      "minimum": 8.247876394307241e-05,
+      "maximum": 211.320068359375
+    },
+    {
+      "column": "pct_dropout_by_counts-Fonseca",
+      "dtype": "float64",
+      "n_unique": 7066,
+      "n_missing": 0,
+      "examples": [
+        "79.71297390921838",
+        "70.40387100321668",
+        "92.61265224204767",
+        "93.85808154400242",
+        "92.88483215571989",
+        "99.96975778736974",
+        "99.98075495559894",
+        "99.86803398124982"
+      ],
+      "minimum": 0.03849008880213445,
+      "maximum": 99.99175212382812
+    },
+    {
+      "column": "total_counts-Fonseca",
+      "dtype": "float32",
+      "n_unique": 7737,
+      "n_missing": 0,
+      "examples": [
+        "9460.0",
+        "45816.0",
+        "3004.0",
+        "2388.0",
+        "2862.0",
+        "11.0",
+        "7.0",
+        "51.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7686345.0
+    },
+    {
+      "column": "n_cells-Fonseca",
+      "dtype": "int64",
+      "n_unique": 6891,
+      "n_missing": 0,
+      "examples": [
+        "6994",
+        "7206",
+        "2427",
+        "2128",
+        "2496",
+        "11",
+        "7",
+        "47"
+      ],
+      "minimum": 3.0,
+      "maximum": 29808.0
+    },
+    {
+      "column": "gene_ids-0-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 17367,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-0-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-0-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 4498,
+      "n_missing": 370,
+      "examples": [
+        "3139.0",
+        "1469.0",
+        "2223.0",
+        "1708.0",
+        "860.0",
+        "9.0",
+        "4.0",
+        "514.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 12518.0
+    },
+    {
+      "column": "gene_ids-1-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 17357,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-1-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-1-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 4549,
+      "n_missing": 380,
+      "examples": [
+        "3177.0",
+        "1510.0",
+        "2143.0",
+        "1836.0",
+        "904.0",
+        "7.0",
+        "4.0",
+        "551.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 11994.0
+    },
+    {
+      "column": "gene_ids-10-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 17422,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-10-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-10-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 4340,
+      "n_missing": 315,
+      "examples": [
+        "1429.0",
+        "1045.0",
+        "1624.0",
+        "1668.0",
+        "1266.0",
+        "15.0",
+        "862.0",
+        "1518.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 9613.0
+    },
+    {
+      "column": "gene_ids-2-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 16585,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-2-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-2-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 3780,
+      "n_missing": 1152,
+      "examples": [
+        "1192.0",
+        "6070.0",
+        "2062.0",
+        "844.0",
+        "309.0",
+        "3.0",
+        "145.0",
+        "550.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 10301.0
+    },
+    {
+      "column": "gene_ids-3-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 16101,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000109576",
+        "ENSG00000103591"
+      ]
+    },
+    {
+      "column": "feature_types-3-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-3-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 2479,
+      "n_missing": 1636,
+      "examples": [
+        "829.0",
+        "2813.0",
+        "642.0",
+        "249.0",
+        "118.0",
+        "66.0",
+        "218.0",
+        "1130.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7099.0
+    },
+    {
+      "column": "gene_ids-4-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 16424,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-4-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-4-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 3255,
+      "n_missing": 1313,
+      "examples": [
+        "1100.0",
+        "4698.0",
+        "873.0",
+        "287.0",
+        "199.0",
+        "4.0",
+        "76.0",
+        "345.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 19021.0
+    },
+    {
+      "column": "gene_ids-5-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 17021,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-5-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-5-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 3757,
+      "n_missing": 716,
+      "examples": [
+        "2004.0",
+        "2297.0",
+        "583.0",
+        "873.0",
+        "797.0",
+        "3.0",
+        "14.0",
+        "321.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7521.0
+    },
+    {
+      "column": "gene_ids-6-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 16934,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000204518",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-6-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-6-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 3122,
+      "n_missing": 803,
+      "examples": [
+        "1235.0",
+        "2115.0",
+        "444.0",
+        "636.0",
+        "633.0",
+        "5.0",
+        "232.0",
+        "395.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 8610.0
+    },
+    {
+      "column": "gene_ids-7-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 16499,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-7-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-7-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 1542,
+      "n_missing": 1238,
+      "examples": [
+        "579.0",
+        "825.0",
+        "359.0",
+        "335.0",
+        "281.0",
+        "3.0",
+        "167.0",
+        "212.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 2607.0
+    },
+    {
+      "column": "gene_ids-8-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 16695,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-8-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-8-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 1982,
+      "n_missing": 1042,
+      "examples": [
+        "870.0",
+        "824.0",
+        "691.0",
+        "491.0",
+        "657.0",
+        "4.0",
+        "248.0",
+        "369.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 2715.0
+    },
+    {
+      "column": "gene_ids-9-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 15367,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000109576",
+        "ENSG00000103591"
+      ]
+    },
+    {
+      "column": "feature_types-9-GarciaAlonso",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-9-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 864,
+      "n_missing": 2370,
+      "examples": [
+        "127.0",
+        "49.0",
+        "90.0",
+        "89.0",
+        "86.0",
+        "25.0",
+        "96.0",
+        "584.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 4832.0
+    },
+    {
+      "column": "MT-GarciaAlonso",
+      "dtype": "bool",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "False",
+        "True"
+      ],
+      "values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "column": "n_cells_by_counts-GarciaAlonso",
+      "dtype": "int64",
+      "n_unique": 10550,
+      "n_missing": 0,
+      "examples": [
+        "15675",
+        "23687",
+        "11729",
+        "9011",
+        "6110",
+        "45",
+        "3",
+        "30"
+      ],
+      "minimum": 3.0,
+      "maximum": 92526.0
+    },
+    {
+      "column": "mean_counts-GarciaAlonso",
+      "dtype": "float32",
+      "n_unique": 11340,
+      "n_missing": 0,
+      "examples": [
+        "0.2325275",
+        "0.85584986",
+        "0.1644584",
+        "0.1131843",
+        "0.07530982",
+        "0.0005141333",
+        "6.4266664e-05",
+        "0.00032133333"
+      ],
+      "minimum": 3.213333184248768e-05,
+      "maximum": 298.74261474609375
+    },
+    {
+      "column": "pct_dropout_by_counts-GarciaAlonso",
+      "dtype": "float64",
+      "n_unique": 10550,
+      "n_missing": 0,
+      "examples": [
+        "83.2103340795407",
+        "74.62859223872924",
+        "87.43693833613607",
+        "90.34821820674586",
+        "93.45551140197728",
+        "99.95180000214222",
+        "99.99678666680948",
+        "99.96786666809481"
+      ],
+      "minimum": 0.8943777380276519,
+      "maximum": 99.99678666680948
+    },
+    {
+      "column": "total_counts-GarciaAlonso",
+      "dtype": "float32",
+      "n_unique": 11340,
+      "n_missing": 0,
+      "examples": [
+        "21709.0",
+        "79903.0",
+        "15354.0",
+        "10567.0",
+        "7031.0",
+        "48.0",
+        "6.0",
+        "30.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 27890908.0
+    },
+    {
+      "column": "n_cells-GarciaAlonso",
+      "dtype": "int64",
+      "n_unique": 9822,
+      "n_missing": 0,
+      "examples": [
+        "13590",
+        "16719",
+        "10012",
+        "7520",
+        "4917",
+        "29",
+        "3",
+        "26"
+      ],
+      "minimum": 3.0,
+      "maximum": 48908.0
+    },
+    {
+      "column": "gene_ids-0-Huang",
+      "dtype": "category",
+      "n_unique": 17577,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "nan"
+      ]
+    },
+    {
+      "column": "feature_types-0-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-0-Huang",
+      "dtype": "float64",
+      "n_unique": 6257,
+      "n_missing": 160,
+      "examples": [
+        "2574.0",
+        "3149.0",
+        "1696.0",
+        "2318.0",
+        "1799.0",
+        "3.0",
+        "5.0",
+        "891.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 17856.0
+    },
+    {
+      "column": "gene_ids-1-Huang",
+      "dtype": "category",
+      "n_unique": 17558,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-1-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-1-Huang",
+      "dtype": "float64",
+      "n_unique": 4985,
+      "n_missing": 179,
+      "examples": [
+        "2783.0",
+        "2593.0",
+        "1864.0",
+        "1650.0",
+        "1468.0",
+        "26.0",
+        "5.0",
+        "6.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 9038.0
+    },
+    {
+      "column": "gene_ids-2-Huang",
+      "dtype": "category",
+      "n_unique": 17540,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-2-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-2-Huang",
+      "dtype": "float64",
+      "n_unique": 5889,
+      "n_missing": 197,
+      "examples": [
+        "3234.0",
+        "2933.0",
+        "2286.0",
+        "2362.0",
+        "2014.0",
+        "56.0",
+        "4.0",
+        "3.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 11487.0
+    },
+    {
+      "column": "gene_ids-3-Huang",
+      "dtype": "category",
+      "n_unique": 17456,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-3-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-3-Huang",
+      "dtype": "float64",
+      "n_unique": 4425,
+      "n_missing": 281,
+      "examples": [
+        "1832.0",
+        "1646.0",
+        "1689.0",
+        "1267.0",
+        "1132.0",
+        "16.0",
+        "6.0",
+        "558.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 8686.0
+    },
+    {
+      "column": "gene_ids-4-Huang",
+      "dtype": "category",
+      "n_unique": 17521,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-4-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-4-Huang",
+      "dtype": "float64",
+      "n_unique": 5287,
+      "n_missing": 216,
+      "examples": [
+        "2640.0",
+        "2739.0",
+        "2630.0",
+        "1682.0",
+        "1795.0",
+        "14.0",
+        "4.0",
+        "3.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 10938.0
+    },
+    {
+      "column": "gene_ids-5-Huang",
+      "dtype": "category",
+      "n_unique": 17363,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-5-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-5-Huang",
+      "dtype": "float64",
+      "n_unique": 5858,
+      "n_missing": 374,
+      "examples": [
+        "2514.0",
+        "5672.0",
+        "2427.0",
+        "1831.0",
+        "2012.0",
+        "37.0",
+        "19.0",
+        "363.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 14665.0
+    },
+    {
+      "column": "gene_ids-6-Huang",
+      "dtype": "category",
+      "n_unique": 17548,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-6-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-6-Huang",
+      "dtype": "float64",
+      "n_unique": 5131,
+      "n_missing": 189,
+      "examples": [
+        "2591.0",
+        "2029.0",
+        "1276.0",
+        "1511.0",
+        "1828.0",
+        "37.0",
+        "17.0",
+        "10.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 13345.0
+    },
+    {
+      "column": "gene_ids-7-Huang",
+      "dtype": "category",
+      "n_unique": 17522,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-7-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-7-Huang",
+      "dtype": "float64",
+      "n_unique": 5873,
+      "n_missing": 215,
+      "examples": [
+        "2253.0",
+        "1277.0",
+        "1822.0",
+        "1911.0",
+        "1803.0",
+        "72.0",
+        "8.0",
+        "23.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 12144.0
+    },
+    {
+      "column": "gene_ids-8-Huang",
+      "dtype": "category",
+      "n_unique": 17512,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-8-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-8-Huang",
+      "dtype": "float64",
+      "n_unique": 6123,
+      "n_missing": 225,
+      "examples": [
+        "2012.0",
+        "2651.0",
+        "1292.0",
+        "1607.0",
+        "2317.0",
+        "9.0",
+        "7.0",
+        "58.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 18691.0
+    },
+    {
+      "column": "gene_ids-9-Huang",
+      "dtype": "category",
+      "n_unique": 17507,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-9-Huang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-9-Huang",
+      "dtype": "float64",
+      "n_unique": 5081,
+      "n_missing": 230,
+      "examples": [
+        "1534.0",
+        "1698.0",
+        "1249.0",
+        "933.0",
+        "1642.0",
+        "57.0",
+        "13.0",
+        "10.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 10823.0
+    },
+    {
+      "column": "MT-Huang",
+      "dtype": "bool",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "False",
+        "True"
+      ],
+      "values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "column": "n_cells_by_counts-Huang",
+      "dtype": "int64",
+      "n_unique": 13054,
+      "n_missing": 0,
+      "examples": [
+        "23967",
+        "26382",
+        "18231",
+        "17072",
+        "17810",
+        "327",
+        "63",
+        "138"
+      ],
+      "minimum": 3.0,
+      "maximum": 127354.0
+    },
+    {
+      "column": "mean_counts-Huang",
+      "dtype": "float32",
+      "n_unique": 13855,
+      "n_missing": 0,
+      "examples": [
+        "0.28048187",
+        "1.9050865",
+        "0.21756896",
+        "0.16425306",
+        "0.17168957",
+        "0.0028102202",
+        "0.0004931584",
+        "0.0011507029"
+      ],
+      "minimum": 2.3483733457396738e-05,
+      "maximum": 420.87384033203125
+    },
+    {
+      "column": "pct_dropout_by_counts-Huang",
+      "dtype": "float64",
+      "n_unique": 13054,
+      "n_missing": 0,
+      "examples": [
+        "81.23884522653975",
+        "79.34840467169741",
+        "85.72893509096033",
+        "86.63618999906065",
+        "86.0584901524877",
+        "99.74402730375427",
+        "99.9506841594389",
+        "99.89197482543759"
+      ],
+      "minimum": 0.30841970128691054,
+      "maximum": 99.99765162663995
+    },
+    {
+      "column": "total_counts-Huang",
+      "dtype": "float32",
+      "n_unique": 13855,
+      "n_missing": 0,
+      "examples": [
+        "35831.0",
+        "243371.0",
+        "27794.0",
+        "20983.0",
+        "21933.0",
+        "359.0",
+        "63.0",
+        "147.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 53765792.0
+    },
+    {
+      "column": "n_cells-Huang",
+      "dtype": "int64",
+      "n_unique": 12887,
+      "n_missing": 0,
+      "examples": [
+        "22760",
+        "21766",
+        "17012",
+        "15968",
+        "16309",
+        "290",
+        "56",
+        "124"
+      ],
+      "minimum": 3.0,
+      "maximum": 90573.0
+    },
+    {
+      "column": "gene_ids-0-Lai",
+      "dtype": "category",
+      "n_unique": 16670,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000109576",
+        "ENSG00000103591"
+      ]
+    },
+    {
+      "column": "feature_types-0-Lai",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-0-Lai",
+      "dtype": "float64",
+      "n_unique": 3781,
+      "n_missing": 1067,
+      "examples": [
+        "1649.0",
+        "1145.0",
+        "459.0",
+        "1025.0",
+        "1234.0",
+        "756.0",
+        "488.0",
+        "3497.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7298.0
+    },
+    {
+      "column": "gene_ids-1-Lai",
+      "dtype": "category",
+      "n_unique": 16915,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-1-Lai",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-1-Lai",
+      "dtype": "float64",
+      "n_unique": 3779,
+      "n_missing": 822,
+      "examples": [
+        "1701.0",
+        "867.0",
+        "268.0",
+        "900.0",
+        "1231.0",
+        "11.0",
+        "3.0",
+        "987.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 6121.0
+    },
+    {
+      "column": "gene_ids-2-Lai",
+      "dtype": "category",
+      "n_unique": 16924,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-2-Lai",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-2-Lai",
+      "dtype": "float64",
+      "n_unique": 3981,
+      "n_missing": 813,
+      "examples": [
+        "1940.0",
+        "2434.0",
+        "692.0",
+        "1096.0",
+        "1654.0",
+        "12.0",
+        "13.0",
+        "653.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 6967.0
+    },
+    {
+      "column": "gene_ids-3-Lai",
+      "dtype": "category",
+      "n_unique": 17150,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "nan"
+      ]
+    },
+    {
+      "column": "feature_types-3-Lai",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-3-Lai",
+      "dtype": "float64",
+      "n_unique": 3859,
+      "n_missing": 587,
+      "examples": [
+        "1447.0",
+        "1602.0",
+        "1126.0",
+        "1079.0",
+        "1136.0",
+        "12.0",
+        "3.0",
+        "704.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7882.0
+    },
+    {
+      "column": "gene_ids-4-Lai",
+      "dtype": "category",
+      "n_unique": 17063,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-4-Lai",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-4-Lai",
+      "dtype": "float64",
+      "n_unique": 4325,
+      "n_missing": 674,
+      "examples": [
+        "3108.0",
+        "872.0",
+        "560.0",
+        "1594.0",
+        "1074.0",
+        "5.0",
+        "3.0",
+        "4.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7444.0
+    },
+    {
+      "column": "gene_ids-5-Lai",
+      "dtype": "category",
+      "n_unique": 17196,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "nan"
+      ]
+    },
+    {
+      "column": "feature_types-5-Lai",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-5-Lai",
+      "dtype": "float64",
+      "n_unique": 4256,
+      "n_missing": 541,
+      "examples": [
+        "2673.0",
+        "2306.0",
+        "1038.0",
+        "1013.0",
+        "1152.0",
+        "12.0",
+        "4.0",
+        "788.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7344.0
+    },
+    {
+      "column": "gene_ids-6-Lai",
+      "dtype": "category",
+      "n_unique": 17050,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "nan"
+      ]
+    },
+    {
+      "column": "feature_types-6-Lai",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-6-Lai",
+      "dtype": "float64",
+      "n_unique": 4050,
+      "n_missing": 687,
+      "examples": [
+        "1553.0",
+        "625.0",
+        "590.0",
+        "928.0",
+        "1445.0",
+        "10.0",
+        "3.0",
+        "1092.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 10117.0
+    },
+    {
+      "column": "gene_ids-7-Lai",
+      "dtype": "category",
+      "n_unique": 16792,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-7-Lai",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-7-Lai",
+      "dtype": "float64",
+      "n_unique": 3385,
+      "n_missing": 945,
+      "examples": [
+        "985.0",
+        "874.0",
+        "311.0",
+        "850.0",
+        "757.0",
+        "4.0",
+        "729.0",
+        "648.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7210.0
+    },
+    {
+      "column": "gene_ids-8-Lai",
+      "dtype": "category",
+      "n_unique": 17085,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-8-Lai",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-8-Lai",
+      "dtype": "float64",
+      "n_unique": 4229,
+      "n_missing": 652,
+      "examples": [
+        "1906.0",
+        "1246.0",
+        "355.0",
+        "1006.0",
+        "1145.0",
+        "3.0",
+        "1031.0",
+        "885.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7348.0
+    },
+    {
+      "column": "MT-Lai",
+      "dtype": "bool",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "False",
+        "True"
+      ],
+      "values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "column": "n_cells_by_counts-Lai",
+      "dtype": "int64",
+      "n_unique": 10776,
+      "n_missing": 0,
+      "examples": [
+        "16955",
+        "11939",
+        "5394",
+        "9486",
+        "10825",
+        "69",
+        "24",
+        "20"
+      ],
+      "minimum": 3.0,
+      "maximum": 66645.0
+    },
+    {
+      "column": "mean_counts-Lai",
+      "dtype": "float32",
+      "n_unique": 11568,
+      "n_missing": 0,
+      "examples": [
+        "0.36811715",
+        "1.1004323",
+        "0.09856247",
+        "0.16280983",
+        "0.19135092",
+        "0.0011069393",
+        "0.00035900733",
+        "0.0002991728"
+      ],
+      "minimum": 4.48759165010415e-05,
+      "maximum": 597.5403442382812
+    },
+    {
+      "column": "pct_dropout_by_counts-Lai",
+      "dtype": "float64",
+      "n_unique": 10776,
+      "n_missing": 0,
+      "examples": [
+        "74.63762696145159",
+        "82.14088046551285",
+        "91.93130992804895",
+        "85.81023470105158",
+        "83.80727289045788",
+        "99.89678538840107",
+        "99.9640992655308",
+        "99.97008272127567"
+      ],
+      "minimum": 0.3081479708605728,
+      "maximum": 99.99551240819136
+    },
+    {
+      "column": "total_counts-Lai",
+      "dtype": "float32",
+      "n_unique": 11568,
+      "n_missing": 0,
+      "examples": [
+        "24609.0",
+        "73565.0",
+        "6589.0",
+        "10884.0",
+        "12792.0",
+        "74.0",
+        "24.0",
+        "20.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 39946168.0
+    },
+    {
+      "column": "n_cells-Lai",
+      "dtype": "int64",
+      "n_unique": 10081,
+      "n_missing": 0,
+      "examples": [
+        "15025",
+        "9316",
+        "4558",
+        "7446",
+        "8264",
+        "26",
+        "16",
+        "15"
+      ],
+      "minimum": 3.0,
+      "maximum": 41326.0
+    },
+    {
+      "column": "gene_ids-0-Tan",
+      "dtype": "category",
+      "n_unique": 16991,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-0-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-0-Tan",
+      "dtype": "float64",
+      "n_unique": 3165,
+      "n_missing": 746,
+      "examples": [
+        "337.0",
+        "252.0",
+        "1147.0",
+        "1204.0",
+        "442.0",
+        "3.0",
+        "7.0",
+        "36.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 4123.0
+    },
+    {
+      "column": "gene_ids-1-Tan",
+      "dtype": "category",
+      "n_unique": 17276,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000204518",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-1-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-1-Tan",
+      "dtype": "float64",
+      "n_unique": 4289,
+      "n_missing": 461,
+      "examples": [
+        "1162.0",
+        "1592.0",
+        "1813.0",
+        "1343.0",
+        "610.0",
+        "12.0",
+        "280.0",
+        "854.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7831.0
+    },
+    {
+      "column": "gene_ids-10-Tan",
+      "dtype": "category",
+      "n_unique": 16730,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-10-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-10-Tan",
+      "dtype": "float64",
+      "n_unique": 1793,
+      "n_missing": 1007,
+      "examples": [
+        "444.0",
+        "213.0",
+        "396.0",
+        "382.0",
+        "269.0",
+        "3.0",
+        "6.0",
+        "82.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 2718.0
+    },
+    {
+      "column": "gene_ids-2-Tan",
+      "dtype": "category",
+      "n_unique": 17295,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000204518",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-2-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-2-Tan",
+      "dtype": "float64",
+      "n_unique": 3527,
+      "n_missing": 442,
+      "examples": [
+        "1107.0",
+        "1424.0",
+        "1922.0",
+        "872.0",
+        "591.0",
+        "12.0",
+        "328.0",
+        "768.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 5416.0
+    },
+    {
+      "column": "gene_ids-3-Tan",
+      "dtype": "category",
+      "n_unique": 17441,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000109576",
+        "ENSG00000103591"
+      ]
+    },
+    {
+      "column": "feature_types-3-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-3-Tan",
+      "dtype": "float64",
+      "n_unique": 3929,
+      "n_missing": 296,
+      "examples": [
+        "2112.0",
+        "2830.0",
+        "1732.0",
+        "1130.0",
+        "853.0",
+        "505.0",
+        "832.0",
+        "4041.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7820.0
+    },
+    {
+      "column": "gene_ids-4-Tan",
+      "dtype": "category",
+      "n_unique": 17492,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-4-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-4-Tan",
+      "dtype": "float64",
+      "n_unique": 3853,
+      "n_missing": 245,
+      "examples": [
+        "1639.0",
+        "1183.0",
+        "1085.0",
+        "1383.0",
+        "942.0",
+        "3.0",
+        "4.0",
+        "16.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 5296.0
+    },
+    {
+      "column": "gene_ids-5-Tan",
+      "dtype": "category",
+      "n_unique": 17478,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000204518",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-5-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-5-Tan",
+      "dtype": "float64",
+      "n_unique": 3348,
+      "n_missing": 259,
+      "examples": [
+        "1460.0",
+        "1476.0",
+        "1152.0",
+        "906.0",
+        "539.0",
+        "18.0",
+        "259.0",
+        "702.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 5306.0
+    },
+    {
+      "column": "gene_ids-6-Tan",
+      "dtype": "category",
+      "n_unique": 17036,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-6-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-6-Tan",
+      "dtype": "float64",
+      "n_unique": 2394,
+      "n_missing": 701,
+      "examples": [
+        "841.0",
+        "692.0",
+        "357.0",
+        "436.0",
+        "340.0",
+        "6.0",
+        "7.0",
+        "51.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 3693.0
+    },
+    {
+      "column": "gene_ids-7-Tan",
+      "dtype": "category",
+      "n_unique": 16759,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "nan",
+        "ENSG00000109576",
+        "ENSG00000103591"
+      ]
+    },
+    {
+      "column": "feature_types-7-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-7-Tan",
+      "dtype": "float64",
+      "n_unique": 1901,
+      "n_missing": 978,
+      "examples": [
+        "544.0",
+        "653.0",
+        "361.0",
+        "412.0",
+        "269.0",
+        "95.0",
+        "342.0",
+        "1751.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 3010.0
+    },
+    {
+      "column": "gene_ids-8-Tan",
+      "dtype": "category",
+      "n_unique": 17387,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-8-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-8-Tan",
+      "dtype": "float64",
+      "n_unique": 3391,
+      "n_missing": 350,
+      "examples": [
+        "1266.0",
+        "1128.0",
+        "777.0",
+        "961.0",
+        "800.0",
+        "20.0",
+        "8.0",
+        "9.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 5174.0
+    },
+    {
+      "column": "gene_ids-9-Tan",
+      "dtype": "category",
+      "n_unique": 17320,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000109576"
+      ]
+    },
+    {
+      "column": "feature_types-9-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-9-Tan",
+      "dtype": "float64",
+      "n_unique": 2481,
+      "n_missing": 417,
+      "examples": [
+        "1222.0",
+        "932.0",
+        "665.0",
+        "780.0",
+        "411.0",
+        "3.0",
+        "284.0",
+        "482.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 3051.0
+    },
+    {
+      "column": "MT-Tan",
+      "dtype": "bool",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "False",
+        "True"
+      ],
+      "values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "column": "n_cells_by_counts-Tan",
+      "dtype": "int64",
+      "n_unique": 11529,
+      "n_missing": 0,
+      "examples": [
+        "12449",
+        "12847",
+        "12713",
+        "10528",
+        "6754",
+        "56",
+        "38",
+        "116"
+      ],
+      "minimum": 3.0,
+      "maximum": 57516.0
+    },
+    {
+      "column": "mean_counts-Tan",
+      "dtype": "float32",
+      "n_unique": 12820,
+      "n_missing": 0,
+      "examples": [
+        "0.32505807",
+        "2.320464",
+        "0.3774661",
+        "0.2280434",
+        "0.14037308",
+        "0.0013002323",
+        "0.00065878435",
+        "0.0020803716"
+      ],
+      "minimum": 5.200929081183858e-05,
+      "maximum": 539.2926635742188
+    },
+    {
+      "column": "pct_dropout_by_counts-Tan",
+      "dtype": "float64",
+      "n_unique": 11529,
+      "n_missing": 0,
+      "examples": [
+        "78.41787732741582",
+        "77.72788738254567",
+        "77.96019555493915",
+        "81.74820567941472",
+        "88.29097465413821",
+        "99.90291598765646",
+        "99.9341215630526",
+        "99.79889740300267"
+      ],
+      "minimum": 0.28778475087548605,
+      "maximum": 99.99479907076731
+    },
+    {
+      "column": "total_counts-Tan",
+      "dtype": "float32",
+      "n_unique": 12820,
+      "n_missing": 0,
+      "examples": [
+        "18750.0",
+        "133849.0",
+        "21773.0",
+        "13154.0",
+        "8097.0",
+        "75.0",
+        "38.0",
+        "120.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 31107480.0
+    },
+    {
+      "column": "n_cells-Tan",
+      "dtype": "int64",
+      "n_unique": 11241,
+      "n_missing": 0,
+      "examples": [
+        "11823",
+        "11245",
+        "11644",
+        "9704",
+        "6061",
+        "52",
+        "32",
+        "100"
+      ],
+      "minimum": 3.0,
+      "maximum": 44135.0
+    },
+    {
+      "column": "gene_ids-11-Tan",
+      "dtype": "category",
+      "n_unique": 17112,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "nan"
+      ]
+    },
+    {
+      "column": "feature_types-11-Tan",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-11-Tan",
+      "dtype": "float64",
+      "n_unique": 3407,
+      "n_missing": 625,
+      "examples": [
+        "316.0",
+        "491.0",
+        "1309.0",
+        "721.0",
+        "692.0",
+        "21.0",
+        "16.0",
+        "237.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 5252.0
+    },
+    {
+      "column": "gene_ids-0-Wang",
+      "dtype": "category",
+      "n_unique": 17232,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "nan"
+      ]
+    },
+    {
+      "column": "feature_types-0-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-0-Wang",
+      "dtype": "float64",
+      "n_unique": 3162,
+      "n_missing": 505,
+      "examples": [
+        "558.0",
+        "311.0",
+        "916.0",
+        "451.0",
+        "561.0",
+        "16.0",
+        "10.0",
+        "486.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 5132.0
+    },
+    {
+      "column": "gene_ids-1-Wang",
+      "dtype": "category",
+      "n_unique": 16953,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "nan"
+      ]
+    },
+    {
+      "column": "feature_types-1-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-1-Wang",
+      "dtype": "float64",
+      "n_unique": 3300,
+      "n_missing": 784,
+      "examples": [
+        "105.0",
+        "88.0",
+        "802.0",
+        "485.0",
+        "521.0",
+        "10.0",
+        "4.0",
+        "472.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 7672.0
+    },
+    {
+      "column": "gene_ids-2-Wang",
+      "dtype": "category",
+      "n_unique": 17377,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "nan",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-2-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-2-Wang",
+      "dtype": "float64",
+      "n_unique": 5996,
+      "n_missing": 360,
+      "examples": [
+        "2804.0",
+        "4235.0",
+        "1263.0",
+        "1416.0",
+        "1849.0",
+        "12.0",
+        "31.0",
+        "402.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 17798.0
+    },
+    {
+      "column": "gene_ids-3-Wang",
+      "dtype": "category",
+      "n_unique": 17495,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-3-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-3-Wang",
+      "dtype": "float64",
+      "n_unique": 7182,
+      "n_missing": 242,
+      "examples": [
+        "1528.0",
+        "3086.0",
+        "2951.0",
+        "1672.0",
+        "1799.0",
+        "68.0",
+        "24.0",
+        "12.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 39927.0
+    },
+    {
+      "column": "gene_ids-4-Wang",
+      "dtype": "category",
+      "n_unique": 17488,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-4-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-4-Wang",
+      "dtype": "float64",
+      "n_unique": 5741,
+      "n_missing": 249,
+      "examples": [
+        "2544.0",
+        "4084.0",
+        "1745.0",
+        "1173.0",
+        "1679.0",
+        "49.0",
+        "33.0",
+        "18.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 20207.0
+    },
+    {
+      "column": "gene_ids-5-Wang",
+      "dtype": "category",
+      "n_unique": 16907,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-5-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-5-Wang",
+      "dtype": "float64",
+      "n_unique": 4085,
+      "n_missing": 830,
+      "examples": [
+        "237.0",
+        "667.0",
+        "743.0",
+        "736.0",
+        "700.0",
+        "52.0",
+        "25.0",
+        "6.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 8770.0
+    },
+    {
+      "column": "gene_ids-6-Wang",
+      "dtype": "category",
+      "n_unique": 17290,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-6-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-6-Wang",
+      "dtype": "float64",
+      "n_unique": 3688,
+      "n_missing": 447,
+      "examples": [
+        "1209.0",
+        "1592.0",
+        "804.0",
+        "706.0",
+        "768.0",
+        "6.0",
+        "7.0",
+        "34.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 8556.0
+    },
+    {
+      "column": "gene_ids-7-Wang",
+      "dtype": "category",
+      "n_unique": 17487,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "nan"
+      ]
+    },
+    {
+      "column": "feature_types-7-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-7-Wang",
+      "dtype": "float64",
+      "n_unique": 3500,
+      "n_missing": 250,
+      "examples": [
+        "1588.0",
+        "2055.0",
+        "822.0",
+        "846.0",
+        "897.0",
+        "3.0",
+        "9.0",
+        "414.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 6754.0
+    },
+    {
+      "column": "gene_ids-8-Wang",
+      "dtype": "category",
+      "n_unique": 17386,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "ENSG00000204518"
+      ]
+    },
+    {
+      "column": "feature_types-8-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-8-Wang",
+      "dtype": "float64",
+      "n_unique": 3576,
+      "n_missing": 351,
+      "examples": [
+        "763.0",
+        "532.0",
+        "710.0",
+        "786.0",
+        "709.0",
+        "8.0",
+        "9.0",
+        "10.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 6973.0
+    },
+    {
+      "column": "gene_ids-9-Wang",
+      "dtype": "category",
+      "n_unique": 17382,
+      "n_missing": 0,
+      "examples": [
+        "ENSG00000121410",
+        "ENSG00000175899",
+        "ENSG00000128274",
+        "ENSG00000094914",
+        "ENSG00000081760",
+        "ENSG00000114771",
+        "ENSG00000197953",
+        "nan"
+      ]
+    },
+    {
+      "column": "feature_types-9-Wang",
+      "dtype": "category",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "Gene Expression",
+        "nan"
+      ],
+      "values": [
+        "Gene Expression",
+        "nan"
+      ]
+    },
+    {
+      "column": "n_cells-9-Wang",
+      "dtype": "float64",
+      "n_unique": 3641,
+      "n_missing": 355,
+      "examples": [
+        "713.0",
+        "379.0",
+        "502.0",
+        "627.0",
+        "826.0",
+        "10.0",
+        "3.0",
+        "569.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 10120.0
+    },
+    {
+      "column": "MT-Wang",
+      "dtype": "bool",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "False",
+        "True"
+      ],
+      "values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "column": "n_cells_by_counts-Wang",
+      "dtype": "int64",
+      "n_unique": 12019,
+      "n_missing": 0,
+      "examples": [
+        "12049",
+        "17027",
+        "11258",
+        "8898",
+        "10309",
+        "234",
+        "124",
+        "111"
+      ],
+      "minimum": 3.0,
+      "maximum": 131882.0
+    },
+    {
+      "column": "mean_counts-Wang",
+      "dtype": "float32",
+      "n_unique": 12685,
+      "n_missing": 0,
+      "examples": [
+        "0.1257363",
+        "0.6593916",
+        "0.10563183",
+        "0.07633177",
+        "0.08956038",
+        "0.0018952172",
+        "0.0009703512",
+        "0.0008793808"
+      ],
+      "minimum": 2.2742606233805418e-05,
+      "maximum": 424.8548278808594
+    },
+    {
+      "column": "pct_dropout_by_counts-Wang",
+      "dtype": "float64",
+      "n_unique": 12019,
+      "n_missing": 0,
+      "examples": [
+        "90.86581103926133",
+        "87.09205449128578",
+        "91.46545777076969",
+        "93.25454283569982",
+        "92.18488223120134",
+        "99.82260766729082",
+        "99.90599722540198",
+        "99.91585235499693"
+      ],
+      "minimum": 0.02198451986566985,
+      "maximum": 99.99772573932424
+    },
+    {
+      "column": "total_counts-Wang",
+      "dtype": "float32",
+      "n_unique": 12685,
+      "n_missing": 0,
+      "examples": [
+        "16586.0",
+        "86981.0",
+        "13934.0",
+        "10069.0",
+        "11814.0",
+        "250.0",
+        "128.0",
+        "116.0"
+      ],
+      "minimum": 3.0,
+      "maximum": 56043024.0
+    },
+    {
+      "column": "n_cells-Wang",
+      "dtype": "int64",
+      "n_unique": 11524,
+      "n_missing": 0,
+      "examples": [
+        "10847",
+        "13861",
+        "9951",
+        "7928",
+        "8820",
+        "188",
+        "99",
+        "103"
+      ],
+      "minimum": 3.0,
+      "maximum": 77609.0
+    },
+    {
+      "column": "published_highly_variable",
+      "dtype": "bool",
+      "n_unique": 2,
+      "n_missing": 0,
+      "examples": [
+        "False",
+        "True"
+      ],
+      "values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "column": "published_highly_variable_rank",
+      "dtype": "float32",
+      "n_unique": 2122,
+      "n_missing": 13830,
+      "examples": [
+        "92.0",
+        "746.0",
+        "970.0",
+        "1866.0",
+        "1318.0",
+        "1223.0",
+        "1789.0",
+        "1010.0"
+      ],
+      "minimum": 10.0,
+      "maximum": 1999.0
+    },
+    {
+      "column": "published_means",
+      "dtype": "float64",
+      "n_unique": 16115,
+      "n_missing": 0,
+      "examples": [
+        "0.3455702323296671",
+        "1.9234522228788822",
+        "0.2579240508919914",
+        "0.19671141334520437",
+        "0.1714061304740487",
+        "0.003745519575712455",
+        "0.0011512867548296479",
+        "0.0014915559512570771"
+      ],
+      "minimum": 9.977818541856949e-05,
+      "maximum": 528.695359291012
+    },
+    {
+      "column": "published_variances",
+      "dtype": "float64",
+      "n_unique": 17728,
+      "n_missing": 0,
+      "examples": [
+        "0.575801265853304",
+        "105.13281198802065",
+        "0.5299044806495584",
+        "0.2550368997319564",
+        "0.21685514594915256",
+        "0.053968665883812265",
+        "0.002848756149064716",
+        "0.001719592962499718"
+      ],
+      "minimum": 0.00011255787637844998,
+      "maximum": 353990.6676538985
+    },
+    {
+      "column": "published_variances_norm",
+      "dtype": "float64",
+      "n_unique": 17736,
+      "n_missing": 0,
+      "examples": [
+        "0.8763372231549261",
+        "13.31566270087436",
+        "1.0302408532431193",
+        "0.7782404008811189",
+        "0.7952798321055564",
+        "2.364928980888386",
+        "1.0928179361891452",
+        "0.9722381200164347"
+      ],
+      "minimum": 0.4439269318927524,
+      "maximum": 33.93583761477904
+    },
+    {
+      "column": "published_highly_variable_nbatches",
+      "dtype": "int64",
+      "n_unique": 8,
+      "n_missing": 0,
+      "examples": [
+        "0",
+        "7",
+        "2",
+        "1",
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "values": [
+        "0",
+        "7",
+        "2",
+        "1",
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "minimum": 0.0,
+      "maximum": 7.0
+    }
+  ],
+  "layers": [],
+  "obsm": [],
+  "obsp": [],
+  "uns": [
+    "subsetting"
+  ]
+}

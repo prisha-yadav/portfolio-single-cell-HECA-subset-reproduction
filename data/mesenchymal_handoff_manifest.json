@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "handoff_directory": "outputs/checkpoints/mesenchymal_handoff_20261118T005743_724522Z",
+  "producer_notebook": "01_heca_integration_annotation.ipynb",
+  "consumer": "scripts.stromal_downstream.load_handoff",
+  "cluster_key": "leiden_mesenchymal_r14",
+  "manual_label_column": "lineage_manual_mes",
+  "annotation_status": "Reviewed manual annotations; finer states remain provisional",
+  "label_counts": {
+    "eStromal": 1633,
+    "dStromal": 601,
+    "dStromal_early": 596,
+    "dStromal_mid": 348,
+    "dStromal_late": 308,
+    "eStromal_cycling": 265,
+    "ePV-2 (MMP11+)": 258,
+    "HOXA13": 183,
+    "ePV-1a (STEAP4+)": 179,
+    "mPV": 135,
+    "uSMCs": 120,
+    "dHormones": 103,
+    "eStromal_MMPs": 93
+  },
+  "redistribution_status": "Local package only; public deposit deferred while applicable third-party data terms remain unresolved",
+  "public_download_url": null,
+  "input_dependencies": [
+    "data/processed/heca_cells_10000.h5ad",
+    "01_heca_integration_annotation.ipynb",
+    "requirements.heca.txt",
+    "environment.heca.yml"
+  ],
+  "dependency_note": "The cell subset supplies full-gene counts for pseudobulk and original clinical metadata for the audit; the handoff alone does not replace it.",
+  "regeneration_instructions": "docs/MESENCHYMAL_HANDOFF.md#regenerate-locally",
+  "files": [
+    {
+      "filename": "adata_mes.h5ad",
+      "expected_path": "outputs/checkpoints/mesenchymal_handoff_20261118T005743_724522Z/adata_mes.h5ad",
+      "source": "Local export from 01_heca_integration_annotation.ipynb",
+      "size_bytes": 181287426,
+      "sha256": "5509e09c10369a8ee44f81bdddc0bcc4a24fd506616c37b8192a8a57c5af209f",
+      "meaning": "Reviewed mesenchymal AnnData with expression, counts, labels and fitted representations",
+      "matrices": {
+        "X": {
+          "shape": [
+            4822,
+            2000
+          ],
+          "meaning": "Log-normalized expression for selected highly variable genes"
+        },
+        "layers/counts": {
+          "shape": [
+            4822,
+            2000
+          ],
+          "meaning": "Integer counts for selected genes; not the full-gene count input"
+        },
+        "raw/X": {
+          "shape": [
+            4822,
+            17221
+          ],
+          "meaning": "Full-gene log-normalized expression; not raw counts"
+        },
+        "obsm/X_scVI_mesenchymal": {
+          "shape": [
+            4822,
+            64
+          ],
+          "meaning": "Fitted mesenchymal scVI latent representation"
+        }
+      }
+    },
+    {
+      "filename": "annotation_inputs.json",
+      "expected_path": "outputs/checkpoints/mesenchymal_handoff_20261118T005743_724522Z/annotation_inputs.json",
+      "source": "Local export from 01_heca_integration_annotation.ipynb",
+      "size_bytes": 3274,
+      "sha256": "1f5925c090b91c048fd39946886e460c8f3cb092e8f7f539b65c100e9c6f4ffb",
+      "meaning": "Manual cluster-label dictionary and annotation marker panels",
+      "n_cluster_labels": 22,
+      "n_marker_panels": 26
+    },
+    {
+      "filename": "scvi_all.csv",
+      "expected_path": "outputs/checkpoints/mesenchymal_handoff_20261118T005743_724522Z/scvi_all.csv",
+      "source": "Local export from 01_heca_integration_annotation.ipynb",
+      "size_bytes": 10822308,
+      "sha256": "847bb17287c827a7ed8baca9ae92ba0e8c8868e5ca72a8d2353390c3cc58cf26",
+      "meaning": "scvi cluster-marker statistics; all table",
+      "table_shape": [
+        44000,
+        23
+      ],
+      "columns": [
+        "",
+        "proba_de",
+        "proba_not_de",
+        "bayes_factor",
+        "scale1",
+        "scale2",
+        "pseudocounts",
+        "delta",
+        "lfc_mean",
+        "lfc_median",
+        "lfc_std",
+        "lfc_min",
+        "lfc_max",
+        "raw_mean1",
+        "raw_mean2",
+        "non_zeros_proportion1",
+        "non_zeros_proportion2",
+        "raw_normalized_mean1",
+        "raw_normalized_mean2",
+        "is_de_fdr_0.05",
+        "comparison",
+        "group1",
+        "group2"
+      ]
+    },
+    {
+      "filename": "scvi_filtered.csv",
+      "expected_path": "outputs/checkpoints/mesenchymal_handoff_20261118T005743_724522Z/scvi_filtered.csv",
+      "source": "Local export from 01_heca_integration_annotation.ipynb",
+      "size_bytes": 122444,
+      "sha256": "7a12b8160e5509c905a6bc682e33603df0a093512bd03eebf4fe975fd9c65276",
+      "meaning": "scvi cluster-marker statistics; filtered table",
+      "table_shape": [
+        490,
+        23
+      ],
+      "columns": [
+        "",
+        "proba_de",
+        "proba_not_de",
+        "bayes_factor",
+        "scale1",
+        "scale2",
+        "pseudocounts",
+        "delta",
+        "lfc_mean",
+        "lfc_median",
+        "lfc_std",
+        "lfc_min",
+        "lfc_max",
+        "raw_mean1",
+        "raw_mean2",
+        "non_zeros_proportion1",
+        "non_zeros_proportion2",
+        "raw_normalized_mean1",
+        "raw_normalized_mean2",
+        "is_de_fdr_0.05",
+        "comparison",
+        "group1",
+        "group2"
+      ]
+    },
+    {
+      "filename": "scvi_top.csv",
+      "expected_path": "outputs/checkpoints/mesenchymal_handoff_20261118T005743_724522Z/scvi_top.csv",
+      "source": "Local export from 01_heca_integration_annotation.ipynb",
+      "size_bytes": 20531,
+      "sha256": "d76678063522e8a9ebdab4333acb39ee7c7a71724ae01d9c2ce18823fec0b0f3",
+      "meaning": "scvi cluster-marker statistics; top table",
+      "table_shape": [
+        81,
+        23
+      ],
+      "columns": [
+        "",
+        "proba_de",
+        "proba_not_de",
+        "bayes_factor",
+        "scale1",
+        "scale2",
+        "pseudocounts",
+        "delta",
+        "lfc_mean",
+        "lfc_median",
+        "lfc_std",
+        "lfc_min",
+        "lfc_max",
+        "raw_mean1",
+        "raw_mean2",
+        "non_zeros_proportion1",
+        "non_zeros_proportion2",
+        "raw_normalized_mean1",
+        "raw_normalized_mean2",
+        "is_de_fdr_0.05",
+        "comparison",
+        "group1",
+        "group2"
+      ]
+    },
+    {
+      "filename": "wilcoxon_all.csv",
+      "expected_path": "outputs/checkpoints/mesenchymal_handoff_20261118T005743_724522Z/wilcoxon_all.csv",
+      "source": "Local export from 01_heca_integration_annotation.ipynb",
+      "size_bytes": 29234366,
+      "sha256": "e809efb4c64e32c2a67b03508e6e8d358f42071dfba89949b1b7a4aa380bdf0a",
+      "meaning": "wilcoxon cluster-marker statistics; all table",
+      "table_shape": [
+        378862,
+        7
+      ],
+      "columns": [
+        "",
+        "group",
+        "names",
+        "scores",
+        "logfoldchanges",
+        "pvals",
+        "pvals_adj"
+      ]
+    },
+    {
+      "filename": "wilcoxon_filtered.csv",
+      "expected_path": "outputs/checkpoints/mesenchymal_handoff_20261118T005743_724522Z/wilcoxon_filtered.csv",
+      "source": "Local export from 01_heca_integration_annotation.ipynb",
+      "size_bytes": 1436454,
+      "sha256": "30db88a765b5a6907e35b70acdc44a1476b482f4c0bc63febc2e57f9aeb6e3e0",
+      "meaning": "wilcoxon cluster-marker statistics; filtered table",
+      "table_shape": [
+        17883,
+        7
+      ],
+      "columns": [
+        "",
+        "group",
+        "names",
+        "scores",
+        "logfoldchanges",
+        "pvals",
+        "pvals_adj"
+      ]
+    },
+    {
+      "filename": "wilcoxon_top.csv",
+      "expected_path": "outputs/checkpoints/mesenchymal_handoff_20261118T005743_724522Z/wilcoxon_top.csv",
+      "source": "Local export from 01_heca_integration_annotation.ipynb",
+      "size_bytes": 17763,
+      "sha256": "832bc025628943a11d3d1123ae9c422992890a78a909dbde5c9a4626833e2d02",
+      "meaning": "wilcoxon cluster-marker statistics; top table",
+      "table_shape": [
+        220,
+        7
+      ],
+      "columns": [
+        "",
+        "group",
+        "names",
+        "scores",
+        "logfoldchanges",
+        "pvals",
+        "pvals_adj"
+      ]
+    }
+  ],
+  "package": {
+    "expected_path": "outputs/reproducibility/mesenchymal_handoff_20261118T005743_724522Z.zip",
+    "size_bytes": 86652862,
+    "sha256": "dc9db734be7e1a30d8780237f3f494c1534a7cef4d0d543b3418a822cca4547a",
+    "extract_at": "repository root"
+  }
+}

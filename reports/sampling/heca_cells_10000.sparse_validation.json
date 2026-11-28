@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "file": "heca_cells_10000.h5ad",
+  "index_dtype": "int32",
+  "shape": [
+    10000,
+    17736
+  ],
+  "nnz": 32505098,
+  "expression_and_column_indices_sha256": {
+    "data": "3212de9273df16223e31b6332a8962e7f0e7e1d8fba8effd4f769c8f2b73d708",
+    "indices": "53eb38b96ebbe875bd668d927502658367f158ba524af7e8cf7081e662d8e326"
+  },
+  "checks": [
+    "unchanged expression and indices",
+    "unchanged row pointers numerically",
+    "unchanged cell and gene IDs",
+    "full SciPy eliminate_zeros",
+    "full Scanpy QC"
+  ]
+}

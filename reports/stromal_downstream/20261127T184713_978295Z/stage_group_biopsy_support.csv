@@ -1,0 +1,26 @@
+Stage,Group,Biopsy_type,n_cells,n_donors
+Hormones,Ctrl_Superficial,Superficial_Eutopic,10,1
+Hormones,Endo_Superficial,Superficial_Eutopic,314,4
+Hormones (Inactive),Endo_Superficial,Superficial_Eutopic,121,3
+Hormones (Proliferative Early),Ctrl_Superficial,Superficial_Eutopic,37,1
+Hormones (Proliferative Early),Endo_Superficial,Superficial_Eutopic,57,2
+Hormones (Secretory Early),Endo_Superficial,Superficial_Eutopic,8,1
+Hormones Menstrual,Endo_Superficial,Superficial_Eutopic,119,1
+Menopause_Hormones,Endo_Superficial,Superficial_Eutopic,11,1
+Menstrual,Ctrl_Superficial,Superficial_Eutopic,12,1
+Menstrual,Endo_Superficial,Superficial_Eutopic,61,1
+Proliferative,Ctrl_Superficial,Superficial_Eutopic,495,9
+Proliferative,Ctrl_whole_uterus,Whole_Uterus,576,2
+Proliferative,Endo_Superficial,Superficial_Eutopic,288,5
+Proliferative Disordered,Endo_Superficial,Superficial_Eutopic,49,1
+Proliferative Early,Ctrl_Superficial,Superficial_Eutopic,302,3
+Proliferative Early,Endo_Superficial,Superficial_Eutopic,138,3
+Proliferative Late,Endo_Superficial,Superficial_Eutopic,80,2
+Secretory,Endo_Superficial,Superficial_Eutopic,307,2
+Secretory Early,Ctrl_Superficial,Superficial_Eutopic,275,4
+Secretory Early,Endo_Superficial,Superficial_Eutopic,323,2
+Secretory Early-Mid,Ctrl_Superficial,Superficial_Eutopic,382,6
+Secretory Early-Mid,Ctrl_whole_uterus,Whole_Uterus,135,1
+Secretory Late,Ctrl_Superficial,Superficial_Eutopic,35,1
+Secretory Mid,Ctrl_Superficial,Superficial_Eutopic,342,3
+Secretory Mid,Endo_Superficial,Superficial_Eutopic,345,3

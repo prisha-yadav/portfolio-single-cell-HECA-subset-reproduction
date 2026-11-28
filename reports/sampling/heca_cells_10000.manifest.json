@@ -1,0 +1,39 @@
+{
+  "source_file": "endometriumAtlasV2_cells_with_counts.h5ad",
+  "source_size_bytes": 16012377883,
+  "source_shape": [
+    313527,
+    17736
+  ],
+  "matrix_source": "layers/counts",
+  "expression_kind": "counts",
+  "scvi_compatible": true,
+  "seed": 42,
+  "rare_type_floor": 100,
+  "joint_stratum_floor": 1,
+  "strata": [
+    "celltype",
+    "genotype",
+    "sample",
+    "dataset",
+    "Stage",
+    "Group",
+    "Hormonal treatment",
+    "Biopsy_type"
+  ],
+  "selected_n": 10000,
+  "selected_ids_sha256": "4f39479684b4182f05c5a7ef93583f819c5ea2d629ffb8ebb4bde9ba16e517fe",
+  "paper_doi": "10.1038/s41588-024-01873-w",
+  "output_size_bytes": 139167141,
+  "nnz": 32505098,
+  "csr_memory_mib": 248.03236770629883,
+  "python": "3.11.18",
+  "packages": {
+    "anndata": "0.12.19",
+    "h5py": "3.16.0",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "csr_index_dtype": "int32"
+}

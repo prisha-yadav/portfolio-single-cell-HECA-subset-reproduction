@@ -1,0 +1,336 @@
+,compartment,lineage_manual_mes,Stage,dataset,Group,Biopsy_type,exposure_status,n_cells,n_donors,n_candidate_units
+0,hormone_associated_state,dHormones,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+1,hormone_associated_state,dHormones,Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,3,1,1
+2,hormone_associated_state,dHormones,Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,89,1,2
+3,hormone_associated_state,dHormones,Secretory Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+4,hormone_associated_state,dHormones,Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+5,hormone_associated_state,dHormones,Secretory Late,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+6,hormone_associated_state,dHormones,Secretory Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,7,1,1
+7,mural_contractile,ePV-1a (STEAP4+),Hormones,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,4,1,2
+8,mural_contractile,ePV-1a (STEAP4+),Hormones,Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,1,1,1
+9,mural_contractile,ePV-1a (STEAP4+),Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,2,2,2
+10,mural_contractile,ePV-1a (STEAP4+),Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,11,3,3
+11,mural_contractile,ePV-1a (STEAP4+),Hormones (Proliferative Early),Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,2,1,1
+12,mural_contractile,ePV-1a (STEAP4+),Hormones (Proliferative Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+13,mural_contractile,ePV-1a (STEAP4+),Hormones (Secretory Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+14,mural_contractile,ePV-1a (STEAP4+),Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,5,1,2
+15,mural_contractile,ePV-1a (STEAP4+),Menopause_Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+16,mural_contractile,ePV-1a (STEAP4+),Menstrual,Tan,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+17,mural_contractile,ePV-1a (STEAP4+),Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,60,1,1
+18,mural_contractile,ePV-1a (STEAP4+),Proliferative,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+19,mural_contractile,ePV-1a (STEAP4+),Proliferative,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,5,1,2
+20,mural_contractile,ePV-1a (STEAP4+),Proliferative,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+21,mural_contractile,ePV-1a (STEAP4+),Proliferative,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+22,mural_contractile,ePV-1a (STEAP4+),Proliferative,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+23,mural_contractile,ePV-1a (STEAP4+),Proliferative,Huang,Endo_Superficial,Superficial_Eutopic,unknown,6,1,1
+24,mural_contractile,ePV-1a (STEAP4+),Proliferative Disordered,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+25,mural_contractile,ePV-1a (STEAP4+),Proliferative Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+26,mural_contractile,ePV-1a (STEAP4+),Proliferative Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+27,mural_contractile,ePV-1a (STEAP4+),Proliferative Early,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,12,2,2
+28,mural_contractile,ePV-1a (STEAP4+),Proliferative Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,10,2,2
+29,mural_contractile,ePV-1a (STEAP4+),Proliferative Late,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,2,2
+30,mural_contractile,ePV-1a (STEAP4+),Secretory Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+31,mural_contractile,ePV-1a (STEAP4+),Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+32,mural_contractile,ePV-1a (STEAP4+),Secretory Early,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+33,mural_contractile,ePV-1a (STEAP4+),Secretory Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,5,1,1
+34,mural_contractile,ePV-1a (STEAP4+),Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,14,1,2
+35,mural_contractile,ePV-1a (STEAP4+),Secretory Early-Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+36,mural_contractile,ePV-1a (STEAP4+),Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,5,2,2
+37,mural_contractile,ePV-1a (STEAP4+),Secretory Late,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+38,mural_contractile,ePV-1a (STEAP4+),Secretory Mid,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+39,mural_contractile,ePV-1a (STEAP4+),Secretory Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+40,mural_contractile,ePV-1a (STEAP4+),Secretory Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+41,mural_contractile,ePV-1a (STEAP4+),Secretory Mid,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,4,1,1
+42,mural_contractile,ePV-1a (STEAP4+),Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,4,2,2
+43,mural_contractile,ePV-2 (MMP11+),Hormones,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,3,1,1
+44,mural_contractile,ePV-2 (MMP11+),Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,4,2,2
+45,mural_contractile,ePV-2 (MMP11+),Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+46,mural_contractile,ePV-2 (MMP11+),Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,4,3,3
+47,mural_contractile,ePV-2 (MMP11+),Hormones (Proliferative Early),Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,4,1,1
+48,mural_contractile,ePV-2 (MMP11+),Hormones (Proliferative Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+49,mural_contractile,ePV-2 (MMP11+),Hormones (Secretory Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+50,mural_contractile,ePV-2 (MMP11+),Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,3,1,1
+51,mural_contractile,ePV-2 (MMP11+),Menopause_Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+52,mural_contractile,ePV-2 (MMP11+),Menstrual,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+53,mural_contractile,ePV-2 (MMP11+),Menstrual,Tan,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+54,mural_contractile,ePV-2 (MMP11+),Proliferative,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,10,3,4
+55,mural_contractile,ePV-2 (MMP11+),Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,28,1,1
+56,mural_contractile,ePV-2 (MMP11+),Proliferative,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+57,mural_contractile,ePV-2 (MMP11+),Proliferative,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+58,mural_contractile,ePV-2 (MMP11+),Proliferative,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,7,1,2
+59,mural_contractile,ePV-2 (MMP11+),Proliferative,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,4,2,2
+60,mural_contractile,ePV-2 (MMP11+),Proliferative,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+61,mural_contractile,ePV-2 (MMP11+),Proliferative,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,2,2,2
+62,mural_contractile,ePV-2 (MMP11+),Proliferative,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,6,1,1
+63,mural_contractile,ePV-2 (MMP11+),Proliferative,Huang,Endo_Superficial,Superficial_Eutopic,unknown,7,1,1
+64,mural_contractile,ePV-2 (MMP11+),Proliferative,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,3,1,1
+65,mural_contractile,ePV-2 (MMP11+),Proliferative Disordered,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,3,1,2
+66,mural_contractile,ePV-2 (MMP11+),Proliferative Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,2
+67,mural_contractile,ePV-2 (MMP11+),Proliferative Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+68,mural_contractile,ePV-2 (MMP11+),Proliferative Early,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,15,2,2
+69,mural_contractile,ePV-2 (MMP11+),Proliferative Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,10,2,2
+70,mural_contractile,ePV-2 (MMP11+),Proliferative Late,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,6,2,3
+71,mural_contractile,ePV-2 (MMP11+),Secretory,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,5,2,2
+72,mural_contractile,ePV-2 (MMP11+),Secretory Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,9,1,4
+73,mural_contractile,ePV-2 (MMP11+),Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,21,1,3
+74,mural_contractile,ePV-2 (MMP11+),Secretory Early,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,13,3,3
+75,mural_contractile,ePV-2 (MMP11+),Secretory Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,4,1,1
+76,mural_contractile,ePV-2 (MMP11+),Secretory Early-Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,4,1,2
+77,mural_contractile,ePV-2 (MMP11+),Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,3,1,1
+78,mural_contractile,ePV-2 (MMP11+),Secretory Early-Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,8,3,3
+79,mural_contractile,ePV-2 (MMP11+),Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,3,2,2
+80,mural_contractile,ePV-2 (MMP11+),Secretory Late,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,6,1,1
+81,mural_contractile,ePV-2 (MMP11+),Secretory Mid,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,8,1,4
+82,mural_contractile,ePV-2 (MMP11+),Secretory Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,9,1,2
+83,mural_contractile,ePV-2 (MMP11+),Secretory Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+84,mural_contractile,ePV-2 (MMP11+),Secretory Mid,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+85,mural_contractile,ePV-2 (MMP11+),Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,14,2,2
+86,mural_contractile,mPV,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,3,2,2
+87,mural_contractile,mPV,Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,2,2,2
+88,mural_contractile,mPV,Hormones (Proliferative Early),Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,1,1,1
+89,mural_contractile,mPV,Hormones (Proliferative Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+90,mural_contractile,mPV,Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,3,1,2
+91,mural_contractile,mPV,Menopause_Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+92,mural_contractile,mPV,Proliferative,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+93,mural_contractile,mPV,Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,67,1,1
+94,mural_contractile,mPV,Proliferative,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+95,mural_contractile,mPV,Proliferative,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,13,1,2
+96,mural_contractile,mPV,Proliferative Early,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+97,mural_contractile,mPV,Proliferative Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+98,mural_contractile,mPV,Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+99,mural_contractile,mPV,Secretory Early,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+100,mural_contractile,mPV,Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,28,1,2
+101,mural_contractile,mPV,Secretory Mid,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,1,1
+102,mural_contractile,mPV,Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,4,1,1
+103,mural_contractile,uSMCs,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,2,1,1
+104,mural_contractile,uSMCs,Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,2,1,1
+105,mural_contractile,uSMCs,Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,35,1,1
+106,mural_contractile,uSMCs,Proliferative,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,13,1,2
+107,mural_contractile,uSMCs,Proliferative Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+108,mural_contractile,uSMCs,Secretory,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+109,mural_contractile,uSMCs,Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,65,1,2
+110,mural_contractile,uSMCs,Secretory Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+111,stromal,dStromal,Hormones,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,3,1,2
+112,stromal,dStromal,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+113,stromal,dStromal,Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,94,1,1
+114,stromal,dStromal,Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+115,stromal,dStromal,Hormones (Proliferative Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+116,stromal,dStromal,Hormones (Secretory Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,2,1,1
+117,stromal,dStromal,Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,2,1,1
+118,stromal,dStromal,Menstrual,Tan,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+119,stromal,dStromal,Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,8,1,1
+120,stromal,dStromal,Proliferative,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,2,1,2
+121,stromal,dStromal,Proliferative,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+122,stromal,dStromal,Proliferative,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+123,stromal,dStromal,Proliferative,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+124,stromal,dStromal,Proliferative Early,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+125,stromal,dStromal,Secretory,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,77,2,2
+126,stromal,dStromal,Secretory Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,2
+127,stromal,dStromal,Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+128,stromal,dStromal,Secretory Early,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,29,3,3
+129,stromal,dStromal,Secretory Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,12,1,1
+130,stromal,dStromal,Secretory Early-Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,21,1,2
+131,stromal,dStromal,Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,9,1,2
+132,stromal,dStromal,Secretory Early-Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,31,2,2
+133,stromal,dStromal,Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,50,2,2
+134,stromal,dStromal,Secretory Late,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,7,1,1
+135,stromal,dStromal,Secretory Mid,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,12,1,3
+136,stromal,dStromal,Secretory Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,89,1,2
+137,stromal,dStromal,Secretory Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,68,1,1
+138,stromal,dStromal,Secretory Mid,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,43,1,1
+139,stromal,dStromal,Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,27,2,2
+140,stromal,dStromal_early,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,3,1,1
+141,stromal,dStromal_early,Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,4,1,1
+142,stromal,dStromal_early,Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,23,2,2
+143,stromal,dStromal_early,Hormones (Proliferative Early),Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,1,1,1
+144,stromal,dStromal_early,Hormones (Proliferative Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,17,2,2
+145,stromal,dStromal_early,Hormones (Secretory Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+146,stromal,dStromal_early,Proliferative,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+147,stromal,dStromal_early,Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,1,1,1
+148,stromal,dStromal_early,Proliferative,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,6,1,2
+149,stromal,dStromal_early,Proliferative,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+150,stromal,dStromal_early,Proliferative,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,6,1,1
+151,stromal,dStromal_early,Proliferative,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,1,1
+152,stromal,dStromal_early,Proliferative,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+153,stromal,dStromal_early,Proliferative,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+154,stromal,dStromal_early,Proliferative Early,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,6,2,2
+155,stromal,dStromal_early,Proliferative Late,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,6,1,1
+156,stromal,dStromal_early,Secretory,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,22,2,2
+157,stromal,dStromal_early,Secretory Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,87,1,4
+158,stromal,dStromal_early,Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,72,1,2
+159,stromal,dStromal_early,Secretory Early,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,40,3,3
+160,stromal,dStromal_early,Secretory Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,33,1,1
+161,stromal,dStromal_early,Secretory Early-Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,16,1,2
+162,stromal,dStromal_early,Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,3,1,2
+163,stromal,dStromal_early,Secretory Early-Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,54,3,3
+164,stromal,dStromal_early,Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,66,2,2
+165,stromal,dStromal_early,Secretory Late,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+166,stromal,dStromal_early,Secretory Mid,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,37,1,3
+167,stromal,dStromal_early,Secretory Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,10,1,2
+168,stromal,dStromal_early,Secretory Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,14,1,1
+169,stromal,dStromal_early,Secretory Mid,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,14,1,1
+170,stromal,dStromal_early,Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,40,2,2
+171,stromal,dStromal_late,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,2,1,1
+172,stromal,dStromal_late,Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,35,1,1
+173,stromal,dStromal_late,Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+174,stromal,dStromal_late,Hormones (Proliferative Early),Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,1,1,1
+175,stromal,dStromal_late,Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,6,1,1
+176,stromal,dStromal_late,Menopause_Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,3,1,1
+177,stromal,dStromal_late,Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,1,1,1
+178,stromal,dStromal_late,Proliferative,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+179,stromal,dStromal_late,Proliferative,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,9,1,1
+180,stromal,dStromal_late,Proliferative,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+181,stromal,dStromal_late,Proliferative Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+182,stromal,dStromal_late,Secretory,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,178,2,2
+183,stromal,dStromal_late,Secretory Early,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,15,1,1
+184,stromal,dStromal_late,Secretory Early-Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,2
+185,stromal,dStromal_late,Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,3,1,2
+186,stromal,dStromal_late,Secretory Early-Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,4,1,1
+187,stromal,dStromal_late,Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+188,stromal,dStromal_late,Secretory Late,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,8,1,1
+189,stromal,dStromal_late,Secretory Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,7,1,2
+190,stromal,dStromal_late,Secretory Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,9,1,1
+191,stromal,dStromal_late,Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,12,2,2
+192,stromal,dStromal_mid,Hormones,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,2,1,1
+193,stromal,dStromal_mid,Hormones,Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,2,1,1
+194,stromal,dStromal_mid,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,5,1,1
+195,stromal,dStromal_mid,Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,2,1,1
+196,stromal,dStromal_mid,Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,6,3,3
+197,stromal,dStromal_mid,Hormones (Proliferative Early),Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,24,1,1
+198,stromal,dStromal_mid,Hormones (Proliferative Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,8,1,1
+199,stromal,dStromal_mid,Hormones (Secretory Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,2,1,1
+200,stromal,dStromal_mid,Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,6,1,2
+201,stromal,dStromal_mid,Menstrual,Tan,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+202,stromal,dStromal_mid,Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,2,1,1
+203,stromal,dStromal_mid,Proliferative,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+204,stromal,dStromal_mid,Secretory,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,18,2,2
+205,stromal,dStromal_mid,Secretory Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,3,1,2
+206,stromal,dStromal_mid,Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+207,stromal,dStromal_mid,Secretory Early,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,16,2,2
+208,stromal,dStromal_mid,Secretory Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+209,stromal,dStromal_mid,Secretory Early-Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,10,1,2
+210,stromal,dStromal_mid,Secretory Early-Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,27,1,1
+211,stromal,dStromal_mid,Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,27,2,2
+212,stromal,dStromal_mid,Secretory Late,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+213,stromal,dStromal_mid,Secretory Mid,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,140,1,2
+214,stromal,dStromal_mid,Secretory Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,31,1,2
+215,stromal,dStromal_mid,Secretory Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+216,stromal,dStromal_mid,Secretory Mid,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+217,stromal,dStromal_mid,Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+218,stromal,eStromal,Hormones,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,14,1,2
+219,stromal,eStromal,Hormones,Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,3,1,1
+220,stromal,eStromal,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,28,2,2
+221,stromal,eStromal,Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,8,1,1
+222,stromal,eStromal,Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,57,3,3
+223,stromal,eStromal,Hormones (Proliferative Early),Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,1,1,1
+224,stromal,eStromal,Hormones (Proliferative Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,21,2,2
+225,stromal,eStromal,Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,2,1,2
+226,stromal,eStromal,Menstrual,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,8,1,1
+227,stromal,eStromal,Menstrual,Tan,Endo_Superficial,Superficial_Eutopic,unknown,22,1,1
+228,stromal,eStromal,Proliferative,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,132,3,4
+229,stromal,eStromal,Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,43,1,1
+230,stromal,eStromal,Proliferative,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,72,1,2
+231,stromal,eStromal,Proliferative,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,36,1,1
+232,stromal,eStromal,Proliferative,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,238,1,2
+233,stromal,eStromal,Proliferative,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,13,2,2
+234,stromal,eStromal,Proliferative,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,10,1,1
+235,stromal,eStromal,Proliferative,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,87,3,3
+236,stromal,eStromal,Proliferative,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,82,1,1
+237,stromal,eStromal,Proliferative,Huang,Endo_Superficial,Superficial_Eutopic,unknown,36,1,1
+238,stromal,eStromal,Proliferative,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,74,1,1
+239,stromal,eStromal,Proliferative Disordered,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,43,1,1
+240,stromal,eStromal,Proliferative Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+241,stromal,eStromal,Proliferative Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+242,stromal,eStromal,Proliferative Early,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,193,2,2
+243,stromal,eStromal,Proliferative Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,93,2,2
+244,stromal,eStromal,Proliferative Late,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,49,2,3
+245,stromal,eStromal,Secretory,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,4,2,2
+246,stromal,eStromal,Secretory Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,29,1,3
+247,stromal,eStromal,Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,97,1,2
+248,stromal,eStromal,Secretory Early,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,23,3,3
+249,stromal,eStromal,Secretory Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,28,1,1
+250,stromal,eStromal,Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,2,1,1
+251,stromal,eStromal,Secretory Early-Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,2,2
+252,stromal,eStromal,Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,33,2,2
+253,stromal,eStromal,Secretory Late,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,1,1
+254,stromal,eStromal,Secretory Mid,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,12,1,4
+255,stromal,eStromal,Secretory Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,6,1,2
+256,stromal,eStromal,Secretory Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,5,1,1
+257,stromal,eStromal,Secretory Mid,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,6,1,1
+258,stromal,eStromal,Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,15,2,2
+259,stromal,eStromal_MMPs,Hormones,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,17,1,2
+260,stromal,eStromal_MMPs,Hormones,Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,1,1,1
+261,stromal,eStromal_MMPs,Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,7,3,3
+262,stromal,eStromal_MMPs,Hormones (Proliferative Early),Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,2,1,1
+263,stromal,eStromal_MMPs,Menopause_Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+264,stromal,eStromal_MMPs,Menstrual,Tan,Endo_Superficial,Superficial_Eutopic,unknown,30,1,1
+265,stromal,eStromal_MMPs,Proliferative,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+266,stromal,eStromal_MMPs,Proliferative,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+267,stromal,eStromal_MMPs,Proliferative,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,3,1,2
+268,stromal,eStromal_MMPs,Proliferative,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+269,stromal,eStromal_MMPs,Proliferative,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,18,1,1
+270,stromal,eStromal_MMPs,Proliferative,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+271,stromal,eStromal_MMPs,Proliferative,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+272,stromal,eStromal_MMPs,Proliferative Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,2
+273,stromal,eStromal_MMPs,Proliferative Early,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+274,stromal,eStromal_MMPs,Secretory,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+275,stromal,eStromal_MMPs,Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+276,stromal,eStromal_MMPs,Secretory Late,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,1,1
+277,stromal,eStromal_cycling,Hormones,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+278,stromal,eStromal_cycling,Hormones,Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,1,1,1
+279,stromal,eStromal_cycling,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,15,1,1
+280,stromal,eStromal_cycling,Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+281,stromal,eStromal_cycling,Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,3,3,3
+282,stromal,eStromal_cycling,Hormones (Proliferative Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,6,1,1
+283,stromal,eStromal_cycling,Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,2,1,2
+284,stromal,eStromal_cycling,Menstrual,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+285,stromal,eStromal_cycling,Proliferative,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,21,3,3
+286,stromal,eStromal_cycling,Proliferative,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,13,1,1
+287,stromal,eStromal_cycling,Proliferative,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+288,stromal,eStromal_cycling,Proliferative,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,34,1,2
+289,stromal,eStromal_cycling,Proliferative,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,3,2,2
+290,stromal,eStromal_cycling,Proliferative,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+291,stromal,eStromal_cycling,Proliferative,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,2,2,2
+292,stromal,eStromal_cycling,Proliferative,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,7,1,1
+293,stromal,eStromal_cycling,Proliferative,Huang,Endo_Superficial,Superficial_Eutopic,unknown,7,1,1
+294,stromal,eStromal_cycling,Proliferative,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,3,1,1
+295,stromal,eStromal_cycling,Proliferative Disordered,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+296,stromal,eStromal_cycling,Proliferative Early,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,50,2,2
+297,stromal,eStromal_cycling,Proliferative Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,16,2,2
+298,stromal,eStromal_cycling,Proliferative Late,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,17,1,1
+299,stromal,eStromal_cycling,Secretory Early,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,2
+300,stromal,eStromal_cycling,Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,37,1,2
+301,stromal,eStromal_cycling,Secretory Early,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,2,2
+302,stromal,eStromal_cycling,Secretory Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+303,stromal,eStromal_cycling,Secretory Early-Mid,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,2
+304,stromal,eStromal_cycling,Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,2,1,2
+305,stromal,eStromal_cycling,Secretory Early-Mid,Wang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,2,2
+306,stromal,eStromal_cycling,Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,4,1,1
+307,stromal,eStromal_cycling,Secretory Mid,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+308,stromal,eStromal_cycling,Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,3,1,1
+309,unresolved_HOXA13_candidate,HOXA13,Hormones,Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,2,1,1
+310,unresolved_HOXA13_candidate,HOXA13,Hormones,Tan,Endo_Superficial,Superficial_Eutopic,exposed,53,2,2
+311,unresolved_HOXA13_candidate,HOXA13,Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+312,unresolved_HOXA13_candidate,HOXA13,Hormones (Inactive),Tan,Endo_Superficial,Superficial_Eutopic,exposed,6,3,3
+313,unresolved_HOXA13_candidate,HOXA13,Hormones (Proliferative Early),Tan,Ctrl_Superficial,Superficial_Eutopic,exposed,1,1,1
+314,unresolved_HOXA13_candidate,HOXA13,Hormones (Proliferative Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+315,unresolved_HOXA13_candidate,HOXA13,Hormones (Secretory Early),Tan,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+316,unresolved_HOXA13_candidate,HOXA13,Hormones Menstrual,Mareckova,Endo_Superficial,Superficial_Eutopic,exposed,1,1,1
+317,unresolved_HOXA13_candidate,HOXA13,Menopause_Hormones,Fonseca,Endo_Superficial,Superficial_Eutopic,exposed,4,1,1
+318,unresolved_HOXA13_candidate,HOXA13,Menstrual,Tan,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+319,unresolved_HOXA13_candidate,HOXA13,Proliferative,Mareckova,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+320,unresolved_HOXA13_candidate,HOXA13,Proliferative,Mareckova,Ctrl_whole_uterus,Whole_Uterus,unknown,10,1,1
+321,unresolved_HOXA13_candidate,HOXA13,Proliferative,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+322,unresolved_HOXA13_candidate,HOXA13,Proliferative,GarciaAlonso,Ctrl_Superficial,Superficial_Eutopic,unknown,24,1,2
+323,unresolved_HOXA13_candidate,HOXA13,Proliferative,Tan,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+324,unresolved_HOXA13_candidate,HOXA13,Proliferative,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,26,2,2
+325,unresolved_HOXA13_candidate,HOXA13,Proliferative,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+326,unresolved_HOXA13_candidate,HOXA13,Proliferative Early,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,14,2,2
+327,unresolved_HOXA13_candidate,HOXA13,Proliferative Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,2,2
+328,unresolved_HOXA13_candidate,HOXA13,Secretory,Fonseca,Endo_Superficial,Superficial_Eutopic,unknown,1,1,1
+329,unresolved_HOXA13_candidate,HOXA13,Secretory Early,Mareckova,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+330,unresolved_HOXA13_candidate,HOXA13,Secretory Early,Huang,Endo_Superficial,Superficial_Eutopic,unknown,2,1,1
+331,unresolved_HOXA13_candidate,HOXA13,Secretory Early-Mid,GarciaAlonso,Ctrl_whole_uterus,Whole_Uterus,unknown,6,1,1
+332,unresolved_HOXA13_candidate,HOXA13,Secretory Early-Mid,Lai,Ctrl_Superficial,Superficial_Eutopic,unknown,1,1,1
+333,unresolved_HOXA13_candidate,HOXA13,Secretory Mid,Huang,Ctrl_Superficial,Superficial_Eutopic,unknown,2,1,1
+334,unresolved_HOXA13_candidate,HOXA13,Secretory Mid,Huang,Endo_Superficial,Superficial_Eutopic,unknown,14,2,2

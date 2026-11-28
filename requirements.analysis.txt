@@ -1,0 +1,4 @@
+# Additional packages used by the completed downstream notebook.
+# Install into the existing heca3 environment, using its Python interpreter.
+pydeseq2==0.5.4
+gseapy==1.1.11

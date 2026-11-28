@@ -1,0 +1,9 @@
+state,Menstrual,Proliferative Early,Proliferative,Proliferative Late,Secretory Early,Secretory Early-Mid,Secretory Mid,Secretory Late,Secretory
+dHormones,0,0,0,0,0,0,0,0,0
+dStromal,0,0,0,0,1,2,4,0,2
+dStromal_early,0,0,0,0,4,2,1,0,1
+dStromal_late,0,0,0,0,0,0,0,0,1
+dStromal_mid,0,0,0,0,0,2,2,0,0
+eStromal,1,4,9,1,2,1,0,0,0
+eStromal_MMPs,1,0,0,0,0,0,0,0,0
+eStromal_cycling,0,1,0,0,1,0,0,0,0

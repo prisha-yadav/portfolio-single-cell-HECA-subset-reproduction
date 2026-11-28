@@ -1,0 +1,433 @@
+state,Stage,min_cells_per_capture,uncertainty,n_cells,n_donors_any,n_donors_qualified,n_qualified_captures,studies
+dHormones,Menstrual,10,retain_discordant,0,0,0,0,
+dHormones,Proliferative Early,10,retain_discordant,0,0,0,0,
+dHormones,Proliferative,10,retain_discordant,0,0,0,0,
+dHormones,Proliferative Late,10,retain_discordant,0,0,0,0,
+dHormones,Secretory Early,10,retain_discordant,1,1,0,0,
+dHormones,Secretory Early-Mid,10,retain_discordant,1,1,0,0,
+dHormones,Secretory Mid,10,retain_discordant,7,1,0,0,
+dHormones,Secretory Late,10,retain_discordant,1,1,0,0,
+dHormones,Secretory,10,retain_discordant,0,0,0,0,
+dStromal,Menstrual,10,retain_discordant,2,1,0,0,
+dStromal,Proliferative Early,10,retain_discordant,2,1,0,0,
+dStromal,Proliferative,10,retain_discordant,15,5,0,0,
+dStromal,Proliferative Late,10,retain_discordant,0,0,0,0,
+dStromal,Secretory Early,10,retain_discordant,44,6,2,2,Huang | Wang
+dStromal,Secretory Early-Mid,10,retain_discordant,111,6,3,3,GarciaAlonso | Lai | Wang
+dStromal,Secretory Mid,10,retain_discordant,239,6,4,5,GarciaAlonso | Huang | Wang
+dStromal,Secretory Late,10,retain_discordant,7,1,0,0,
+dStromal,Secretory,10,retain_discordant,77,2,2,2,Fonseca
+dStromal_early,Menstrual,10,retain_discordant,0,0,0,0,
+dStromal_early,Proliferative Early,10,retain_discordant,6,2,0,0,
+dStromal_early,Proliferative,10,retain_discordant,26,8,0,0,
+dStromal_early,Proliferative Late,10,retain_discordant,6,1,0,0,
+dStromal_early,Secretory Early,10,retain_discordant,232,6,5,7,Huang | Mareckova | Wang
+dStromal_early,Secretory Early-Mid,10,retain_discordant,139,7,4,4,GarciaAlonso | Lai | Wang
+dStromal_early,Secretory Mid,10,retain_discordant,115,6,5,6,Huang | Mareckova | Wang
+dStromal_early,Secretory Late,10,retain_discordant,1,1,0,0,
+dStromal_early,Secretory,10,retain_discordant,22,2,1,1,Fonseca
+dStromal_late,Menstrual,10,retain_discordant,0,0,0,0,
+dStromal_late,Proliferative Early,10,retain_discordant,1,1,0,0,
+dStromal_late,Proliferative,10,retain_discordant,13,4,0,0,
+dStromal_late,Proliferative Late,10,retain_discordant,0,0,0,0,
+dStromal_late,Secretory Early,10,retain_discordant,15,1,1,1,Wang
+dStromal_late,Secretory Early-Mid,10,retain_discordant,17,4,0,0,
+dStromal_late,Secretory Mid,10,retain_discordant,28,4,0,0,
+dStromal_late,Secretory Late,10,retain_discordant,8,1,0,0,
+dStromal_late,Secretory,10,retain_discordant,178,2,1,1,Fonseca
+dStromal_mid,Menstrual,10,retain_discordant,1,1,0,0,
+dStromal_mid,Proliferative Early,10,retain_discordant,0,0,0,0,
+dStromal_mid,Proliferative,10,retain_discordant,7,2,0,0,
+dStromal_mid,Proliferative Late,10,retain_discordant,0,0,0,0,
+dStromal_mid,Secretory Early,10,retain_discordant,22,5,1,1,Wang
+dStromal_mid,Secretory Early-Mid,10,retain_discordant,64,4,2,2,Lai | Wang
+dStromal_mid,Secretory Mid,10,retain_discordant,174,5,2,3,GarciaAlonso | Mareckova
+dStromal_mid,Secretory Late,10,retain_discordant,5,1,0,0,
+dStromal_mid,Secretory,10,retain_discordant,18,2,1,1,Fonseca
+eStromal,Menstrual,10,retain_discordant,30,2,1,1,Tan
+eStromal,Proliferative Early,10,retain_discordant,289,6,4,4,Huang
+eStromal,Proliferative,10,retain_discordant,823,16,11,12,Fonseca | GarciaAlonso | Huang | Lai | Mareckova | Tan
+eStromal,Proliferative Late,10,retain_discordant,49,2,1,1,Mareckova
+eStromal,Secretory Early,10,retain_discordant,177,6,4,5,Huang | Mareckova | Wang
+eStromal,Secretory Early-Mid,10,retain_discordant,37,5,1,1,Lai
+eStromal,Secretory Mid,10,retain_discordant,44,6,1,1,Huang
+eStromal,Secretory Late,10,retain_discordant,3,1,0,0,
+eStromal,Secretory,10,retain_discordant,4,2,0,0,
+eStromal_MMPs,Menstrual,10,retain_discordant,30,1,1,1,Tan
+eStromal_MMPs,Proliferative Early,10,retain_discordant,3,2,0,0,
+eStromal_MMPs,Proliferative,10,retain_discordant,27,7,1,1,Tan
+eStromal_MMPs,Proliferative Late,10,retain_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Early,10,retain_discordant,1,1,0,0,
+eStromal_MMPs,Secretory Early-Mid,10,retain_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Mid,10,retain_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Late,10,retain_discordant,3,1,0,0,
+eStromal_MMPs,Secretory,10,retain_discordant,1,1,0,0,
+eStromal_cycling,Menstrual,10,retain_discordant,2,1,0,0,
+eStromal_cycling,Proliferative Early,10,retain_discordant,66,4,3,3,Huang
+eStromal_cycling,Proliferative,10,retain_discordant,92,14,3,4,GarciaAlonso | Mareckova
+eStromal_cycling,Proliferative Late,10,retain_discordant,17,1,1,1,Mareckova
+eStromal_cycling,Secretory Early,10,retain_discordant,43,5,1,2,Mareckova
+eStromal_cycling,Secretory Early-Mid,10,retain_discordant,10,5,0,0,
+eStromal_cycling,Secretory Mid,10,retain_discordant,4,2,0,0,
+eStromal_cycling,Secretory Late,10,retain_discordant,0,0,0,0,
+eStromal_cycling,Secretory,10,retain_discordant,0,0,0,0,
+dHormones,Menstrual,20,retain_discordant,0,0,0,0,
+dHormones,Proliferative Early,20,retain_discordant,0,0,0,0,
+dHormones,Proliferative,20,retain_discordant,0,0,0,0,
+dHormones,Proliferative Late,20,retain_discordant,0,0,0,0,
+dHormones,Secretory Early,20,retain_discordant,1,1,0,0,
+dHormones,Secretory Early-Mid,20,retain_discordant,1,1,0,0,
+dHormones,Secretory Mid,20,retain_discordant,7,1,0,0,
+dHormones,Secretory Late,20,retain_discordant,1,1,0,0,
+dHormones,Secretory,20,retain_discordant,0,0,0,0,
+dStromal,Menstrual,20,retain_discordant,2,1,0,0,
+dStromal,Proliferative Early,20,retain_discordant,2,1,0,0,
+dStromal,Proliferative,20,retain_discordant,15,5,0,0,
+dStromal,Proliferative Late,20,retain_discordant,0,0,0,0,
+dStromal,Secretory Early,20,retain_discordant,44,6,1,1,Wang
+dStromal,Secretory Early-Mid,20,retain_discordant,111,6,2,2,Lai | Wang
+dStromal,Secretory Mid,20,retain_discordant,239,6,4,5,GarciaAlonso | Huang | Wang
+dStromal,Secretory Late,20,retain_discordant,7,1,0,0,
+dStromal,Secretory,20,retain_discordant,77,2,2,2,Fonseca
+dStromal_early,Menstrual,20,retain_discordant,0,0,0,0,
+dStromal_early,Proliferative Early,20,retain_discordant,6,2,0,0,
+dStromal_early,Proliferative,20,retain_discordant,26,8,0,0,
+dStromal_early,Proliferative Late,20,retain_discordant,6,1,0,0,
+dStromal_early,Secretory Early,20,retain_discordant,232,6,4,5,Huang | Mareckova | Wang
+dStromal_early,Secretory Early-Mid,20,retain_discordant,139,7,2,2,Lai | Wang
+dStromal_early,Secretory Mid,20,retain_discordant,115,6,1,1,Huang
+dStromal_early,Secretory Late,20,retain_discordant,1,1,0,0,
+dStromal_early,Secretory,20,retain_discordant,22,2,1,1,Fonseca
+dStromal_late,Menstrual,20,retain_discordant,0,0,0,0,
+dStromal_late,Proliferative Early,20,retain_discordant,1,1,0,0,
+dStromal_late,Proliferative,20,retain_discordant,13,4,0,0,
+dStromal_late,Proliferative Late,20,retain_discordant,0,0,0,0,
+dStromal_late,Secretory Early,20,retain_discordant,15,1,0,0,
+dStromal_late,Secretory Early-Mid,20,retain_discordant,17,4,0,0,
+dStromal_late,Secretory Mid,20,retain_discordant,28,4,0,0,
+dStromal_late,Secretory Late,20,retain_discordant,8,1,0,0,
+dStromal_late,Secretory,20,retain_discordant,178,2,1,1,Fonseca
+dStromal_mid,Menstrual,20,retain_discordant,1,1,0,0,
+dStromal_mid,Proliferative Early,20,retain_discordant,0,0,0,0,
+dStromal_mid,Proliferative,20,retain_discordant,7,2,0,0,
+dStromal_mid,Proliferative Late,20,retain_discordant,0,0,0,0,
+dStromal_mid,Secretory Early,20,retain_discordant,22,5,0,0,
+dStromal_mid,Secretory Early-Mid,20,retain_discordant,64,4,2,2,Lai | Wang
+dStromal_mid,Secretory Mid,20,retain_discordant,174,5,2,3,GarciaAlonso | Mareckova
+dStromal_mid,Secretory Late,20,retain_discordant,5,1,0,0,
+dStromal_mid,Secretory,20,retain_discordant,18,2,0,0,
+eStromal,Menstrual,20,retain_discordant,30,2,1,1,Tan
+eStromal,Proliferative Early,20,retain_discordant,289,6,4,4,Huang
+eStromal,Proliferative,20,retain_discordant,823,16,9,10,Fonseca | GarciaAlonso | Huang | Lai | Mareckova
+eStromal,Proliferative Late,20,retain_discordant,49,2,1,1,Mareckova
+eStromal,Secretory Early,20,retain_discordant,177,6,2,3,Huang | Mareckova
+eStromal,Secretory Early-Mid,20,retain_discordant,37,5,1,1,Lai
+eStromal,Secretory Mid,20,retain_discordant,44,6,0,0,
+eStromal,Secretory Late,20,retain_discordant,3,1,0,0,
+eStromal,Secretory,20,retain_discordant,4,2,0,0,
+eStromal_MMPs,Menstrual,20,retain_discordant,30,1,1,1,Tan
+eStromal_MMPs,Proliferative Early,20,retain_discordant,3,2,0,0,
+eStromal_MMPs,Proliferative,20,retain_discordant,27,7,0,0,
+eStromal_MMPs,Proliferative Late,20,retain_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Early,20,retain_discordant,1,1,0,0,
+eStromal_MMPs,Secretory Early-Mid,20,retain_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Mid,20,retain_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Late,20,retain_discordant,3,1,0,0,
+eStromal_MMPs,Secretory,20,retain_discordant,1,1,0,0,
+eStromal_cycling,Menstrual,20,retain_discordant,2,1,0,0,
+eStromal_cycling,Proliferative Early,20,retain_discordant,66,4,1,1,Huang
+eStromal_cycling,Proliferative,20,retain_discordant,92,14,0,0,
+eStromal_cycling,Proliferative Late,20,retain_discordant,17,1,0,0,
+eStromal_cycling,Secretory Early,20,retain_discordant,43,5,1,1,Mareckova
+eStromal_cycling,Secretory Early-Mid,20,retain_discordant,10,5,0,0,
+eStromal_cycling,Secretory Mid,20,retain_discordant,4,2,0,0,
+eStromal_cycling,Secretory Late,20,retain_discordant,0,0,0,0,
+eStromal_cycling,Secretory,20,retain_discordant,0,0,0,0,
+dHormones,Menstrual,30,retain_discordant,0,0,0,0,
+dHormones,Proliferative Early,30,retain_discordant,0,0,0,0,
+dHormones,Proliferative,30,retain_discordant,0,0,0,0,
+dHormones,Proliferative Late,30,retain_discordant,0,0,0,0,
+dHormones,Secretory Early,30,retain_discordant,1,1,0,0,
+dHormones,Secretory Early-Mid,30,retain_discordant,1,1,0,0,
+dHormones,Secretory Mid,30,retain_discordant,7,1,0,0,
+dHormones,Secretory Late,30,retain_discordant,1,1,0,0,
+dHormones,Secretory,30,retain_discordant,0,0,0,0,
+dStromal,Menstrual,30,retain_discordant,2,1,0,0,
+dStromal,Proliferative Early,30,retain_discordant,2,1,0,0,
+dStromal,Proliferative,30,retain_discordant,15,5,0,0,
+dStromal,Proliferative Late,30,retain_discordant,0,0,0,0,
+dStromal,Secretory Early,30,retain_discordant,44,6,0,0,
+dStromal,Secretory Early-Mid,30,retain_discordant,111,6,1,1,Lai
+dStromal,Secretory Mid,30,retain_discordant,239,6,3,4,GarciaAlonso | Huang | Wang
+dStromal,Secretory Late,30,retain_discordant,7,1,0,0,
+dStromal,Secretory,30,retain_discordant,77,2,2,2,Fonseca
+dStromal_early,Menstrual,30,retain_discordant,0,0,0,0,
+dStromal_early,Proliferative Early,30,retain_discordant,6,2,0,0,
+dStromal_early,Proliferative,30,retain_discordant,26,8,0,0,
+dStromal_early,Proliferative Late,30,retain_discordant,6,1,0,0,
+dStromal_early,Secretory Early,30,retain_discordant,232,6,3,4,Huang | Mareckova
+dStromal_early,Secretory Early-Mid,30,retain_discordant,139,7,2,2,Lai | Wang
+dStromal_early,Secretory Mid,30,retain_discordant,115,6,0,0,
+dStromal_early,Secretory Late,30,retain_discordant,1,1,0,0,
+dStromal_early,Secretory,30,retain_discordant,22,2,0,0,
+dStromal_late,Menstrual,30,retain_discordant,0,0,0,0,
+dStromal_late,Proliferative Early,30,retain_discordant,1,1,0,0,
+dStromal_late,Proliferative,30,retain_discordant,13,4,0,0,
+dStromal_late,Proliferative Late,30,retain_discordant,0,0,0,0,
+dStromal_late,Secretory Early,30,retain_discordant,15,1,0,0,
+dStromal_late,Secretory Early-Mid,30,retain_discordant,17,4,0,0,
+dStromal_late,Secretory Mid,30,retain_discordant,28,4,0,0,
+dStromal_late,Secretory Late,30,retain_discordant,8,1,0,0,
+dStromal_late,Secretory,30,retain_discordant,178,2,1,1,Fonseca
+dStromal_mid,Menstrual,30,retain_discordant,1,1,0,0,
+dStromal_mid,Proliferative Early,30,retain_discordant,0,0,0,0,
+dStromal_mid,Proliferative,30,retain_discordant,7,2,0,0,
+dStromal_mid,Proliferative Late,30,retain_discordant,0,0,0,0,
+dStromal_mid,Secretory Early,30,retain_discordant,22,5,0,0,
+dStromal_mid,Secretory Early-Mid,30,retain_discordant,64,4,0,0,
+dStromal_mid,Secretory Mid,30,retain_discordant,174,5,1,2,Mareckova
+dStromal_mid,Secretory Late,30,retain_discordant,5,1,0,0,
+dStromal_mid,Secretory,30,retain_discordant,18,2,0,0,
+eStromal,Menstrual,30,retain_discordant,30,2,0,0,
+eStromal,Proliferative Early,30,retain_discordant,289,6,3,3,Huang
+eStromal,Proliferative,30,retain_discordant,823,16,9,10,Fonseca | GarciaAlonso | Huang | Lai | Mareckova
+eStromal,Proliferative Late,30,retain_discordant,49,2,1,1,Mareckova
+eStromal,Secretory Early,30,retain_discordant,177,6,1,2,Mareckova
+eStromal,Secretory Early-Mid,30,retain_discordant,37,5,1,1,Lai
+eStromal,Secretory Mid,30,retain_discordant,44,6,0,0,
+eStromal,Secretory Late,30,retain_discordant,3,1,0,0,
+eStromal,Secretory,30,retain_discordant,4,2,0,0,
+eStromal_MMPs,Menstrual,30,retain_discordant,30,1,1,1,Tan
+eStromal_MMPs,Proliferative Early,30,retain_discordant,3,2,0,0,
+eStromal_MMPs,Proliferative,30,retain_discordant,27,7,0,0,
+eStromal_MMPs,Proliferative Late,30,retain_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Early,30,retain_discordant,1,1,0,0,
+eStromal_MMPs,Secretory Early-Mid,30,retain_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Mid,30,retain_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Late,30,retain_discordant,3,1,0,0,
+eStromal_MMPs,Secretory,30,retain_discordant,1,1,0,0,
+eStromal_cycling,Menstrual,30,retain_discordant,2,1,0,0,
+eStromal_cycling,Proliferative Early,30,retain_discordant,66,4,1,1,Huang
+eStromal_cycling,Proliferative,30,retain_discordant,92,14,0,0,
+eStromal_cycling,Proliferative Late,30,retain_discordant,17,1,0,0,
+eStromal_cycling,Secretory Early,30,retain_discordant,43,5,0,0,
+eStromal_cycling,Secretory Early-Mid,30,retain_discordant,10,5,0,0,
+eStromal_cycling,Secretory Mid,30,retain_discordant,4,2,0,0,
+eStromal_cycling,Secretory Late,30,retain_discordant,0,0,0,0,
+eStromal_cycling,Secretory,30,retain_discordant,0,0,0,0,
+dHormones,Menstrual,10,exclude_discordant,0,0,0,0,
+dHormones,Proliferative Early,10,exclude_discordant,0,0,0,0,
+dHormones,Proliferative,10,exclude_discordant,0,0,0,0,
+dHormones,Proliferative Late,10,exclude_discordant,0,0,0,0,
+dHormones,Secretory Early,10,exclude_discordant,1,1,0,0,
+dHormones,Secretory Early-Mid,10,exclude_discordant,1,1,0,0,
+dHormones,Secretory Mid,10,exclude_discordant,7,1,0,0,
+dHormones,Secretory Late,10,exclude_discordant,1,1,0,0,
+dHormones,Secretory,10,exclude_discordant,0,0,0,0,
+dStromal,Menstrual,10,exclude_discordant,2,1,0,0,
+dStromal,Proliferative Early,10,exclude_discordant,2,1,0,0,
+dStromal,Proliferative,10,exclude_discordant,15,5,0,0,
+dStromal,Proliferative Late,10,exclude_discordant,0,0,0,0,
+dStromal,Secretory Early,10,exclude_discordant,44,6,2,2,Huang | Wang
+dStromal,Secretory Early-Mid,10,exclude_discordant,111,6,3,3,GarciaAlonso | Lai | Wang
+dStromal,Secretory Mid,10,exclude_discordant,238,6,4,5,GarciaAlonso | Huang | Wang
+dStromal,Secretory Late,10,exclude_discordant,7,1,0,0,
+dStromal,Secretory,10,exclude_discordant,77,2,2,2,Fonseca
+dStromal_early,Menstrual,10,exclude_discordant,0,0,0,0,
+dStromal_early,Proliferative Early,10,exclude_discordant,6,2,0,0,
+dStromal_early,Proliferative,10,exclude_discordant,26,8,0,0,
+dStromal_early,Proliferative Late,10,exclude_discordant,6,1,0,0,
+dStromal_early,Secretory Early,10,exclude_discordant,232,6,5,7,Huang | Mareckova | Wang
+dStromal_early,Secretory Early-Mid,10,exclude_discordant,139,7,4,4,GarciaAlonso | Lai | Wang
+dStromal_early,Secretory Mid,10,exclude_discordant,115,6,5,6,Huang | Mareckova | Wang
+dStromal_early,Secretory Late,10,exclude_discordant,1,1,0,0,
+dStromal_early,Secretory,10,exclude_discordant,22,2,1,1,Fonseca
+dStromal_late,Menstrual,10,exclude_discordant,0,0,0,0,
+dStromal_late,Proliferative Early,10,exclude_discordant,1,1,0,0,
+dStromal_late,Proliferative,10,exclude_discordant,13,4,0,0,
+dStromal_late,Proliferative Late,10,exclude_discordant,0,0,0,0,
+dStromal_late,Secretory Early,10,exclude_discordant,15,1,1,1,Wang
+dStromal_late,Secretory Early-Mid,10,exclude_discordant,17,4,0,0,
+dStromal_late,Secretory Mid,10,exclude_discordant,28,4,0,0,
+dStromal_late,Secretory Late,10,exclude_discordant,8,1,0,0,
+dStromal_late,Secretory,10,exclude_discordant,178,2,1,1,Fonseca
+dStromal_mid,Menstrual,10,exclude_discordant,1,1,0,0,
+dStromal_mid,Proliferative Early,10,exclude_discordant,0,0,0,0,
+dStromal_mid,Proliferative,10,exclude_discordant,7,2,0,0,
+dStromal_mid,Proliferative Late,10,exclude_discordant,0,0,0,0,
+dStromal_mid,Secretory Early,10,exclude_discordant,22,5,1,1,Wang
+dStromal_mid,Secretory Early-Mid,10,exclude_discordant,64,4,2,2,Lai | Wang
+dStromal_mid,Secretory Mid,10,exclude_discordant,174,5,2,3,GarciaAlonso | Mareckova
+dStromal_mid,Secretory Late,10,exclude_discordant,5,1,0,0,
+dStromal_mid,Secretory,10,exclude_discordant,18,2,1,1,Fonseca
+eStromal,Menstrual,10,exclude_discordant,30,2,1,1,Tan
+eStromal,Proliferative Early,10,exclude_discordant,289,6,4,4,Huang
+eStromal,Proliferative,10,exclude_discordant,823,16,11,12,Fonseca | GarciaAlonso | Huang | Lai | Mareckova | Tan
+eStromal,Proliferative Late,10,exclude_discordant,49,2,1,1,Mareckova
+eStromal,Secretory Early,10,exclude_discordant,177,6,4,5,Huang | Mareckova | Wang
+eStromal,Secretory Early-Mid,10,exclude_discordant,37,5,1,1,Lai
+eStromal,Secretory Mid,10,exclude_discordant,44,6,1,1,Huang
+eStromal,Secretory Late,10,exclude_discordant,3,1,0,0,
+eStromal,Secretory,10,exclude_discordant,4,2,0,0,
+eStromal_MMPs,Menstrual,10,exclude_discordant,30,1,1,1,Tan
+eStromal_MMPs,Proliferative Early,10,exclude_discordant,3,2,0,0,
+eStromal_MMPs,Proliferative,10,exclude_discordant,27,7,1,1,Tan
+eStromal_MMPs,Proliferative Late,10,exclude_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Early,10,exclude_discordant,1,1,0,0,
+eStromal_MMPs,Secretory Early-Mid,10,exclude_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Mid,10,exclude_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Late,10,exclude_discordant,3,1,0,0,
+eStromal_MMPs,Secretory,10,exclude_discordant,1,1,0,0,
+eStromal_cycling,Menstrual,10,exclude_discordant,2,1,0,0,
+eStromal_cycling,Proliferative Early,10,exclude_discordant,66,4,3,3,Huang
+eStromal_cycling,Proliferative,10,exclude_discordant,92,14,3,4,GarciaAlonso | Mareckova
+eStromal_cycling,Proliferative Late,10,exclude_discordant,17,1,1,1,Mareckova
+eStromal_cycling,Secretory Early,10,exclude_discordant,43,5,1,2,Mareckova
+eStromal_cycling,Secretory Early-Mid,10,exclude_discordant,10,5,0,0,
+eStromal_cycling,Secretory Mid,10,exclude_discordant,4,2,0,0,
+eStromal_cycling,Secretory Late,10,exclude_discordant,0,0,0,0,
+eStromal_cycling,Secretory,10,exclude_discordant,0,0,0,0,
+dHormones,Menstrual,20,exclude_discordant,0,0,0,0,
+dHormones,Proliferative Early,20,exclude_discordant,0,0,0,0,
+dHormones,Proliferative,20,exclude_discordant,0,0,0,0,
+dHormones,Proliferative Late,20,exclude_discordant,0,0,0,0,
+dHormones,Secretory Early,20,exclude_discordant,1,1,0,0,
+dHormones,Secretory Early-Mid,20,exclude_discordant,1,1,0,0,
+dHormones,Secretory Mid,20,exclude_discordant,7,1,0,0,
+dHormones,Secretory Late,20,exclude_discordant,1,1,0,0,
+dHormones,Secretory,20,exclude_discordant,0,0,0,0,
+dStromal,Menstrual,20,exclude_discordant,2,1,0,0,
+dStromal,Proliferative Early,20,exclude_discordant,2,1,0,0,
+dStromal,Proliferative,20,exclude_discordant,15,5,0,0,
+dStromal,Proliferative Late,20,exclude_discordant,0,0,0,0,
+dStromal,Secretory Early,20,exclude_discordant,44,6,1,1,Wang
+dStromal,Secretory Early-Mid,20,exclude_discordant,111,6,2,2,Lai | Wang
+dStromal,Secretory Mid,20,exclude_discordant,238,6,4,5,GarciaAlonso | Huang | Wang
+dStromal,Secretory Late,20,exclude_discordant,7,1,0,0,
+dStromal,Secretory,20,exclude_discordant,77,2,2,2,Fonseca
+dStromal_early,Menstrual,20,exclude_discordant,0,0,0,0,
+dStromal_early,Proliferative Early,20,exclude_discordant,6,2,0,0,
+dStromal_early,Proliferative,20,exclude_discordant,26,8,0,0,
+dStromal_early,Proliferative Late,20,exclude_discordant,6,1,0,0,
+dStromal_early,Secretory Early,20,exclude_discordant,232,6,4,5,Huang | Mareckova | Wang
+dStromal_early,Secretory Early-Mid,20,exclude_discordant,139,7,2,2,Lai | Wang
+dStromal_early,Secretory Mid,20,exclude_discordant,115,6,1,1,Huang
+dStromal_early,Secretory Late,20,exclude_discordant,1,1,0,0,
+dStromal_early,Secretory,20,exclude_discordant,22,2,1,1,Fonseca
+dStromal_late,Menstrual,20,exclude_discordant,0,0,0,0,
+dStromal_late,Proliferative Early,20,exclude_discordant,1,1,0,0,
+dStromal_late,Proliferative,20,exclude_discordant,13,4,0,0,
+dStromal_late,Proliferative Late,20,exclude_discordant,0,0,0,0,
+dStromal_late,Secretory Early,20,exclude_discordant,15,1,0,0,
+dStromal_late,Secretory Early-Mid,20,exclude_discordant,17,4,0,0,
+dStromal_late,Secretory Mid,20,exclude_discordant,28,4,0,0,
+dStromal_late,Secretory Late,20,exclude_discordant,8,1,0,0,
+dStromal_late,Secretory,20,exclude_discordant,178,2,1,1,Fonseca
+dStromal_mid,Menstrual,20,exclude_discordant,1,1,0,0,
+dStromal_mid,Proliferative Early,20,exclude_discordant,0,0,0,0,
+dStromal_mid,Proliferative,20,exclude_discordant,7,2,0,0,
+dStromal_mid,Proliferative Late,20,exclude_discordant,0,0,0,0,
+dStromal_mid,Secretory Early,20,exclude_discordant,22,5,0,0,
+dStromal_mid,Secretory Early-Mid,20,exclude_discordant,64,4,2,2,Lai | Wang
+dStromal_mid,Secretory Mid,20,exclude_discordant,174,5,2,3,GarciaAlonso | Mareckova
+dStromal_mid,Secretory Late,20,exclude_discordant,5,1,0,0,
+dStromal_mid,Secretory,20,exclude_discordant,18,2,0,0,
+eStromal,Menstrual,20,exclude_discordant,30,2,1,1,Tan
+eStromal,Proliferative Early,20,exclude_discordant,289,6,4,4,Huang
+eStromal,Proliferative,20,exclude_discordant,823,16,9,10,Fonseca | GarciaAlonso | Huang | Lai | Mareckova
+eStromal,Proliferative Late,20,exclude_discordant,49,2,1,1,Mareckova
+eStromal,Secretory Early,20,exclude_discordant,177,6,2,3,Huang | Mareckova
+eStromal,Secretory Early-Mid,20,exclude_discordant,37,5,1,1,Lai
+eStromal,Secretory Mid,20,exclude_discordant,44,6,0,0,
+eStromal,Secretory Late,20,exclude_discordant,3,1,0,0,
+eStromal,Secretory,20,exclude_discordant,4,2,0,0,
+eStromal_MMPs,Menstrual,20,exclude_discordant,30,1,1,1,Tan
+eStromal_MMPs,Proliferative Early,20,exclude_discordant,3,2,0,0,
+eStromal_MMPs,Proliferative,20,exclude_discordant,27,7,0,0,
+eStromal_MMPs,Proliferative Late,20,exclude_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Early,20,exclude_discordant,1,1,0,0,
+eStromal_MMPs,Secretory Early-Mid,20,exclude_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Mid,20,exclude_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Late,20,exclude_discordant,3,1,0,0,
+eStromal_MMPs,Secretory,20,exclude_discordant,1,1,0,0,
+eStromal_cycling,Menstrual,20,exclude_discordant,2,1,0,0,
+eStromal_cycling,Proliferative Early,20,exclude_discordant,66,4,1,1,Huang
+eStromal_cycling,Proliferative,20,exclude_discordant,92,14,0,0,
+eStromal_cycling,Proliferative Late,20,exclude_discordant,17,1,0,0,
+eStromal_cycling,Secretory Early,20,exclude_discordant,43,5,1,1,Mareckova
+eStromal_cycling,Secretory Early-Mid,20,exclude_discordant,10,5,0,0,
+eStromal_cycling,Secretory Mid,20,exclude_discordant,4,2,0,0,
+eStromal_cycling,Secretory Late,20,exclude_discordant,0,0,0,0,
+eStromal_cycling,Secretory,20,exclude_discordant,0,0,0,0,
+dHormones,Menstrual,30,exclude_discordant,0,0,0,0,
+dHormones,Proliferative Early,30,exclude_discordant,0,0,0,0,
+dHormones,Proliferative,30,exclude_discordant,0,0,0,0,
+dHormones,Proliferative Late,30,exclude_discordant,0,0,0,0,
+dHormones,Secretory Early,30,exclude_discordant,1,1,0,0,
+dHormones,Secretory Early-Mid,30,exclude_discordant,1,1,0,0,
+dHormones,Secretory Mid,30,exclude_discordant,7,1,0,0,
+dHormones,Secretory Late,30,exclude_discordant,1,1,0,0,
+dHormones,Secretory,30,exclude_discordant,0,0,0,0,
+dStromal,Menstrual,30,exclude_discordant,2,1,0,0,
+dStromal,Proliferative Early,30,exclude_discordant,2,1,0,0,
+dStromal,Proliferative,30,exclude_discordant,15,5,0,0,
+dStromal,Proliferative Late,30,exclude_discordant,0,0,0,0,
+dStromal,Secretory Early,30,exclude_discordant,44,6,0,0,
+dStromal,Secretory Early-Mid,30,exclude_discordant,111,6,1,1,Lai
+dStromal,Secretory Mid,30,exclude_discordant,238,6,3,4,GarciaAlonso | Huang | Wang
+dStromal,Secretory Late,30,exclude_discordant,7,1,0,0,
+dStromal,Secretory,30,exclude_discordant,77,2,2,2,Fonseca
+dStromal_early,Menstrual,30,exclude_discordant,0,0,0,0,
+dStromal_early,Proliferative Early,30,exclude_discordant,6,2,0,0,
+dStromal_early,Proliferative,30,exclude_discordant,26,8,0,0,
+dStromal_early,Proliferative Late,30,exclude_discordant,6,1,0,0,
+dStromal_early,Secretory Early,30,exclude_discordant,232,6,3,4,Huang | Mareckova
+dStromal_early,Secretory Early-Mid,30,exclude_discordant,139,7,2,2,Lai | Wang
+dStromal_early,Secretory Mid,30,exclude_discordant,115,6,0,0,
+dStromal_early,Secretory Late,30,exclude_discordant,1,1,0,0,
+dStromal_early,Secretory,30,exclude_discordant,22,2,0,0,
+dStromal_late,Menstrual,30,exclude_discordant,0,0,0,0,
+dStromal_late,Proliferative Early,30,exclude_discordant,1,1,0,0,
+dStromal_late,Proliferative,30,exclude_discordant,13,4,0,0,
+dStromal_late,Proliferative Late,30,exclude_discordant,0,0,0,0,
+dStromal_late,Secretory Early,30,exclude_discordant,15,1,0,0,
+dStromal_late,Secretory Early-Mid,30,exclude_discordant,17,4,0,0,
+dStromal_late,Secretory Mid,30,exclude_discordant,28,4,0,0,
+dStromal_late,Secretory Late,30,exclude_discordant,8,1,0,0,
+dStromal_late,Secretory,30,exclude_discordant,178,2,1,1,Fonseca
+dStromal_mid,Menstrual,30,exclude_discordant,1,1,0,0,
+dStromal_mid,Proliferative Early,30,exclude_discordant,0,0,0,0,
+dStromal_mid,Proliferative,30,exclude_discordant,7,2,0,0,
+dStromal_mid,Proliferative Late,30,exclude_discordant,0,0,0,0,
+dStromal_mid,Secretory Early,30,exclude_discordant,22,5,0,0,
+dStromal_mid,Secretory Early-Mid,30,exclude_discordant,64,4,0,0,
+dStromal_mid,Secretory Mid,30,exclude_discordant,174,5,1,2,Mareckova
+dStromal_mid,Secretory Late,30,exclude_discordant,5,1,0,0,
+dStromal_mid,Secretory,30,exclude_discordant,18,2,0,0,
+eStromal,Menstrual,30,exclude_discordant,30,2,0,0,
+eStromal,Proliferative Early,30,exclude_discordant,289,6,3,3,Huang
+eStromal,Proliferative,30,exclude_discordant,823,16,9,10,Fonseca | GarciaAlonso | Huang | Lai | Mareckova
+eStromal,Proliferative Late,30,exclude_discordant,49,2,1,1,Mareckova
+eStromal,Secretory Early,30,exclude_discordant,177,6,1,2,Mareckova
+eStromal,Secretory Early-Mid,30,exclude_discordant,37,5,1,1,Lai
+eStromal,Secretory Mid,30,exclude_discordant,44,6,0,0,
+eStromal,Secretory Late,30,exclude_discordant,3,1,0,0,
+eStromal,Secretory,30,exclude_discordant,4,2,0,0,
+eStromal_MMPs,Menstrual,30,exclude_discordant,30,1,1,1,Tan
+eStromal_MMPs,Proliferative Early,30,exclude_discordant,3,2,0,0,
+eStromal_MMPs,Proliferative,30,exclude_discordant,27,7,0,0,
+eStromal_MMPs,Proliferative Late,30,exclude_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Early,30,exclude_discordant,1,1,0,0,
+eStromal_MMPs,Secretory Early-Mid,30,exclude_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Mid,30,exclude_discordant,0,0,0,0,
+eStromal_MMPs,Secretory Late,30,exclude_discordant,3,1,0,0,
+eStromal_MMPs,Secretory,30,exclude_discordant,1,1,0,0,
+eStromal_cycling,Menstrual,30,exclude_discordant,2,1,0,0,
+eStromal_cycling,Proliferative Early,30,exclude_discordant,66,4,1,1,Huang
+eStromal_cycling,Proliferative,30,exclude_discordant,92,14,0,0,
+eStromal_cycling,Proliferative Late,30,exclude_discordant,17,1,0,0,
+eStromal_cycling,Secretory Early,30,exclude_discordant,43,5,0,0,
+eStromal_cycling,Secretory Early-Mid,30,exclude_discordant,10,5,0,0,
+eStromal_cycling,Secretory Mid,30,exclude_discordant,4,2,0,0,
+eStromal_cycling,Secretory Late,30,exclude_discordant,0,0,0,0,
+eStromal_cycling,Secretory,30,exclude_discordant,0,0,0,0,
