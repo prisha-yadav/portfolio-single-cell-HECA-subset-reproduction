@@ -3,6 +3,10 @@
 - Resource-limited partial reproduction of [Marečková et al.'s human endometrial cell atlas (HECA)](https://doi.org/10.1038/s41588-024-01873-w).
 - Uses separate 10,000-cell and 10,000-nucleus subsets; this is not a reproduction of every paper figure or the full atlas.
 
+**[View the complete upstream analysis, including all exploratory plots](https://prisha-yadav.github.io/portfolio-single-cell-HECA-subset-reproduction/notebooks/01_heca_integration_annotation.html)**
+
+- The HTML report displays the saved code, explanations, tables and figures without running the analysis. The original notebooks remain available below for download and reuse.
+
 ## Question and main finding
 
 - **Question:** which genes differ between eStromal cells from donors with recorded proliferative versus early/early-mid secretory stages?
